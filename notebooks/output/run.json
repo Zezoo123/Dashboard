@@ -1,0 +1,149 @@
+{
+  "run": "2026-12-09T09:30:35",
+  "origins": {
+    "DM-02_vehicle_sales": "sample",
+    "DM-04_completed_service": "sample",
+    "X-01_parts_request": "sample"
+  },
+  "forecast_rule": "median of ets, theta, sarima, ridge, boosting, pooled",
+  "scores": {
+    "auto_revenue": {
+      "data": "sample",
+      "miss % (MAPE)": 6.73,
+      "weighted miss % (WAPE)": 6.5,
+      "bias %": 1.98,
+      "same month last year %": 9.58,
+      "skill": 0.7
+    },
+    "car_revenue": {
+      "data": "sample",
+      "miss % (MAPE)": 6.79,
+      "weighted miss % (WAPE)": 6.55,
+      "bias %": 1.57,
+      "same month last year %": 9.6,
+      "skill": 0.71
+    },
+    "car_units": {
+      "data": "sample",
+      "miss % (MAPE)": 7.65,
+      "weighted miss % (WAPE)": 7.23,
+      "bias %": 2.39,
+      "same month last year %": 9.67,
+      "skill": 0.79
+    },
+    "market_car_imports": {
+      "data": "public",
+      "miss % (MAPE)": 21.78,
+      "weighted miss % (WAPE)": 22.93,
+      "bias %": -18.77,
+      "same month last year %": 26.68,
+      "skill": 0.82
+    },
+    "market_parts_imports": {
+      "data": "public",
+      "miss % (MAPE)": 12.76,
+      "weighted miss % (WAPE)": 12.78,
+      "bias %": -2.86,
+      "same month last year %": 13.38,
+      "skill": 0.95
+    },
+    "premium_car_imports": {
+      "data": "public",
+      "miss % (MAPE)": 34.43,
+      "weighted miss % (WAPE)": 34.88,
+      "bias %": -14.64,
+      "same month last year %": 47.35,
+      "skill": 0.73
+    },
+    "service_revenue": {
+      "data": "sample",
+      "miss % (MAPE)": 4.82,
+      "weighted miss % (WAPE)": 4.55,
+      "bias %": -1.51,
+      "same month last year %": 15.39,
+      "skill": 0.31
+    },
+    "service_visits": {
+      "data": "sample",
+      "miss % (MAPE)": 4.73,
+      "weighted miss % (WAPE)": 4.46,
+      "bias %": -1.52,
+      "same month last year %": 15.2,
+      "skill": 0.31
+    }
+  },
+  "downloads": [
+    {
+      "source": "monthly-weighted-average-interest-rates-on-credit-facilities-in-qatari",
+      "status": "cache",
+      "fetched": "2026-12-08",
+      "rows": 959
+    },
+    {
+      "source": "new-driving-licenses-issued-by-month-and-nationality",
+      "status": "cache",
+      "fetched": "2026-12-08",
+      "rows": 384
+    },
+    {
+      "source": "consumer-price-index-cpi-by-expenditure-group-monthly",
+      "status": "cache",
+      "fetched": "2026-12-08",
+      "rows": 936
+    },
+    {
+      "source": "monthly-money-supply",
+      "status": "cache",
+      "fetched": "2026-12-08",
+      "rows": 548
+    },
+    {
+      "source": "real_estate_sales_by_month",
+      "status": "cache",
+      "fetched": "2026-12-08",
+      "rows": 78
+    },
+    {
+      "source": "brent_monthly",
+      "status": "cache",
+      "fetched": "2026-12-08",
+      "rows": 475
+    },
+    {
+      "source": "customs_cars_2014-2018",
+      "status": "cache",
+      "fetched": "2026-12-08",
+      "rows": 1458
+    },
+    {
+      "source": "customs_cars_2024-copy",
+      "status": "cache",
+      "fetched": "2026-12-08",
+      "rows": 1653
+    },
+    {
+      "source": "customs_cars_2025-2026",
+      "status": "cache",
+      "fetched": "2026-12-08",
+      "rows": 322
+    },
+    {
+      "source": "customs_parts_2014-2018",
+      "status": "cache",
+      "fetched": "2026-12-08",
+      "rows": 1651
+    },
+    {
+      "source": "customs_parts_2024-copy",
+      "status": "cache",
+      "fetched": "2026-12-08",
+      "rows": 1882
+    },
+    {
+      "source": "customs_parts_2025-2026",
+      "status": "cache",
+      "fetched": "2026-12-08",
+      "rows": 467
+    }
+  ]
+}

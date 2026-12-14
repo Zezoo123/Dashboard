@@ -1,0 +1,19 @@
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+.env*
+
+# local-only files
+.venv
+__pycache__
+.ipynb_checkpoints
+.DS_Store
+.claude
+*.zip
+data/reports/
+.next-check
+.vercel
+
+# an unzipped copy of the project, not part of it
+/alfardan-automotive-intelligence/

@@ -1,0 +1,666 @@
+@startuml
+title Alfardan canonical central database - proposed v0.1
+hide circle
+skinparam linetype ortho
+skinparam packageStyle rectangle
+package "core" {
+entity "core.business_unit" as core_business_unit {
+  * id : bigint <<PK>>
+    parent_id : bigint <<FK>>
+  * code : text
+  * name : text
+  * timezone : text
+}
+entity "core.location" as core_location {
+  * id : bigint <<PK>>
+  * unit_id : bigint <<FK>>
+  * code : text
+  * name : text
+}
+entity "core.currency" as core_currency {
+  * id : bigint <<PK>>
+  * code : char(3)
+  * name : text
+}
+entity "core.fx_rate" as core_fx_rate {
+  * id : bigint <<PK>>
+  * from_currency_id : bigint <<FK>>
+  * to_currency_id : bigint <<FK>>
+  * rate_date : date
+  * rate : numeric(20,8)
+}
+}
+package "security" {
+entity "security.app_user" as security_app_user {
+  * id : bigint <<PK>>
+  * external_subject : text
+  * display_name : text
+  * email : text
+  * active : boolean
+}
+entity "security.role" as security_role {
+  * id : bigint <<PK>>
+  * code : text
+  * name : text
+}
+entity "security.permission" as security_permission {
+  * id : bigint <<PK>>
+  * code : text
+  * description : text
+}
+entity "security.role_permission" as security_role_permission {
+  * id : bigint <<PK>>
+  * role_id : bigint <<FK>>
+  * permission_id : bigint <<FK>>
+}
+entity "security.user_role" as security_user_role {
+  * id : bigint <<PK>>
+  * user_id : bigint <<FK>>
+  * role_id : bigint <<FK>>
+  * unit_id : bigint <<FK>>
+}
+entity "security.audit_event" as security_audit_event {
+  * id : bigint <<PK>>
+    actor_id : bigint <<FK>>
+    unit_id : bigint <<FK>>
+  * action : text
+  * resource_type : text
+  * resource_key : text
+  * outcome : text
+  * occurred_at : timestamptz
+  * details : jsonb
+}
+entity "security.access_request" as security_access_request {
+  * id : bigint <<PK>>
+  * requester_id : bigint <<FK>>
+  * dataset_id : bigint <<FK>>
+    approver_id : bigint <<FK>>
+  * status : text
+  * requested_at : timestamptz
+    decided_at : timestamptz
+}
+entity "security.dataset_grant" as security_dataset_grant {
+  * id : bigint <<PK>>
+  * request_id : bigint <<FK>>
+  * valid_from : timestamptz
+    valid_until : timestamptz
+    revoked_at : timestamptz
+}
+}
+package "integration" {
+entity "integration.source_system" as integration_source_system {
+  * id : bigint <<PK>>
+  * unit_id : bigint <<FK>>
+  * code : text
+  * system_type : text
+    endpoint_uri : text
+    secret_reference : text
+  * active : boolean
+}
+entity "integration.dataset" as integration_dataset {
+  * id : bigint <<PK>>
+  * source_id : bigint <<FK>>
+  * name : text
+    storage_uri : text
+  * format : text
+  * classification : text
+    owner_id : bigint <<FK>>
+}
+entity "integration.dataset_version" as integration_dataset_version {
+  * id : bigint <<PK>>
+  * dataset_id : bigint <<FK>>
+  * version : text
+  * schema_json : jsonb
+  * created_at : timestamptz
+}
+entity "integration.field_mapping" as integration_field_mapping {
+  * id : bigint <<PK>>
+  * version_id : bigint <<FK>>
+  * source_field : text
+  * target_entity : text
+  * target_field : text
+    transformation : text
+}
+entity "integration.pipeline" as integration_pipeline {
+  * id : bigint <<PK>>
+  * code : text
+  * name : text
+    engine_reference : text
+    schedule_expression : text
+  * timezone : text
+  * active : boolean
+}
+entity "integration.pipeline_task" as integration_pipeline_task {
+  * id : bigint <<PK>>
+  * pipeline_id : bigint <<FK>>
+  * code : text
+  * task_type : text
+  * configuration : jsonb
+}
+entity "integration.task_dependency" as integration_task_dependency {
+  * id : bigint <<PK>>
+  * task_id : bigint <<FK>>
+  * predecessor_id : bigint <<FK>>
+}
+entity "integration.pipeline_run" as integration_pipeline_run {
+  * id : bigint <<PK>>
+  * pipeline_id : bigint <<FK>>
+  * status : text
+  * started_at : timestamptz
+    finished_at : timestamptz
+    rows_processed : bigint
+    error_summary : text
+}
+entity "integration.task_run" as integration_task_run {
+  * id : bigint <<PK>>
+  * run_id : bigint <<FK>>
+  * task_id : bigint <<FK>>
+  * attempt : integer
+  * status : text
+  * started_at : timestamptz
+    finished_at : timestamptz
+    log_uri : text
+}
+entity "integration.lineage_edge" as integration_lineage_edge {
+  * id : bigint <<PK>>
+  * input_version_id : bigint <<FK>>
+  * output_version_id : bigint <<FK>>
+    run_id : bigint <<FK>>
+}
+entity "integration.quality_rule" as integration_quality_rule {
+  * id : bigint <<PK>>
+  * dataset_id : bigint <<FK>>
+  * name : text
+  * rule_expression : text
+  * severity : text
+}
+entity "integration.quality_result" as integration_quality_result {
+  * id : bigint <<PK>>
+  * rule_id : bigint <<FK>>
+    run_id : bigint <<FK>>
+  * checked_at : timestamptz
+  * checked_rows : bigint
+  * failed_rows : bigint
+}
+entity "integration.infrastructure_metric" as integration_infrastructure_metric {
+  * id : bigint <<PK>>
+    source_id : bigint <<FK>>
+  * resource_key : text
+  * metric_name : text
+  * value : numeric
+  * unit : text
+  * observed_at : timestamptz
+}
+entity "integration.synthetic_batch" as integration_synthetic_batch {
+  * id : bigint <<PK>>
+  * dataset_version_id : bigint <<FK>>
+  * seed : bigint
+  * generator_version : text
+  * parameters : jsonb
+  * created_at : timestamptz
+}
+}
+package "business" {
+entity "business.customer" as business_customer {
+  * id : bigint <<PK>>
+  * source_id : bigint <<FK>>
+  * external_key : text
+    segment : text
+  * created_at : timestamptz
+}
+entity "business.product" as business_product {
+  * id : bigint <<PK>>
+  * unit_id : bigint <<FK>>
+  * sku : text
+  * name : text
+  * category : text
+}
+entity "business.vehicle" as business_vehicle {
+  * id : bigint <<PK>>
+  * product_id : bigint <<FK>>
+  * source_id : bigint <<FK>>
+  * external_key : text
+    model_year : integer
+}
+entity "business.sale" as business_sale {
+  * id : bigint <<PK>>
+  * source_id : bigint <<FK>>
+  * external_key : text
+  * location_id : bigint <<FK>>
+    customer_id : bigint <<FK>>
+  * currency_id : bigint <<FK>>
+  * sale_date : date
+  * status : text
+}
+entity "business.sale_line" as business_sale_line {
+  * id : bigint <<PK>>
+  * sale_id : bigint <<FK>>
+  * product_id : bigint <<FK>>
+    vehicle_id : bigint <<FK>>
+  * quantity : numeric(16,3)
+  * unit_price : numeric(18,2)
+  * discount : numeric(18,2)
+    net_amount : numeric(18,2)
+}
+entity "business.inventory_snapshot" as business_inventory_snapshot {
+  * id : bigint <<PK>>
+  * location_id : bigint <<FK>>
+  * product_id : bigint <<FK>>
+  * snapshot_date : date
+  * quantity : numeric(16,3)
+}
+entity "business.service_order" as business_service_order {
+  * id : bigint <<PK>>
+  * vehicle_id : bigint <<FK>>
+  * location_id : bigint <<FK>>
+    customer_id : bigint <<FK>>
+  * opened_at : timestamptz
+    closed_at : timestamptz
+  * status : text
+}
+entity "business.warranty_claim" as business_warranty_claim {
+  * id : bigint <<PK>>
+  * service_order_id : bigint <<FK>>
+  * currency_id : bigint <<FK>>
+  * claim_date : date
+  * claim_amount : numeric(18,2)
+  * status : text
+}
+entity "business.hotel_room" as business_hotel_room {
+  * id : bigint <<PK>>
+  * location_id : bigint <<FK>>
+  * room_key : text
+  * room_type : text
+}
+entity "business.reservation" as business_reservation {
+  * id : bigint <<PK>>
+  * room_id : bigint <<FK>>
+    customer_id : bigint <<FK>>
+  * currency_id : bigint <<FK>>
+  * check_in : date
+  * check_out : date
+  * status : text
+}
+entity "business.room_night" as business_room_night {
+  * id : bigint <<PK>>
+  * room_id : bigint <<FK>>
+    reservation_id : bigint <<FK>>
+  * stay_date : date
+  * available : boolean
+  * occupied : boolean
+  * room_revenue : numeric(18,2)
+  * currency_id : bigint <<FK>>
+}
+}
+package "analytics" {
+entity "analytics.financial_period" as analytics_financial_period {
+  * id : bigint <<PK>>
+  * period_start : date
+  * period_end : date
+}
+entity "analytics.financial_fact" as analytics_financial_fact {
+  * id : bigint <<PK>>
+  * unit_id : bigint <<FK>>
+  * period_id : bigint <<FK>>
+  * currency_id : bigint <<FK>>
+  * metric_code : text
+  * scenario : text
+  * amount : numeric(20,2)
+    source_version_id : bigint <<FK>>
+  * is_synthetic : boolean
+}
+entity "analytics.kpi_definition" as analytics_kpi_definition {
+  * id : bigint <<PK>>
+  * code : text
+  * name : text
+  * business_definition : text
+  * calculation_expression : text
+  * unit : text
+  * aggregation_rule : text
+}
+entity "analytics.kpi_observation" as analytics_kpi_observation {
+  * id : bigint <<PK>>
+  * kpi_id : bigint <<FK>>
+  * unit_id : bigint <<FK>>
+  * period_id : bigint <<FK>>
+  * value : numeric
+    source_version_id : bigint <<FK>>
+  * is_synthetic : boolean
+}
+entity "analytics.forecast" as analytics_forecast {
+  * id : bigint <<PK>>
+    model_version_id : bigint <<FK>>
+  * kpi_id : bigint <<FK>>
+  * unit_id : bigint <<FK>>
+  * period_id : bigint <<FK>>
+  * issued_at : timestamptz
+  * point_estimate : numeric
+    lower_bound : numeric
+    upper_bound : numeric
+}
+}
+package "ml" {
+entity "ml.model" as ml_model {
+  * id : bigint <<PK>>
+  * code : text
+  * name : text
+  * use_case : text
+    owner_id : bigint <<FK>>
+}
+entity "ml.model_version" as ml_model_version {
+  * id : bigint <<PK>>
+  * model_id : bigint <<FK>>
+  * version : text
+  * artifact_uri : text
+    training_version_id : bigint <<FK>>
+  * status : text
+}
+entity "ml.training_run" as ml_training_run {
+  * id : bigint <<PK>>
+  * model_version_id : bigint <<FK>>
+  * started_at : timestamptz
+    finished_at : timestamptz
+  * status : text
+  * parameters : jsonb
+}
+entity "ml.feature_set" as ml_feature_set {
+  * id : bigint <<PK>>
+  * name : text
+  * dataset_id : bigint <<FK>>
+  * version : text
+}
+entity "ml.feature" as ml_feature {
+  * id : bigint <<PK>>
+  * feature_set_id : bigint <<FK>>
+  * name : text
+  * data_type : text
+    transformation : text
+}
+entity "ml.model_feature" as ml_model_feature {
+  * id : bigint <<PK>>
+  * model_version_id : bigint <<FK>>
+  * feature_id : bigint <<FK>>
+}
+entity "ml.deployment" as ml_deployment {
+  * id : bigint <<PK>>
+  * model_version_id : bigint <<FK>>
+  * environment : text
+    endpoint_reference : text
+  * status : text
+  * deployed_at : timestamptz
+}
+entity "ml.prediction" as ml_prediction {
+  * id : bigint <<PK>>
+  * deployment_id : bigint <<FK>>
+  * unit_id : bigint <<FK>>
+  * entity_key : text
+  * predicted_at : timestamptz
+  * output : jsonb
+    input_version_id : bigint <<FK>>
+}
+entity "ml.model_metric" as ml_model_metric {
+  * id : bigint <<PK>>
+  * model_version_id : bigint <<FK>>
+  * metric_name : text
+  * metric_value : numeric
+  * observed_at : timestamptz
+  * context : text
+}
+entity "ml.drift_observation" as ml_drift_observation {
+  * id : bigint <<PK>>
+  * deployment_id : bigint <<FK>>
+    feature_id : bigint <<FK>>
+  * method : text
+  * score : numeric
+  * threshold : numeric
+  * observed_at : timestamptz
+}
+entity "ml.explanation" as ml_explanation {
+  * id : bigint <<PK>>
+  * prediction_id : bigint <<FK>>
+  * method : text
+  * attributions : jsonb
+  * created_at : timestamptz
+}
+}
+package "risk" {
+entity "risk.risk_event" as risk_risk_event {
+  * id : bigint <<PK>>
+  * unit_id : bigint <<FK>>
+  * name : text
+  * category : text
+    probability : numeric(8,7)
+    impact_amount : numeric(20,2)
+    currency_id : bigint <<FK>>
+    source_uri : text
+  * status : text
+}
+entity "risk.mitigation" as risk_mitigation {
+  * id : bigint <<PK>>
+  * risk_id : bigint <<FK>>
+    owner_id : bigint <<FK>>
+  * action : text
+    due_date : date
+  * status : text
+}
+entity "risk.simulation" as risk_simulation {
+  * id : bigint <<PK>>
+  * unit_id : bigint <<FK>>
+    model_version_id : bigint <<FK>>
+  * method : text
+  * iterations : integer
+    random_seed : bigint
+  * assumptions : jsonb
+    result_summary : jsonb
+  * created_at : timestamptz
+}
+entity "risk.scenario_result" as risk_scenario_result {
+  * id : bigint <<PK>>
+  * simulation_id : bigint <<FK>>
+  * scenario_name : text
+  * metric_name : text
+  * value : numeric
+  * unit : text
+}
+entity "risk.esg_observation" as risk_esg_observation {
+  * id : bigint <<PK>>
+  * unit_id : bigint <<FK>>
+  * period_id : bigint <<FK>>
+  * metric_code : text
+  * value : numeric
+  * measurement_unit : text
+    source_version_id : bigint <<FK>>
+}
+}
+package "reporting" {
+entity "reporting.conversation" as reporting_conversation {
+  * id : bigint <<PK>>
+  * user_id : bigint <<FK>>
+  * unit_id : bigint <<FK>>
+  * created_at : timestamptz
+}
+entity "reporting.message" as reporting_message {
+  * id : bigint <<PK>>
+  * conversation_id : bigint <<FK>>
+  * role : text
+  * content : text
+  * created_at : timestamptz
+}
+entity "reporting.report_definition" as reporting_report_definition {
+  * id : bigint <<PK>>
+  * owner_id : bigint <<FK>>
+  * unit_id : bigint <<FK>>
+  * name : text
+  * query_spec : jsonb
+  * version : integer
+}
+entity "reporting.report_kpi" as reporting_report_kpi {
+  * id : bigint <<PK>>
+  * report_id : bigint <<FK>>
+  * kpi_id : bigint <<FK>>
+}
+entity "reporting.report_schedule" as reporting_report_schedule {
+  * id : bigint <<PK>>
+  * report_id : bigint <<FK>>
+  * cron_expression : text
+  * timezone : text
+    approved_by : bigint <<FK>>
+  * active : boolean
+}
+entity "reporting.report_run" as reporting_report_run {
+  * id : bigint <<PK>>
+  * report_id : bigint <<FK>>
+    schedule_id : bigint <<FK>>
+    message_id : bigint <<FK>>
+  * requested_by : bigint <<FK>>
+  * status : text
+  * parameters : jsonb
+  * started_at : timestamptz
+    finished_at : timestamptz
+}
+entity "reporting.report_source" as reporting_report_source {
+  * id : bigint <<PK>>
+  * run_id : bigint <<FK>>
+  * dataset_version_id : bigint <<FK>>
+}
+entity "reporting.report_artifact" as reporting_report_artifact {
+  * id : bigint <<PK>>
+  * run_id : bigint <<FK>>
+  * format : text
+  * storage_uri : text
+    checksum : text
+}
+entity "reporting.schedule_recipient" as reporting_schedule_recipient {
+  * id : bigint <<PK>>
+  * schedule_id : bigint <<FK>>
+  * user_id : bigint <<FK>>
+  * channel : text
+}
+entity "reporting.delivery" as reporting_delivery {
+  * id : bigint <<PK>>
+  * artifact_id : bigint <<FK>>
+  * recipient_id : bigint <<FK>>
+  * channel : text
+  * status : text
+  * attempted_at : timestamptz
+    error_summary : text
+}
+}
+core_business_unit |o--o{ core_business_unit : parent_id
+core_business_unit ||--o{ core_location : unit_id
+core_currency ||--o{ core_fx_rate : from_currency_id
+core_currency ||--o{ core_fx_rate : to_currency_id
+security_role ||--o{ security_role_permission : role_id
+security_permission ||--o{ security_role_permission : permission_id
+security_app_user ||--o{ security_user_role : user_id
+security_role ||--o{ security_user_role : role_id
+core_business_unit ||--o{ security_user_role : unit_id
+security_app_user |o--o{ security_audit_event : actor_id
+core_business_unit |o--o{ security_audit_event : unit_id
+security_app_user ||--o{ security_access_request : requester_id
+integration_dataset ||--o{ security_access_request : dataset_id
+security_app_user |o--o{ security_access_request : approver_id
+security_access_request ||--o| security_dataset_grant : request_id
+core_business_unit ||--o{ integration_source_system : unit_id
+integration_source_system ||--o{ integration_dataset : source_id
+security_app_user |o--o{ integration_dataset : owner_id
+integration_dataset ||--o{ integration_dataset_version : dataset_id
+integration_dataset_version ||--o{ integration_field_mapping : version_id
+integration_pipeline ||--o{ integration_pipeline_task : pipeline_id
+integration_pipeline_task ||--o{ integration_task_dependency : task_id
+integration_pipeline_task ||--o{ integration_task_dependency : predecessor_id
+integration_pipeline ||--o{ integration_pipeline_run : pipeline_id
+integration_pipeline_run ||--o{ integration_task_run : run_id
+integration_pipeline_task ||--o{ integration_task_run : task_id
+integration_dataset_version ||--o{ integration_lineage_edge : input_version_id
+integration_dataset_version ||--o{ integration_lineage_edge : output_version_id
+integration_pipeline_run |o--o{ integration_lineage_edge : run_id
+integration_dataset ||--o{ integration_quality_rule : dataset_id
+integration_quality_rule ||--o{ integration_quality_result : rule_id
+integration_pipeline_run |o--o{ integration_quality_result : run_id
+integration_source_system |o--o{ integration_infrastructure_metric : source_id
+integration_dataset_version ||--o{ integration_synthetic_batch : dataset_version_id
+integration_source_system ||--o{ business_customer : source_id
+core_business_unit ||--o{ business_product : unit_id
+business_product ||--o{ business_vehicle : product_id
+integration_source_system ||--o{ business_vehicle : source_id
+integration_source_system ||--o{ business_sale : source_id
+core_location ||--o{ business_sale : location_id
+business_customer |o--o{ business_sale : customer_id
+core_currency ||--o{ business_sale : currency_id
+business_sale ||--o{ business_sale_line : sale_id
+business_product ||--o{ business_sale_line : product_id
+business_vehicle |o--o{ business_sale_line : vehicle_id
+core_location ||--o{ business_inventory_snapshot : location_id
+business_product ||--o{ business_inventory_snapshot : product_id
+business_vehicle ||--o{ business_service_order : vehicle_id
+core_location ||--o{ business_service_order : location_id
+business_customer |o--o{ business_service_order : customer_id
+business_service_order ||--o{ business_warranty_claim : service_order_id
+core_currency ||--o{ business_warranty_claim : currency_id
+core_location ||--o{ business_hotel_room : location_id
+business_hotel_room ||--o{ business_reservation : room_id
+business_customer |o--o{ business_reservation : customer_id
+core_currency ||--o{ business_reservation : currency_id
+business_hotel_room ||--o{ business_room_night : room_id
+business_reservation |o--o{ business_room_night : reservation_id
+core_currency ||--o{ business_room_night : currency_id
+core_business_unit ||--o{ analytics_financial_fact : unit_id
+analytics_financial_period ||--o{ analytics_financial_fact : period_id
+core_currency ||--o{ analytics_financial_fact : currency_id
+integration_dataset_version |o--o{ analytics_financial_fact : source_version_id
+analytics_kpi_definition ||--o{ analytics_kpi_observation : kpi_id
+core_business_unit ||--o{ analytics_kpi_observation : unit_id
+analytics_financial_period ||--o{ analytics_kpi_observation : period_id
+integration_dataset_version |o--o{ analytics_kpi_observation : source_version_id
+ml_model_version |o--o{ analytics_forecast : model_version_id
+analytics_kpi_definition ||--o{ analytics_forecast : kpi_id
+core_business_unit ||--o{ analytics_forecast : unit_id
+analytics_financial_period ||--o{ analytics_forecast : period_id
+security_app_user |o--o{ ml_model : owner_id
+ml_model ||--o{ ml_model_version : model_id
+integration_dataset_version |o--o{ ml_model_version : training_version_id
+ml_model_version ||--o{ ml_training_run : model_version_id
+integration_dataset ||--o{ ml_feature_set : dataset_id
+ml_feature_set ||--o{ ml_feature : feature_set_id
+ml_model_version ||--o{ ml_model_feature : model_version_id
+ml_feature ||--o{ ml_model_feature : feature_id
+ml_model_version ||--o{ ml_deployment : model_version_id
+ml_deployment ||--o{ ml_prediction : deployment_id
+core_business_unit ||--o{ ml_prediction : unit_id
+integration_dataset_version |o--o{ ml_prediction : input_version_id
+ml_model_version ||--o{ ml_model_metric : model_version_id
+ml_deployment ||--o{ ml_drift_observation : deployment_id
+ml_feature |o--o{ ml_drift_observation : feature_id
+ml_prediction ||--o{ ml_explanation : prediction_id
+core_business_unit ||--o{ risk_risk_event : unit_id
+core_currency |o--o{ risk_risk_event : currency_id
+risk_risk_event ||--o{ risk_mitigation : risk_id
+security_app_user |o--o{ risk_mitigation : owner_id
+core_business_unit ||--o{ risk_simulation : unit_id
+ml_model_version |o--o{ risk_simulation : model_version_id
+risk_simulation ||--o{ risk_scenario_result : simulation_id
+core_business_unit ||--o{ risk_esg_observation : unit_id
+analytics_financial_period ||--o{ risk_esg_observation : period_id
+integration_dataset_version |o--o{ risk_esg_observation : source_version_id
+security_app_user ||--o{ reporting_conversation : user_id
+core_business_unit ||--o{ reporting_conversation : unit_id
+reporting_conversation ||--o{ reporting_message : conversation_id
+security_app_user ||--o{ reporting_report_definition : owner_id
+core_business_unit ||--o{ reporting_report_definition : unit_id
+reporting_report_definition ||--o{ reporting_report_kpi : report_id
+analytics_kpi_definition ||--o{ reporting_report_kpi : kpi_id
+reporting_report_definition ||--o{ reporting_report_schedule : report_id
+security_app_user |o--o{ reporting_report_schedule : approved_by
+reporting_report_definition ||--o{ reporting_report_run : report_id
+reporting_report_schedule |o--o{ reporting_report_run : schedule_id
+reporting_message |o--o{ reporting_report_run : message_id
+security_app_user ||--o{ reporting_report_run : requested_by
+reporting_report_run ||--o{ reporting_report_source : run_id
+integration_dataset_version ||--o{ reporting_report_source : dataset_version_id
+reporting_report_run ||--o{ reporting_report_artifact : run_id
+reporting_report_schedule ||--o{ reporting_schedule_recipient : schedule_id
+security_app_user ||--o{ reporting_schedule_recipient : user_id
+reporting_report_artifact ||--o{ reporting_delivery : artifact_id
+security_app_user ||--o{ reporting_delivery : recipient_id
+@enduml

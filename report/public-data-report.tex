@@ -1,0 +1,181 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{amssymb}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{navy}{HTML}{1F3864}
+\definecolor{known}{HTML}{2E7D4F}
+\definecolor{verify}{HTML}{B36B00}
+\definecolor{rule}{HTML}{8A94A6}
+
+\hypersetup{colorlinks=true, urlcolor=navy, linkcolor=navy}
+
+\titleformat{\section}{\Large\bfseries\color{navy}}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\large\bfseries\color{navy}}{\thesubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{1.4em}{0.5em}
+\titlespacing*{\subsection}{0pt}{1.0em}{0.3em}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\setlist{itemsep=0.15em, topsep=0.3em}
+\renewcommand{\arraystretch}{1.25}
+
+\newcommand{\known}{\textcolor{known}{\textbf{Known}}}
+\newcommand{\toverify}{\textcolor{verify}{\textbf{To verify}}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{rule}Alfardan Automotive: Public Data Report}
+\fancyhead[R]{\small\color{rule}Draft, 6 December 2026}
+\fancyfoot[L]{\small\color{rule}CertiMinds Launchpad, internal draft}
+\fancyfoot[R]{\small\color{rule}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+
+\begin{document}
+
+{\Huge\bfseries\color{navy} Alfardan Automotive}\\[0.3em]
+{\LARGE\color{navy} Public Data Report}
+
+\vspace{0.4em}
+Zeyad Awadalla \quad\textbar\quad CertiMinds Launchpad \quad\textbar\quad Draft, 6 December 2026
+
+{\small What real, public data exists on Qatar's car market, what it says about
+Alfardan's brands, and how it is used in the Alfardan Intelligence prototype.}
+
+{\color{rule}\hrule}
+
+%-------------------------------------------------------------
+\section{Overview}
+
+We looked for real, free-to-use data that could replace invented numbers in the
+Automotive screens of the prototype. Qatar's open data portal publishes vehicle
+registrations by make, and a market tracker reports yearly sales. Together they
+describe the market Alfardan sells into.
+
+None of it is Alfardan's own data. Sales, service, stock, parts and customer
+records are not public and still have to come from the Group. The public data
+gives the market around those records: its size, and the place of Alfardan's
+brands in it.
+
+%-------------------------------------------------------------
+\section{What we found}
+
+The first three rows come from the Qatar Open Data portal
+(\href{https://www.data.gov.qa}{data.gov.qa}), under a licence that allows reuse
+with credit. Sales totals come from a market tracker and are estimates.
+
+{\small
+\begin{longtable}{@{}L{4.6cm} L{2.7cm} L{6.1cm} L{1.7cm}@{}}
+\toprule
+\textbf{Data} & \textbf{Publisher} & \textbf{Coverage} & \textbf{Status} \\
+\midrule
+\endhead
+Registered vehicles by make, model year and status & Ministry of Interior & About 266,000 personally owned vehicles. An extract of the register, not all of it. & \known \\
+The same vehicles by owner nationality group, gender and decade of birth & Ministry of Interior & Counts only. No record about an individual owner is stored. & \known \\
+New vehicles registered per year, by licence type & National Planning Council & 2011 to 2022. & \known \\
+New vehicle sales, yearly and half-yearly totals & Focus2Move, Best Selling Cars Blog & About 88,000 sold in 2025. 52,913 in January to September 2026, down 17.4\%. & \toverify \\
+\bottomrule
+\end{longtable}
+}
+
+%-------------------------------------------------------------
+\section{What the data shows}
+
+Alfardan's brands are 7.6\% of the cars on the road in the extract (17,944 of
+235,209 active vehicles). Counting every status, BMW is the largest with 8,438
+vehicles, then Range Rover (4,619), Land Rover (2,728), MINI (2,018), Jaguar
+(1,128), Maserati (796), Ferrari (486) and Aston Martin (258).
+
+\begin{itemize}
+  \item \textbf{About 8\% of recent cars carry an Alfardan brand.} The share is
+        8.3\% of 2024 model-year cars. It peaked at 11.2\% for model year 2021
+        and has slipped since.
+  \item \textbf{Most of the fleet is out of warranty.} 82\% of Alfardan-brand
+        cars in the extract are older than three years (14,735 cars). These
+        owners can choose any workshop, which makes service retention the
+        largest after-sales opportunity.
+  \item \textbf{The cars are younger than average.} Alfardan-brand cars average
+        12.1 years old, against 15.2 years for all makes.
+  \item \textbf{The buyers differ slightly from the average.} Qatari owners
+        are 39\% of Alfardan-brand cars against 37\% for all makes. Women own
+        27\% against 22\%. Owners born in the 1980s are the largest group, at
+        26\% against 24\%.
+  \item \textbf{The market fell in 2026.} Sales dropped from about 7,300 cars a
+        month in 2025 to about 5,900 in January to September 2026. A regional war
+        closed Qatar's airspace and the Strait of Hormuz from 28 February 2026.
+  \item \textbf{Private registrations peaked in 2014.} New private vehicles
+        reached 69,479 that year. The latest official count, for 2022, is
+        59,082.
+\end{itemize}
+
+%-------------------------------------------------------------
+\section{How it is useful}
+
+\begin{itemize}
+  \item \textbf{It makes the prototype credible.} A new screen, Qatar Fleet and
+        Market, shows real registrations with the source printed underneath. A
+        viewer can check every figure.
+  \item \textbf{It corrected our assumptions.} The sample car data assumed a
+        5\% share and a steady market. It is now set to 8\%, a market of 88,000
+        cars in 2025, and the 2026 fall. Sample sales are down 15.5\% on the
+        year as a result.
+  \item \textbf{It gives a benchmark.} When Alfardan's own sales are connected,
+        they can be shown against the market: is each brand gaining or losing
+        share?
+  \item \textbf{It tested the forecasting method.} With the 2026 fall in the
+        data, the sales forecast's typical error rose to 22\%. The simple
+        seasonal method does not foresee market shocks and is not good enough
+        for planning yet.
+\end{itemize}
+
+%-------------------------------------------------------------
+\section{Assumptions and limits}
+
+\textbf{Assumptions}
+
+\begin{itemize}
+  \item \textbf{Make codes LAN and RAN are Land Rover and Range Rover.} The
+        register stores makes as three-letter codes with no key. This is my
+        reading of the codes.
+  \item \textbf{Fleet share stands in for market share.} The 8\% is the share
+        of recent model-year cars still registered, not a count of sales.
+  \item \textbf{October and November 2026 are held at the July to September
+        rate.} No sales figure is published for them yet.
+\end{itemize}
+
+\textbf{Limits}
+
+\begin{itemize}
+  \item \textbf{Market, not company.} Every figure describes Qatar. Vehicle
+        counts include cars bought anywhere, not only from Alfardan.
+  \item \textbf{The vehicle file is an extract.} It holds personally owned
+        vehicles only. Shares and age profiles are reliable; totals are not.
+\end{itemize}
+
+%-------------------------------------------------------------
+\section{Sources}
+
+Checked on 6 December 2026.
+\begin{itemize}
+  \item \href{https://www.data.gov.qa/explore/dataset/vehicle/}{Qatar Open Data: Vehicle, Ministry of Interior} (updated by the publisher June 2025)
+  \item \href{https://www.data.gov.qa/explore/dataset/registered-new-vehicles-and-motor-cycles-by-type-of-license/}{Qatar Open Data: Registered New Vehicles by Type of License, National Planning Council}
+  \item Qatar new vehicle sales: \href{https://www.focus2move.com/qatari-new-vehicles-2025/}{Focus2Move, 2025}; \href{https://bestsellingcarsblog.com/2026/11/qatar-january-september-2026-haval-132-4-tank-14-3-chery-7-ignore-sinking-market-17-4/}{Best Selling Cars Blog, January to September 2026}
+\end{itemize}
+
+\end{document}

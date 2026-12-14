@@ -1,0 +1,2 @@
+model_code,version,artifact_uri,status
+ML-01-02-median6,0.5.0,notebooks/forecasting.ipynb,candidate

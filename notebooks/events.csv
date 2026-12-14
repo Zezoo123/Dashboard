@@ -1,0 +1,12 @@
+name,start,end,group,scope,planned,source
+Gulf blockade begins,2017-06-05,2017-08-31,blockade,auto|hotel,0,
+Covid-19 border closure,2020-03-01,2021-06-30,covid,auto|hotel,0,
+FIFA Arab Cup 2021,2021-11-30,2021-12-18,tournament,hotel,1,
+FIFA World Cup,2022-11-20,2022-12-18,worldcup,auto|hotel,1,
+Expo 2023 Doha,2023-10-02,2024-03-28,expo,hotel,1,
+AFC Asian Cup,2024-01-12,2024-02-10,tournament,hotel,1,
+Personal car imports allowed,2025-01-01,2025-01-31,policy,auto,0,https://thepeninsulaqatar.com/article/08/01/2025/ministry-permits-individuals-to-directly-import-vehicles-mandates-warranty-from-dealers
+Airspace briefly closed,2025-06-23,2025-06-23,war,hotel,0,
+FIFA Arab Cup 2025,2025-12-01,2025-12-18,tournament,hotel,1,
+Regional war: airspace and Hormuz shut,2026-02-28,2026-06-30,war,auto|hotel,0,https://www.thenationalnews.com/travel/2026/04/20/qatar-resumes-flights-for-foreign-airlines-after-weeks-of-disruption/
+FIFA U-17 World Cup and Qatar Grand Prix,2026-11-19,2026-12-13,tournament,hotel,1,https://thepeninsulaqatar.com/article/02/12/2026/qatar-calendar-unveils-action-packed-december-programme-featuring-sports-culture-and-entertainment

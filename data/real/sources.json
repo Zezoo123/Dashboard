@@ -1,0 +1,66 @@
+{
+  "fetched": "2026-12-02",
+  "portal": "https://www.data.gov.qa",
+  "sources": [
+    {
+      "file": "hotel_performance.csv",
+      "dataset": "accommodation-data-by-segment-date-and-key-metrics-supply-demand-occupancy-adr-revpar",
+      "title": "Accommodation Data by Segment, Date, and Key Metrics (Supply, Demand, Occupancy, ADR, RevPAR)",
+      "publisher": "Qatar Tourism",
+      "licence": "CC BY",
+      "modified": "2025-05-27",
+      "rows": 945,
+      "url": "https://www.data.gov.qa/explore/dataset/accommodation-data-by-segment-date-and-key-metrics-supply-demand-occupancy-adr-revpar/"
+    },
+    {
+      "file": "fleet_by_make_year.csv",
+      "dataset": "vehicle",
+      "title": "Vehicle",
+      "publisher": "Ministry of Interior",
+      "licence": "CC BY",
+      "modified": "2025-06-11",
+      "rows": 8196,
+      "url": "https://www.data.gov.qa/explore/dataset/vehicle/"
+    },
+    {
+      "file": "fleet_owners.csv",
+      "dataset": "vehicle",
+      "title": "Vehicle",
+      "publisher": "Ministry of Interior",
+      "licence": "CC BY",
+      "modified": "2025-06-11",
+      "rows": 9193,
+      "url": "https://www.data.gov.qa/explore/dataset/vehicle/"
+    },
+    {
+      "file": "new_vehicles_by_licence.csv",
+      "dataset": "registered-new-vehicles-and-motor-cycles-by-type-of-license",
+      "title": "Registered New Vehicles and Motor Cycles by Type of License",
+      "publisher": "National Planning Council",
+      "licence": "CC BY",
+      "modified": "2026-04-27",
+      "rows": 108,
+      "url": "https://www.data.gov.qa/explore/dataset/registered-new-vehicles-and-motor-cycles-by-type-of-license/"
+    },
+    {
+      "file": "cpi_monthly.csv",
+      "dataset": "consumer-price-index-cpi-by-expenditure-group-monthly",
+      "title": "Consumer Price Index (CPI) by Expenditure Group - Monthly",
+      "publisher": "National Planning Council",
+      "licence": "CC BY",
+      "modified": "2026-08-02",
+      "rows": 936,
+      "url": "https://www.data.gov.qa/explore/dataset/consumer-price-index-cpi-by-expenditure-group-monthly/"
+    },
+    {
+      "file": "vehicles_parts_trade.csv",
+      "dataset": "trade-data-for-vehicles-and-parts-non-rail",
+      "title": "Trade Data for Vehicles and Parts (Non-Rail)",
+      "publisher": "Ministry of Commerce and Industry",
+      "licence": "CC BY",
+      "modified": "2026-10-29",
+      "rows": 5,
+      "url": "https://www.data.gov.qa/explore/dataset/trade-data-for-vehicles-and-parts-non-rail/"
+    }
+  ]
+}

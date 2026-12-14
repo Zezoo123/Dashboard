@@ -1,0 +1,385 @@
+model_version,metric_name,metric_value,observed_at,context
+ML-01-02-median6@0.5.0,MAE,18479619.5108,2026-12-09T06:36:02+00:00,target=auto_revenue;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,17578596.0693,2026-12-09T06:36:02+00:00,target=car_revenue;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,49.8355,2026-12-09T06:36:02+00:00,target=car_units;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,2004.75,2026-12-09T06:36:02+00:00,target=market_car_imports;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,6019796.072,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,112.4142,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,1385515.283,2026-12-09T06:36:02+00:00,target=service_revenue;member=seasonal_naive;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,230.0818,2026-12-09T06:36:02+00:00,target=service_visits;member=seasonal_naive;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,11813449.7278,2026-12-09T06:36:02+00:00,target=auto_revenue;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,11612141.8556,2026-12-09T06:36:02+00:00,target=car_revenue;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,33.6062,2026-12-09T06:36:02+00:00,target=car_units;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,1448.6033,2026-12-09T06:36:02+00:00,target=market_car_imports;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,6827856.993,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,82.7738,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,1372364.1608,2026-12-09T06:36:02+00:00,target=service_revenue;member=ets;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,224.6484,2026-12-09T06:36:02+00:00,target=service_visits;member=ets;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,12211587.2947,2026-12-09T06:36:02+00:00,target=auto_revenue;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,12192731.4732,2026-12-09T06:36:02+00:00,target=car_revenue;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,37.6096,2026-12-09T06:36:02+00:00,target=car_units;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,1456.5513,2026-12-09T06:36:02+00:00,target=market_car_imports;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,5853840.0993,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,83.2987,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,548595.0236,2026-12-09T06:36:02+00:00,target=service_revenue;member=theta;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,91.9044,2026-12-09T06:36:02+00:00,target=service_visits;member=theta;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,15491811.3733,2026-12-09T06:36:02+00:00,target=auto_revenue;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,14940475.9493,2026-12-09T06:36:02+00:00,target=car_revenue;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,39.4061,2026-12-09T06:36:02+00:00,target=car_units;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,2171.3587,2026-12-09T06:36:02+00:00,target=market_car_imports;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,6919670.2318,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,102.0469,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,1046021.2527,2026-12-09T06:36:02+00:00,target=service_revenue;member=sarima;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,184.2008,2026-12-09T06:36:02+00:00,target=service_visits;member=sarima;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,14037581.5072,2026-12-09T06:36:02+00:00,target=auto_revenue;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,13505016.5875,2026-12-09T06:36:02+00:00,target=car_revenue;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,43.6927,2026-12-09T06:36:02+00:00,target=car_units;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,1658.3952,2026-12-09T06:36:02+00:00,target=market_car_imports;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,5618148.6812,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,78.73,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,651740.0062,2026-12-09T06:36:02+00:00,target=service_revenue;member=ridge;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,109.5926,2026-12-09T06:36:02+00:00,target=service_visits;member=ridge;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,13401753.2786,2026-12-09T06:36:02+00:00,target=auto_revenue;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,12910735.9428,2026-12-09T06:36:02+00:00,target=car_revenue;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,44.7571,2026-12-09T06:36:02+00:00,target=car_units;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,1938.5597,2026-12-09T06:36:02+00:00,target=market_car_imports;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,8497521.2228,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,88.3611,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,703498.8431,2026-12-09T06:36:02+00:00,target=service_revenue;member=boosting;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,117.5391,2026-12-09T06:36:02+00:00,target=service_visits;member=boosting;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,16687975.2178,2026-12-09T06:36:02+00:00,target=auto_revenue;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,12910735.9428,2026-12-09T06:36:02+00:00,target=car_revenue;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,50.0588,2026-12-09T06:36:02+00:00,target=car_units;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,1646.3288,2026-12-09T06:36:02+00:00,target=market_car_imports;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,8497521.2228,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,83.9864,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,703498.8431,2026-12-09T06:36:02+00:00,target=service_revenue;member=pooled;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,117.5391,2026-12-09T06:36:02+00:00,target=service_visits;member=pooled;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,12715301.4964,2026-12-09T06:36:02+00:00,target=auto_revenue;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,12242746.5857,2026-12-09T06:36:02+00:00,target=car_revenue;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,39.3023,2026-12-09T06:36:02+00:00,target=car_units;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,1595.6518,2026-12-09T06:36:02+00:00,target=market_car_imports;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,5784778.4664,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,82.1102,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,426961.316,2026-12-09T06:36:02+00:00,target=service_revenue;member=median_of_six;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAE,70.2869,2026-12-09T06:36:02+00:00,target=service_visits;member=median_of_six;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,21863372.1912,2026-12-09T06:36:02+00:00,target=auto_revenue;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,21197420.7294,2026-12-09T06:36:02+00:00,target=car_revenue;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,61.3373,2026-12-09T06:36:02+00:00,target=car_units;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,2517.6916,2026-12-09T06:36:02+00:00,target=market_car_imports;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,7783927.8087,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,144.5099,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,1550360.9935,2026-12-09T06:36:02+00:00,target=service_revenue;member=seasonal_naive;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,258.5097,2026-12-09T06:36:02+00:00,target=service_visits;member=seasonal_naive;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,16671188.3458,2026-12-09T06:36:02+00:00,target=auto_revenue;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,16495110.8709,2026-12-09T06:36:02+00:00,target=car_revenue;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,47.4916,2026-12-09T06:36:02+00:00,target=car_units;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,1861.1015,2026-12-09T06:36:02+00:00,target=market_car_imports;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,8551094.3461,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,108.974,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,1650578.101,2026-12-09T06:36:02+00:00,target=service_revenue;member=ets;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,272.3844,2026-12-09T06:36:02+00:00,target=service_visits;member=ets;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,18284894.4552,2026-12-09T06:36:02+00:00,target=auto_revenue;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,18264957.9571,2026-12-09T06:36:02+00:00,target=car_revenue;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,53.4859,2026-12-09T06:36:02+00:00,target=car_units;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,1882.6565,2026-12-09T06:36:02+00:00,target=market_car_imports;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,7325359.6698,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,109.5599,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,657192.1239,2026-12-09T06:36:02+00:00,target=service_revenue;member=theta;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,109.0736,2026-12-09T06:36:02+00:00,target=service_visits;member=theta;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,21255424.6702,2026-12-09T06:36:02+00:00,target=auto_revenue;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,20308122.228,2026-12-09T06:36:02+00:00,target=car_revenue;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,52.6427,2026-12-09T06:36:02+00:00,target=car_units;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,2647.7357,2026-12-09T06:36:02+00:00,target=market_car_imports;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,8731139.8771,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,135.2607,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,1304328.0487,2026-12-09T06:36:02+00:00,target=service_revenue;member=sarima;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,231.8253,2026-12-09T06:36:02+00:00,target=service_visits;member=sarima;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,18658486.3126,2026-12-09T06:36:02+00:00,target=auto_revenue;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,18188705.9036,2026-12-09T06:36:02+00:00,target=car_revenue;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,55.1235,2026-12-09T06:36:02+00:00,target=car_units;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,2157.1506,2026-12-09T06:36:02+00:00,target=market_car_imports;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,7090284.1352,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,106.8231,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,964891.1599,2026-12-09T06:36:02+00:00,target=service_revenue;member=ridge;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,162.5369,2026-12-09T06:36:02+00:00,target=service_visits;member=ridge;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,17417001.365,2026-12-09T06:36:02+00:00,target=auto_revenue;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,17173807.1222,2026-12-09T06:36:02+00:00,target=car_revenue;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,56.0104,2026-12-09T06:36:02+00:00,target=car_units;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,2449.5144,2026-12-09T06:36:02+00:00,target=market_car_imports;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,17965008.1507,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,117.3058,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,1025895.3108,2026-12-09T06:36:02+00:00,target=service_revenue;member=boosting;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,170.4816,2026-12-09T06:36:02+00:00,target=service_visits;member=boosting;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,21801093.4483,2026-12-09T06:36:02+00:00,target=auto_revenue;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,17173807.1222,2026-12-09T06:36:02+00:00,target=car_revenue;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,62.7769,2026-12-09T06:36:02+00:00,target=car_units;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,2064.0192,2026-12-09T06:36:02+00:00,target=market_car_imports;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,17965008.1507,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,112.0208,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,1025895.3108,2026-12-09T06:36:02+00:00,target=service_revenue;member=pooled;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,170.4816,2026-12-09T06:36:02+00:00,target=service_visits;member=pooled;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,17602048.6817,2026-12-09T06:36:02+00:00,target=auto_revenue;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,17080031.4527,2026-12-09T06:36:02+00:00,target=car_revenue;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,51.5392,2026-12-09T06:36:02+00:00,target=car_units;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,2048.423,2026-12-09T06:36:02+00:00,target=market_car_imports;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,7080597.2903,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,109.6983,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,622758.4029,2026-12-09T06:36:02+00:00,target=service_revenue;member=median_of_six;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,RMSE,104.0211,2026-12-09T06:36:02+00:00,target=service_visits;member=median_of_six;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,9.5842,2026-12-09T06:36:02+00:00,target=auto_revenue;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,9.6027,2026-12-09T06:36:02+00:00,target=car_revenue;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,9.6683,2026-12-09T06:36:02+00:00,target=car_units;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,26.6777,2026-12-09T06:36:02+00:00,target=market_car_imports;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,13.3778,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,47.3467,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,15.3865,2026-12-09T06:36:02+00:00,target=service_revenue;member=seasonal_naive;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,15.2049,2026-12-09T06:36:02+00:00,target=service_visits;member=seasonal_naive;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,6.2279,2026-12-09T06:36:02+00:00,target=auto_revenue;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,6.4255,2026-12-09T06:36:02+00:00,target=car_revenue;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,6.4582,2026-12-09T06:36:02+00:00,target=car_units;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,21.2033,2026-12-09T06:36:02+00:00,target=market_car_imports;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,14.8608,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,35.4353,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,14.4562,2026-12-09T06:36:02+00:00,target=service_revenue;member=ets;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,14.1083,2026-12-09T06:36:02+00:00,target=service_visits;member=ets;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,6.4794,2026-12-09T06:36:02+00:00,target=auto_revenue;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,6.8077,2026-12-09T06:36:02+00:00,target=car_revenue;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,7.3172,2026-12-09T06:36:02+00:00,target=car_units;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,20.5723,2026-12-09T06:36:02+00:00,target=market_car_imports;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,12.5708,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,35.6624,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,5.914,2026-12-09T06:36:02+00:00,target=service_revenue;member=theta;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,5.8935,2026-12-09T06:36:02+00:00,target=service_visits;member=theta;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,8.3756,2026-12-09T06:36:02+00:00,target=auto_revenue;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,8.4871,2026-12-09T06:36:02+00:00,target=car_revenue;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,7.7316,2026-12-09T06:36:02+00:00,target=car_units;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,30.4688,2026-12-09T06:36:02+00:00,target=market_car_imports;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,14.9764,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,37.8974,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,11.2051,2026-12-09T06:36:02+00:00,target=service_revenue;member=sarima;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,11.7395,2026-12-09T06:36:02+00:00,target=service_visits;member=sarima;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,7.3906,2026-12-09T06:36:02+00:00,target=auto_revenue;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,7.478,2026-12-09T06:36:02+00:00,target=car_revenue;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,8.4473,2026-12-09T06:36:02+00:00,target=car_units;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,21.6201,2026-12-09T06:36:02+00:00,target=market_car_imports;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,12.9506,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,34.7565,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,7.3829,2026-12-09T06:36:02+00:00,target=service_revenue;member=ridge;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,7.3667,2026-12-09T06:36:02+00:00,target=service_visits;member=ridge;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,6.9917,2026-12-09T06:36:02+00:00,target=auto_revenue;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,7.0767,2026-12-09T06:36:02+00:00,target=car_revenue;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,8.6425,2026-12-09T06:36:02+00:00,target=car_units;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,26.1327,2026-12-09T06:36:02+00:00,target=market_car_imports;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,19.0059,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,37.0012,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,7.8968,2026-12-09T06:36:02+00:00,target=service_revenue;member=boosting;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,7.8516,2026-12-09T06:36:02+00:00,target=service_visits;member=boosting;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,8.838,2026-12-09T06:36:02+00:00,target=auto_revenue;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,7.0767,2026-12-09T06:36:02+00:00,target=car_revenue;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,9.7568,2026-12-09T06:36:02+00:00,target=car_units;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,23.294,2026-12-09T06:36:02+00:00,target=market_car_imports;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,19.0059,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,36.808,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,7.8968,2026-12-09T06:36:02+00:00,target=service_revenue;member=pooled;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,7.8516,2026-12-09T06:36:02+00:00,target=service_visits;member=pooled;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,6.7322,2026-12-09T06:36:02+00:00,target=auto_revenue;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,6.7898,2026-12-09T06:36:02+00:00,target=car_revenue;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,7.6472,2026-12-09T06:36:02+00:00,target=car_units;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,21.7761,2026-12-09T06:36:02+00:00,target=market_car_imports;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,12.7604,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,34.4308,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,4.8219,2026-12-09T06:36:02+00:00,target=service_revenue;member=median_of_six;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MAPE %,4.7325,2026-12-09T06:36:02+00:00,target=service_visits;member=median_of_six;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,9.4503,2026-12-09T06:36:02+00:00,target=auto_revenue;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,9.4031,2026-12-09T06:36:02+00:00,target=car_revenue;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,9.1614,2026-12-09T06:36:02+00:00,target=car_units;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,28.8109,2026-12-09T06:36:02+00:00,target=market_car_imports;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,13.3034,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,47.7493,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,14.7702,2026-12-09T06:36:02+00:00,target=service_revenue;member=seasonal_naive;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,14.5979,2026-12-09T06:36:02+00:00,target=service_visits;member=seasonal_naive;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,6.0413,2026-12-09T06:36:02+00:00,target=auto_revenue;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,6.2115,2026-12-09T06:36:02+00:00,target=car_revenue;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,6.1779,2026-12-09T06:36:02+00:00,target=car_units;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,20.8183,2026-12-09T06:36:02+00:00,target=market_car_imports;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,15.0892,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,35.1592,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,14.63,2026-12-09T06:36:02+00:00,target=service_revenue;member=ets;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,14.2531,2026-12-09T06:36:02+00:00,target=service_visits;member=ets;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,6.2449,2026-12-09T06:36:02+00:00,target=auto_revenue;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,6.5221,2026-12-09T06:36:02+00:00,target=car_revenue;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,6.9139,2026-12-09T06:36:02+00:00,target=car_units;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,20.9326,2026-12-09T06:36:02+00:00,target=market_car_imports;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,12.9367,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,35.3822,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,5.8483,2026-12-09T06:36:02+00:00,target=service_revenue;member=theta;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,5.831,2026-12-09T06:36:02+00:00,target=service_visits;member=theta;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,7.9224,2026-12-09T06:36:02+00:00,target=auto_revenue;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,7.9919,2026-12-09T06:36:02+00:00,target=car_revenue;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,7.2441,2026-12-09T06:36:02+00:00,target=car_units;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,31.2053,2026-12-09T06:36:02+00:00,target=market_car_imports;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,15.2921,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,43.3457,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,11.1511,2026-12-09T06:36:02+00:00,target=service_revenue;member=sarima;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,11.6869,2026-12-09T06:36:02+00:00,target=service_visits;member=sarima;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,7.1787,2026-12-09T06:36:02+00:00,target=auto_revenue;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,7.224,2026-12-09T06:36:02+00:00,target=car_revenue;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,8.0321,2026-12-09T06:36:02+00:00,target=car_units;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,23.8333,2026-12-09T06:36:02+00:00,target=market_car_imports;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,12.4158,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,33.4415,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,6.9478,2026-12-09T06:36:02+00:00,target=service_revenue;member=ridge;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,6.9533,2026-12-09T06:36:02+00:00,target=service_visits;member=ridge;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,6.8535,2026-12-09T06:36:02+00:00,target=auto_revenue;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,6.9062,2026-12-09T06:36:02+00:00,target=car_revenue;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,8.2278,2026-12-09T06:36:02+00:00,target=car_units;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,27.8596,2026-12-09T06:36:02+00:00,target=market_car_imports;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,18.779,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,37.5325,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,7.4996,2026-12-09T06:36:02+00:00,target=service_revenue;member=boosting;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,7.4574,2026-12-09T06:36:02+00:00,target=service_visits;member=boosting;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,7.4258,2026-12-09T06:36:02+00:00,target=auto_revenue;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,6.9062,2026-12-09T06:36:02+00:00,target=car_revenue;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,8.0073,2026-12-09T06:36:02+00:00,target=car_units;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,23.6599,2026-12-09T06:36:02+00:00,target=market_car_imports;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,18.779,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,35.6743,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,7.4996,2026-12-09T06:36:02+00:00,target=service_revenue;member=pooled;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,7.4574,2026-12-09T06:36:02+00:00,target=service_visits;member=pooled;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,6.5025,2026-12-09T06:36:02+00:00,target=auto_revenue;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,6.5488,2026-12-09T06:36:02+00:00,target=car_revenue;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,7.225,2026-12-09T06:36:02+00:00,target=car_units;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,22.9316,2026-12-09T06:36:02+00:00,target=market_car_imports;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,12.784,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,34.8774,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,4.5516,2026-12-09T06:36:02+00:00,target=service_revenue;member=median_of_six;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,WAPE %,4.4595,2026-12-09T06:36:02+00:00,target=service_visits;member=median_of_six;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,0.0771,2026-12-09T06:36:02+00:00,target=auto_revenue;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,0.9164,2026-12-09T06:36:02+00:00,target=car_revenue;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,3.4093,2026-12-09T06:36:02+00:00,target=car_units;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-27.6874,2026-12-09T06:36:02+00:00,target=market_car_imports;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-4.3027,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-7.6022,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-14.7702,2026-12-09T06:36:02+00:00,target=service_revenue;member=seasonal_naive;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-14.5979,2026-12-09T06:36:02+00:00,target=service_visits;member=seasonal_naive;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,1.4916,2026-12-09T06:36:02+00:00,target=auto_revenue;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,1.3565,2026-12-09T06:36:02+00:00,target=car_revenue;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,0.7357,2026-12-09T06:36:02+00:00,target=car_units;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-6.8412,2026-12-09T06:36:02+00:00,target=market_car_imports;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-5.616,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-11.9279,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,1.5086,2026-12-09T06:36:02+00:00,target=service_revenue;member=ets;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,1.6684,2026-12-09T06:36:02+00:00,target=service_visits;member=ets;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,1.4473,2026-12-09T06:36:02+00:00,target=auto_revenue;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,1.4747,2026-12-09T06:36:02+00:00,target=car_revenue;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,1.4995,2026-12-09T06:36:02+00:00,target=car_units;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-11.9647,2026-12-09T06:36:02+00:00,target=market_car_imports;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-5.8632,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-12.0032,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,3.6811,2026-12-09T06:36:02+00:00,target=service_revenue;member=theta;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,3.8024,2026-12-09T06:36:02+00:00,target=service_visits;member=theta;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,5.8724,2026-12-09T06:36:02+00:00,target=auto_revenue;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,5.6772,2026-12-09T06:36:02+00:00,target=car_revenue;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,3.613,2026-12-09T06:36:02+00:00,target=car_units;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-27.8608,2026-12-09T06:36:02+00:00,target=market_car_imports;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-7.0952,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-32.0553,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,8.2686,2026-12-09T06:36:02+00:00,target=service_revenue;member=sarima;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,8.9901,2026-12-09T06:36:02+00:00,target=service_visits;member=sarima;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,0.7092,2026-12-09T06:36:02+00:00,target=auto_revenue;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,0.9413,2026-12-09T06:36:02+00:00,target=car_revenue;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,1.8149,2026-12-09T06:36:02+00:00,target=car_units;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-20.5151,2026-12-09T06:36:02+00:00,target=market_car_imports;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,1.5746,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-9.7295,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-1.1457,2026-12-09T06:36:02+00:00,target=service_revenue;member=ridge;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-1.2904,2026-12-09T06:36:02+00:00,target=service_visits;member=ridge;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,0.3504,2026-12-09T06:36:02+00:00,target=auto_revenue;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,0.6213,2026-12-09T06:36:02+00:00,target=car_revenue;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,2.2952,2026-12-09T06:36:02+00:00,target=car_units;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-24.7528,2026-12-09T06:36:02+00:00,target=market_car_imports;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,5.4665,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-17.2679,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-6.2574,2026-12-09T06:36:02+00:00,target=service_revenue;member=boosting;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-6.0962,2026-12-09T06:36:02+00:00,target=service_visits;member=boosting;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,2.7472,2026-12-09T06:36:02+00:00,target=auto_revenue;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,0.6213,2026-12-09T06:36:02+00:00,target=car_revenue;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,2.9029,2026-12-09T06:36:02+00:00,target=car_units;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-19.1564,2026-12-09T06:36:02+00:00,target=market_car_imports;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,5.4665,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-12.1376,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-6.2574,2026-12-09T06:36:02+00:00,target=service_revenue;member=pooled;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-6.0962,2026-12-09T06:36:02+00:00,target=service_visits;member=pooled;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,1.9806,2026-12-09T06:36:02+00:00,target=auto_revenue;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,1.5663,2026-12-09T06:36:02+00:00,target=car_revenue;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,2.3871,2026-12-09T06:36:02+00:00,target=car_units;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-18.7719,2026-12-09T06:36:02+00:00,target=market_car_imports;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-2.8616,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-14.6433,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-1.512,2026-12-09T06:36:02+00:00,target=service_revenue;member=median_of_six;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,bias %,-1.5193,2026-12-09T06:36:02+00:00,target=service_visits;member=median_of_six;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,1.1096,2026-12-09T06:36:02+00:00,target=auto_revenue;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,1.1391,2026-12-09T06:36:02+00:00,target=car_revenue;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,1.2649,2026-12-09T06:36:02+00:00,target=car_units;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,1.2963,2026-12-09T06:36:02+00:00,target=market_car_imports;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.4158,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.793,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=seasonal_naive;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.7306,2026-12-09T06:36:02+00:00,target=service_revenue;member=seasonal_naive;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.7244,2026-12-09T06:36:02+00:00,target=service_visits;member=seasonal_naive;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.7094,2026-12-09T06:36:02+00:00,target=auto_revenue;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.7525,2026-12-09T06:36:02+00:00,target=car_revenue;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.8529,2026-12-09T06:36:02+00:00,target=car_units;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.9367,2026-12-09T06:36:02+00:00,target=market_car_imports;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.4716,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.5839,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=ets;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.7236,2026-12-09T06:36:02+00:00,target=service_revenue;member=ets;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.7072,2026-12-09T06:36:02+00:00,target=service_visits;member=ets;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.7333,2026-12-09T06:36:02+00:00,target=auto_revenue;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.7901,2026-12-09T06:36:02+00:00,target=car_revenue;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.9546,2026-12-09T06:36:02+00:00,target=car_units;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.9418,2026-12-09T06:36:02+00:00,target=market_car_imports;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.4043,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.5876,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=theta;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.2893,2026-12-09T06:36:02+00:00,target=service_revenue;member=theta;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.2893,2026-12-09T06:36:02+00:00,target=service_visits;member=theta;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.9302,2026-12-09T06:36:02+00:00,target=auto_revenue;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.9681,2026-12-09T06:36:02+00:00,target=car_revenue;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,1.0002,2026-12-09T06:36:02+00:00,target=car_units;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,1.404,2026-12-09T06:36:02+00:00,target=market_car_imports;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.4779,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.7199,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=sarima;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.5516,2026-12-09T06:36:02+00:00,target=service_revenue;member=sarima;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.5799,2026-12-09T06:36:02+00:00,target=service_visits;member=sarima;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.8429,2026-12-09T06:36:02+00:00,target=auto_revenue;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.8751,2026-12-09T06:36:02+00:00,target=car_revenue;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,1.109,2026-12-09T06:36:02+00:00,target=car_units;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,1.0723,2026-12-09T06:36:02+00:00,target=market_car_imports;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.388,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.5554,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=ridge;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.3437,2026-12-09T06:36:02+00:00,target=service_revenue;member=ridge;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.345,2026-12-09T06:36:02+00:00,target=service_visits;member=ridge;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.8047,2026-12-09T06:36:02+00:00,target=auto_revenue;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.8366,2026-12-09T06:36:02+00:00,target=car_revenue;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,1.136,2026-12-09T06:36:02+00:00,target=car_units;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,1.2535,2026-12-09T06:36:02+00:00,target=market_car_imports;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.5869,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.6234,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=boosting;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.3709,2026-12-09T06:36:02+00:00,target=service_revenue;member=boosting;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.37,2026-12-09T06:36:02+00:00,target=service_visits;member=boosting;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,1.002,2026-12-09T06:36:02+00:00,target=auto_revenue;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.8366,2026-12-09T06:36:02+00:00,target=car_revenue;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,1.2705,2026-12-09T06:36:02+00:00,target=car_units;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,1.0645,2026-12-09T06:36:02+00:00,target=market_car_imports;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.5869,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.5925,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=pooled;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.3709,2026-12-09T06:36:02+00:00,target=service_revenue;member=pooled;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.37,2026-12-09T06:36:02+00:00,target=service_visits;member=pooled;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.7635,2026-12-09T06:36:02+00:00,target=auto_revenue;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.7933,2026-12-09T06:36:02+00:00,target=car_revenue;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.9975,2026-12-09T06:36:02+00:00,target=car_units;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,1.0318,2026-12-09T06:36:02+00:00,target=market_car_imports;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.3995,2026-12-09T06:36:02+00:00,target=market_parts_imports;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.5793,2026-12-09T06:36:02+00:00,target=premium_car_imports;member=median_of_six;horizon=1-6;n=231;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.2251,2026-12-09T06:36:02+00:00,target=service_revenue;member=median_of_six;horizon=1-6;n=159;method=rolling-origin replay
+ML-01-02-median6@0.5.0,MASE,0.2213,2026-12-09T06:36:02+00:00,target=service_visits;member=median_of_six;horizon=1-6;n=159;method=rolling-origin replay

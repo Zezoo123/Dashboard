@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alfardan Intelligence presenter guide</title>
+<meta name="claude:search" content="A presenter's guide to the 50 screens of the Alfardan Intelligence prototype. For each screen it says what the screen does, how to use it and what data it is built on: sample, real public, model run or illustrative. Search by name or code and filter by menu area or data kind. A reference sheet, screen walkthrough, demo notes.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout idea: a sticky control bar over one scanning column of screen cards, grouped by menu area. */
+:root {
+  --bg: #f3f5f9; --surface: #ffffff; --ink: #121b33; --muted: #56617c; --line: #d6dbe7;
+  --accent: #8a6412; --accent-soft: #f4ead2;
+  --sample: #0b7a63; --sample-bg: #dff3ed; --public: #1d56c4; --public-bg: #e1eafc;
+  --model: #6b3fc0; --model-bg: #ece4fb; --concept: #5d6577; --concept-bg: #e6e8ee;
+  --display: "IBM Plex Sans Condensed", "Arial Narrow", Arial, sans-serif;
+  --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0b1226; --surface: #131c38; --ink: #e9edf7; --muted: #9aa6c2; --line: #27335a;
+  --accent: #e0b55a; --accent-soft: #33290f;
+  --sample: #4fd1b3; --sample-bg: #0f3a33; --public: #7fa8ff; --public-bg: #172a57;
+  --model: #b79cf5; --model-bg: #2b2052; --concept: #a7b0c4; --concept-bg: #262e45;
+  color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #0b1226; --surface: #131c38; --ink: #e9edf7; --muted: #9aa6c2; --line: #27335a;
+  --accent: #e0b55a; --accent-soft: #33290f;
+  --sample: #4fd1b3; --sample-bg: #0f3a33; --public: #7fa8ff; --public-bg: #172a57;
+  --model: #b79cf5; --model-bg: #2b2052; --concept: #a7b0c4; --concept-bg: #262e45;
+  color-scheme: dark; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 var(--body); }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px 64px; }
+header { padding: 36px 0 20px; }
+.eyebrow { font: 600 13px var(--body); letter-spacing: .09em; text-transform: uppercase; color: var(--accent); margin: 0 0 6px; }
+h1 { font: 700 38px/1.1 var(--display); margin: 0 0 10px; text-wrap: balance; }
+.lede { color: var(--muted); max-width: 66ch; margin: 0; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 22px 0 0; padding: 0; list-style: none; }
+.facts li { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+.facts b { display: block; font: 700 26px/1.1 var(--display); font-variant-numeric: tabular-nums; }
+.facts span { color: var(--muted); font-size: 14px; }
+h2 { font: 700 22px/1.2 var(--display); margin: 34px 0 12px; text-wrap: balance; }
+.kinds { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.kind { background: var(--surface); border: 1px solid var(--line); border-left-width: 5px; border-radius: 10px; padding: 12px 14px; }
+.kind h3 { margin: 0 0 4px; font: 600 15px var(--body); }
+.kind p { margin: 0; color: var(--muted); font-size: 14.5px; }
+.k-sample { border-left-color: var(--sample); } .k-public { border-left-color: var(--public); } .k-model { border-left-color: var(--model); } .k-concept { border-left-color: var(--concept); }
+.note { background: var(--accent-soft); border-radius: 10px; padding: 12px 16px; margin: 14px 0 0; max-width: 78ch; }
+.note b { color: var(--accent); }
+.bar { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); margin: 30px -20px 0; padding: 12px 20px; display: flex; flex-direction: column; gap: 10px; }
+.bar input { width: 100%; font: 16px var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.chips .lab { font-size: 13px; color: var(--muted); margin-right: 4px; min-width: 38px; }
+.chip { font: 500 13.5px var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 5px 11px; cursor: pointer; }
+.chip:hover { border-color: var(--accent); }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.bar input:focus-visible, .chip:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.count { font-size: 14px; color: var(--muted); margin: 14px 0 0; }
+.area { font: 700 20px/1.2 var(--display); margin: 28px 0 10px; padding-bottom: 6px; border-bottom: 2px solid var(--line); }
+.list { display: flex; flex-direction: column; gap: 10px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+.card.concept { border-style: dashed; }
+.top { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; }
+.code { font: 500 13px var(--mono); color: var(--accent); min-width: 34px; }
+.card h3 { font: 600 18px/1.25 var(--body); margin: 0; flex: 1 1 260px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag { font: 600 12px var(--body); border-radius: 999px; padding: 3px 9px; white-space: nowrap; }
+.t-sample { color: var(--sample); background: var(--sample-bg); } .t-public { color: var(--public); background: var(--public-bg); }
+.t-model { color: var(--model); background: var(--model-bg); } .t-concept { color: var(--concept); background: var(--concept-bg); }
+dl { display: grid; grid-template-columns: 108px 1fr; gap: 6px 14px; margin: 12px 0 0; }
+dt { font: 600 13px var(--body); color: var(--muted); padding-top: 2px; }
+dd { margin: 0; max-width: 70ch; }
+.path { font: 500 13px var(--mono); color: var(--muted); text-decoration: none; overflow-wrap: anywhere; }
+.path:hover { color: var(--accent); text-decoration: underline; }
+.empty { color: var(--muted); padding: 24px 0; }
+footer { color: var(--muted); font-size: 14px; margin-top: 36px; border-top: 1px solid var(--line); padding-top: 14px; max-width: 78ch; }
+@media (max-width: 560px) { h1 { font-size: 30px; } dl { grid-template-columns: 1fr; gap: 2px; } dt { padding-top: 8px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Presenter guide · 14 December 2026</p>
+    <h1>Alfardan Intelligence: every screen, what it does and what it runs on</h1>
+    <p class="lede">A reference to keep open while presenting the prototype. Find a screen, then read what it does, how to use it and which data is behind it.</p>
+    <ul class="facts">
+      <li><b>50</b><span>screens in the menu</span></li>
+      <li><b>39</b><span>built and calculated from data</span></li>
+      <li><b>11</b><span>concept mock-ups, no data yet</span></li>
+      <li><b>122,532</b><span>rows of sample data</span></li>
+      <li><b>21</b><span>real public files downloaded</span></li>
+      <li><b>0</b><span>rows of Alfardan data</span></li>
+    </ul>
+  </header>
+
+  <h2>The four kinds of data</h2>
+  <div class="kinds">
+    <div class="kind k-sample"><h3>Sample</h3><p>Made-up dealership records: cars sold, workshop visits, parts, stock, prices. Written by a generator script with fixed seeds, so the files are the same every time.</p></div>
+    <div class="kind k-public"><h3>Real public</h3><p>Published figures for Qatar, downloaded from the Qatar Open Data portal, plus one oil-price series from the US Federal Reserve.</p></div>
+    <div class="kind k-model"><h3>Model run</h3><p>Forecasts and their test results, read from the forecasting notebook's run of 9 December 2026. Trained on both sample and real public data.</p></div>
+    <div class="kind k-concept"><h3>Illustrative</h3><p>A mock-up. The numbers are placeholders, not calculated from anything. Labelled as a concept on the screen.</p></div>
+  </div>
+  <p class="note"><b>If asked about web scraping:</b> nothing is scraped from web pages. The real data comes through the open data portal's official download service, under a licence (CC BY) that allows reuse with credit. From news sites the project keeps only links: six dated events cite an article. Screen S36 lists every download and every cited article.</p>
+
+  <div class="bar" role="search">
+    <input id="q" type="search" placeholder="Search by name, code or word, for example S18, warranty, forecast" aria-label="Search screens">
+    <div class="chips" id="areas"><span class="lab">Area</span></div>
+    <div class="chips" id="kinds"><span class="lab">Data</span></div>
+  </div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <div id="out"></div>
+
+  <footer>Checked on 14 December 2026: all 50 screens load and none shows a broken value; the project's 140 automated tests pass. Every built screen except the Copilot also carries advanced charts (bridge, treemap, flow, small multiples, dumbbell, box plot, funnel, heat table) with exact values on hover. The tests check the calculations, not the look of the screens. Links open the screen on the machine running the prototype at localhost:3000.</footer>
+</div>
+
+<script>
+const AREAS = ["Executive", "Automotive", "Hospitality", "Risk and scenarios", "Data engineering", "Machine learning", "Synthetic data", "AI reporting", "Administration"];
+const KINDS = { sample: "Sample", public: "Real public", model: "Model run", concept: "Illustrative" };
+// [code, title, path, area index, data kinds, what it does, how to use it, data note]
+const S = [
+["S01","Group Executive Command Center","/",0,["sample","public"],"The whole Group on one page for the latest 12 months: automotive revenue with its forecast, the health of the automotive business, decisions waiting, and the state of the platform.","Start here. Read the headline cards, then follow the links into the area that needs attention.","Automotive is sample. Hospitality is the real Qatar five-star hotel market, shown as a benchmark and not as Alfardan's own results."],
+["S02","KPI Drilldown & Performance Analysis","/group/kpi-analysis",0,["sample"],"Takes one measure, such as automotive revenue or cars sold, and breaks it down: trend, by brand, by centre, and what moved it.","Pick a measure with the buttons at the top. Read the trend first, then the breakdowns to see which brand or centre explains a change.","Sample."],
+["S03","Executive AI Copilot","/group/copilot",0,["sample"],"Answers a question typed in plain words about the automotive business.","Type a question, or click one of the suggested questions.","Sample. Answers are scripted from the same calculations as the other screens. It is not connected to an AI model."],
+["S45","KPI Explorer","/group/kpi-explorer",0,["sample","public"],"A searchable list of every measure the platform reports: what it means, how it is worked out, which files it reads, and its value now against a year earlier. This is screen S04 in the specification pack.","Search for a word such as 'rate', or click a measure to read its full definition. 'View drilldown' opens the same measure on S02.","Automotive measures are sample. The three hotel measures are real public figures for the Qatar market."],
+["S04","Automotive Executive Dashboard","/automotive",1,["sample"],"Revenue and its forecast, the revenue mix, service retention, cars sold per month, a service scorecard, what moved revenue, and a table by brand.","Choose a brand and a period. Changes are compared with the period before.","Sample."],
+["S05","Vehicle Sales Forecasting","/automotive/forecast",1,["sample","model"],"New-car sales for the next 6 months, with the reasons behind the forecast, the six models that feed it, how accurate it would have been in the past, and a forecast by brand.","Choose a brand. Use the Scenario buttons (Model forecast, Disruption, Recovery) to lay an assumption over the forecast. Read 'Would it have been right before?' before trusting the number.","Sample history; forecast from the model run."],
+["S06","Vehicle Inventory Intelligence","/automotive/inventory",1,["sample"],"Unsold cars by how long they have been in stock, where the money is tied up, days of supply by model, and the oldest cars.","Choose a brand. A car is aged after 90 days. Look at 'Where the stock problem is' first.","Sample."],
+["S07","After-sales & Workshop","/automotive/aftersales",1,["sample","model"],"Of the cars due a service, how many came back; how busy each centre is; a workshop-visit forecast; and a list of overdue customers to contact. A second tab covers technician readiness.","Switch between the two tabs at the top. Choose a brand. The overdue list is the action list.","Sample; the visit forecast is from the model run."],
+["S08","Spare Parts Intelligence","/automotive/parts",1,["sample","model"],"Parts requested against parts supplied: availability over time, by part category, by centre and by brand, with a forecast of parts requested.","Choose a brand and period. Read the category and centre tables to find where a shortfall is. Supplying parts on time is a legal duty for dealers in Qatar.","Sample; the forecast is from the model run."],
+["S09","Warranty Intelligence","/automotive/warranty",1,["sample"],"Cars still inside the 36-month warranty, when they leave it, and which customers to contact before it ends.","Choose a brand. The 'Customers to contact' list is the output.","Sample."],
+["S10","Automotive Customer 360°","/automotive/customers",1,["sample"],"Every customer with their car, service history and spend, grouped by how long it is since the last visit.","Choose a brand, read the status mix, then use 'Find a customer' to look one up.","Sample. Customer references are made up; no names or contact details exist."],
+["S46","Sales Pipeline Intelligence","/automotive/sales-pipeline",1,["concept"],"Mock-up of the sales pipeline before a car is sold: enquiries, qualified leads and orders. This is screen S06 in the specification pack.","Show it as the intended design only.","Illustrative. The sample data starts at the sale, so there are no lead or order records."],
+["–","Price History","/automotive/pricing",1,["sample"],"List price for each model over time against the price customers actually paid, the discount, and the price changes.","Choose a brand, then a model. It compares Alfardan with its own past prices only; there is no competitor price view.","Sample."],
+["–","Qatar Fleet & Market","/automotive/fleet",1,["public","model"],"The real cars on Qatar's roads by make and model year, who owns them, Alfardan brands' share, and monthly car and parts imports with a 6-month forecast.","Read the shares, not the totals: the register extract covers 235,209 personally owned vehicles, not every vehicle.","Real public (Ministry of Interior, National Planning Council, customs data); forecasts from the model run."],
+["S11","Hospitality Executive Dashboard","/hospitality/overview",2,["public"],"Qatar's hotel market: revenue per available room since 2014, occupancy by class and by month, and rooms in the market.","Choose a hotel class. Treat it as the benchmark Alfardan's hotels are measured against.","Real public (Qatar Tourism), to March 2025."],
+["S12","Revenue & Occupancy Forecasting","/hospitality/forecast",2,["public"],"A 12-month forecast of room nights sold in Qatar's hotel market.","Choose a hotel class and read the month-by-month table. The method is a simple seasonal one, not the notebook's model.","Real public (Qatar Tourism)."],
+["S13","Guest 360°","/hospitality/guests",2,["concept"],"Mock-up of one record per guest across stays, dining and spa.","Show it as the intended design only.","Illustrative. It needs guest and stay records from the hotels; the project holds none."],
+["S14","Food & Beverage Intelligence","/hospitality/food-beverage",2,["concept"],"Mock-up of covers, spend, cost and waste for each restaurant and bar.","Show it as the intended design only.","Illustrative. It needs outlet records; the project holds none."],
+["S15","Property Asset Intelligence","/hospitality/assets",2,["concept"],"Mock-up of buildings and equipment: condition, energy and maintenance.","Show it as the intended design only.","Illustrative. It needs an equipment register; the project holds none."],
+["S47","Hospitality Revenue & Finance","/hospitality/finance",2,["concept"],"Mock-up of the hotel division's revenue against its plan. This is screen S15 in the specification pack.","Show it as the intended design only.","Illustrative. It needs Alfardan's own hotel revenue and budget. The built hotel screens show the national market instead."],
+["S16","Global Event Monitoring","/risk/events",3,["public","sample","model"],"A timeline of dated real-world events, such as the 2017 blockade, Covid, the World Cup and the 2026 regional war, with what each affects.","Filter by kind of event and by what it touches. Links lead to each event's measured effect on S18.","Event list kept by hand from public knowledge and news articles; drawn against real public and sample series."],
+["S17","Business Exposure Dashboard","/risk/exposure",3,["public","sample","model"],"A grid of nine measures against five events showing which were hit and how hard, the revenue at risk by brand if an event recurred, and which measures move together.","Pick an event. Read the grid for the worst-hit measure, then the brand table for concentration. Example: parts imports fell 52% during Covid.","Real public and sample history, through the model run."],
+["S18","Event Impact Analysis","/risk/impact",3,["public","sample","model"],"For one event, compares each measure with the same months a year earlier and says whether the gap is larger than the measure's usual swing.","Pick an event and a measure. 'Clear effect' means more than twice the usual swing.","Real public and sample history."],
+["S48","Predictive Insights & Forecasting","/risk/insights",3,["concept"],"Mock-up of every division's forecast on one page: car sales, service demand, hotel occupancy and total revenue. This is screen S18 in the specification pack.","Show it as the intended design, then open Predictive Analytics (S20) for the automotive forecasts that are really computed.","Illustrative. It needs forecasts for hotels, retail and real estate, which need those divisions' own data."],
+["S19","Risk Mitigation Tracker","/risk/mitigation",3,["concept"],"Mock-up of every action agreed in response to a risk, with owner and due date.","Show it as the intended design only.","Illustrative. It needs a register of agreed actions; none exists."],
+["S20","Predictive Analytics","/risk/predictive",3,["model"],"Every forecast the platform makes in one list: what it expects, how sure it is, and how accurate it has been.","Scan the list for low accuracy before relying on a forecast elsewhere.","Model run: nine forecasts, six on sample data and three on real public data."],
+["S21","What-if Scenario & Monte Carlo Simulation","/risk/scenarios",3,["model"],"Runs 10,000 possible futures for a forecast and shows the spread of outcomes and the effect of a what-if.","Pick a measure and a what-if, then read the range of outcomes and the chances listed below it.","Model run; the simulation uses the model's own past errors."],
+["S22","Forecast Assumptions & Sensitivity Analysis","/risk/sensitivity",3,["sample","model"],"Shows how much automotive revenue changes when cars sold, price or workshop activity move.","Choose the size of change to test, then read which assumption moves revenue most.","Sample, with the forecast from the model run."],
+["S23","Data Engineering Control Center","/data/control-center",4,["sample","public","model"],"One page on the health of the data: how much is held, the five steps it goes through, and a short list of things needing attention.","Read the attention list (Act, Watch, Fine) and follow its links.","Counts of the project's own files and the model run's log."],
+["S24","Interactive Data Lineage & Pipeline Visualization","/data/lineage",4,["sample","public","model"],"Traces a forecast or measure back to the files and publishers behind it, and forward to the screens that show it.","Pick a forecast or measure and read the diagram left to right. The 'if an input fails' table shows what would break.","The project's own files and the model run."],
+["S25","Data Quality & Anomaly Monitoring","/data/quality",4,["sample","public"],"Runs written rules on every file (complete, unique, valid, consistent, up to date) and lists what fails.","Filter by kind of file and by dimension. Failing rules are at the top. Overall quality is 99.92%.","Sample and real public files."],
+["S26","Enterprise Data Catalog & Data Source Explorer","/data/catalog",4,["sample","public"],"Lists all 16 data files with their fields, publisher, licence, quality and the screens that use them, plus a glossary of measures.","Click a file to see its columns. Use it to answer 'where does this number come from?'.","Sample and real public files."],
+["S27","FinOps","/data/finops",4,["concept"],"Mock-up of what the platform costs to run and where money could be saved.","Show it as the intended design only.","Illustrative. It needs cloud bills and usage records; the prototype runs on one laptop."],
+["S28","ML Model Registry","/mlops/registry",5,["model"],"Describes the forecasting model: what it is made of, when and on what it was trained, and how each forecast scored.","Read it as the model's identity card.","Model run."],
+["S29","Model Drift","/mlops/drift",5,["model"],"Checks whether each forecast is still as accurate as before and whether it leans high or low.","Read the drift checks table, then pick a forecast to see its miss over time.","Model run."],
+["S30","Feature Store","/mlops/features",5,["model"],"Lists the prepared inputs the model may use, where each comes from, and which forecasts use it.","Use it to check that no input uses information from the future.","Model run."],
+["S31","Explainable AI","/mlops/explainability",5,["model"],"Explains one forecast: what it is anchored to, which inputs push it up or down, and how far the six models agree.","Pick a forecast and read 'In plain words' first.","Model run."],
+["S36","Web Data Acquisition & Knowledge Extraction","/synthetic/web-data",6,["public"],"A register of everything taken from the web: 21 downloaded files with date, size and use, and 15 dated facts with the article behind each.","Check the 'Used' column for downloads nobody reads. Filter the facts to 'No source' to see what still needs a citation.","Real public."],
+["S37","Domain Modeling & Schema Explorer","/synthetic/domain-model",6,["sample"],"Sets the prototype's tables beside the proposed central database of 68 entities and marks each entity as held, partly held, computed, or not held.","Pick an area of the design to see its entities and how the prototype differs. 32 of 68 entities have something behind them.","The supplied database design and the project's sample tables."],
+["S38","Synthetic Data Generation Studio","/synthetic/generation",6,["sample"],"A working studio for the sample data. Change the seed, the months of history, market share, parts availability or service retention, and it generates a trial batch in memory and compares it with the files the site uses.","Start on 'As written': all 10 tables match the files exactly. Then change one setting and read what moved. Each table of a trial batch can be previewed and downloaded as CSV.","Sample. A trial batch is never saved, so the site's data cannot be changed from this screen."],
+["S39","External Event & Business Impact Simulation","/synthetic/event-simulation",6,["public","sample","model"],"Writes a made-up event of known size into a copy of the history and checks whether the event test on S18 would catch it.","Choose a measure, size, length and whether it arrives at once or gradually. Read 'Would the screens catch it?' and the false-alarm count.","Real public and sample history; nothing is saved."],
+["S40","Synthetic Data Validation & Quality Intelligence","/synthetic/validation",6,["sample","public"],"Asks whether the sample data is believable: sound as data, plausible as a dealership, and how it compares with the real Qatar market.","Read the three verdicts in order. 'Different' is expected in places: the sample is flatter through the year than the real market.","Sample compared with real public."],
+["S41","AI Conversational Reporting Assistant","/reporting/assistant",7,["sample"],"Type a question in plain words, such as 'service revenue by location last 12 months', and it builds the report: a short reading, the key points, a chart and the exact figures.","Click an example or type a question. The 'How it was read' table shows which words it understood. Use 'Ask next' to follow up, then save the report or open it in the builder.","Sample. It reads the question with written rules, not an AI model, and it says so when a question is outside the data."],
+["S42","Advanced Custom Report Builder","/reporting/builder",7,["sample"],"Builds a report in five steps: data set, measure, period, filters, and how to group it. Shows a chart and the exact table.","Pick an example at the top or go through the steps. Download the result as CSV, or name it and save it to the repository.","Sample. Every figure is added up from the sample files at the moment the page loads."],
+["S43","Report Repository & Management","/reporting/repository",7,["sample"],"The saved reports: each with its versions, when it was saved, and how often it was downloaded. Five starter reports are ready to save.","Save a starter report, open it, change it in the builder and save again to make version 2. Download or delete from the list.","Sample. This is the only screen that writes a file: a small list of saved report definitions on this computer. Figures are recalculated each time a report is opened."],
+["S44","AI Report Orchestrator & Scheduling","/reporting/scheduling",7,["concept"],"Mock-up of reports that run on a timetable and are sent to a list of people.","Show it as the intended design only.","Illustrative. It needs a scheduler, a mail service and a list of recipients."],
+["S32","User Management","/admin/users",8,["concept"],"Mock-up of who can sign in, what role they hold and which divisions they can see.","Show it as the intended design only.","Illustrative. The prototype has no sign-in, so there are no users or roles."],
+["S33","Security & Audit","/admin/security",8,["concept"],"Mock-up of a record of who did what: sign-ins, exports, approvals and changes.","Show it as the intended design only.","Illustrative. The prototype has no sign-in, so there is nothing to log."],
+["S34","Data Governance","/admin/governance",8,["sample","public"],"A register of each data set's owner, licence and personal content, and six governance questions with whether the project can answer them.","Read the questions table first. The 'No' rows are what must be decided before real data is loaded. Three sample files are flagged because they would hold personal data if real.","Real public and sample, from the catalog."],
+["S35","System Configuration","/admin/configuration",8,["model","sample"],"Lists the 15 settings the calculations depend on, such as warranty period, aged-stock days and forecast horizon, with their current values, and the outside systems the site connects to.","Look up a setting to see its value, where it is set, and which screens depend on it. Values cannot be changed from the screen.","Read from the code and the model run. Two public connections; no dealer or hotel system is connected."]
+];
+
+const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text !== undefined) n.textContent = text; return n; };
+let area = "all", kind = "all";
+const q = document.getElementById("q"), out = document.getElementById("out"), count = document.getElementById("count");
+
+function chips(hostId, items, get, set) {
+  const host = document.getElementById(hostId);
+  for (const [key, label] of items) {
+    const b = el("button", "chip", label); b.type = "button"; b.dataset.key = key;
+    b.addEventListener("click", () => { set(key); for (const c of host.querySelectorAll(".chip")) c.setAttribute("aria-pressed", String(c.dataset.key === get())); render(); });
+    b.setAttribute("aria-pressed", String(key === get())); host.appendChild(b);
+  }
+}
+chips("areas", [["all", "All"], ...AREAS.map((a, i) => [String(i), a])], () => area, (k) => { area = k; });
+chips("kinds", [["all", "All"], ...Object.entries(KINDS)], () => kind, (k) => { kind = k; });
+
+function render() {
+  const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+  const hit = S.filter((s) => (area === "all" || String(s[3]) === area) && (kind === "all" || s[4].includes(kind)) && words.every((w) => (s[0] + " " + s[1] + " " + s[5] + " " + s[6] + " " + s[7]).toLowerCase().includes(w)));
+  out.textContent = "";
+  count.textContent = hit.length === S.length ? "Showing all 50 screens, in menu order." : `Showing ${hit.length} of ${S.length} screens.`;
+  if (!hit.length) { out.appendChild(el("p", "empty", "No screen matches. Clear the search or choose All.")); return; }
+  AREAS.forEach((name, i) => {
+    const rows = hit.filter((s) => s[3] === i); if (!rows.length) return;
+    out.appendChild(el("h2", "area", name));
+    const list = el("div", "list");
+    for (const s of rows) {
+      const concept = s[4].includes("concept"), card = el("article", "card" + (concept ? " concept" : ""));
+      const top = el("div", "top"); top.appendChild(el("span", "code", s[0])); top.appendChild(el("h3", "", s[1]));
+      const tags = el("div", "tags"); for (const k of s[4]) tags.appendChild(el("span", "tag t-" + k, KINDS[k])); top.appendChild(tags); card.appendChild(top);
+      const a = el("a", "path", "localhost:3000" + s[2]); a.href = "http://localhost:3000" + s[2]; card.appendChild(a);
+      const dl = el("dl");
+      for (const [t, d] of [["What it does", s[5]], ["How to use it", s[6]], ["Data", s[7]]]) { dl.appendChild(el("dt", "", t)); dl.appendChild(el("dd", "", d)); }
+      card.appendChild(dl); list.appendChild(card);
+    }
+    out.appendChild(list);
+  });
+}
+q.addEventListener("input", render);
+render();
+</script>
+</body>
+</html>

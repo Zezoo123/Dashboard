@@ -1,0 +1,15 @@
+vehicle_model_key,make,model,segment,powertrain,alfardan_brand_flag,data_origin
+1,BMW,BMW Large SUV,Large SUV,Combustion,1,synthetic
+2,BMW,BMW Mid-size SUV,Mid-size SUV,Combustion,1,synthetic
+3,BMW,BMW Saloon,Saloon,Combustion,1,synthetic
+4,BMW,BMW Electric SUV,Electric SUV,Electric,1,synthetic
+5,MINI,MINI Compact,Compact,Combustion,1,synthetic
+6,MINI,MINI Electric compact,Electric compact,Electric,1,synthetic
+7,Land Rover,Land Rover Large SUV,Large SUV,Combustion,1,synthetic
+8,Land Rover,Land Rover Mid-size SUV,Mid-size SUV,Combustion,1,synthetic
+9,Jaguar,Jaguar Saloon,Saloon,Combustion,1,synthetic
+10,Maserati,Maserati Mid-size SUV,Mid-size SUV,Combustion,1,synthetic
+11,Maserati,Maserati Saloon,Saloon,Combustion,1,synthetic
+12,Ferrari,Ferrari Sports,Sports,Combustion,1,synthetic
+13,Aston Martin,Aston Martin Sports,Sports,Combustion,1,synthetic
+14,Aston Martin,Aston Martin Large SUV,Large SUV,Combustion,1,synthetic

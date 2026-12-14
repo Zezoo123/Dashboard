@@ -1,0 +1,1344 @@
+stock_key,vehicle_model_key,arrival_date,stock_location,stock_status,list_price_amount,data_origin
+1,1,2026-11-09,Showroom,Available,420000,synthetic
+2,1,2026-07-23,Showroom,Available,420000,synthetic
+3,1,2026-10-03,Showroom,Reserved,420000,synthetic
+4,1,2026-11-22,Showroom,Available,420000,synthetic
+5,1,2026-10-30,Showroom,Available,420000,synthetic
+6,1,2026-10-18,Logistics hub,Available,420000,synthetic
+7,1,2026-09-19,Logistics hub,Available,420000,synthetic
+8,1,2026-10-20,Logistics hub,Available,420000,synthetic
+9,1,2026-11-12,Logistics hub,Available,420000,synthetic
+10,1,2026-10-14,Showroom,Available,420000,synthetic
+11,1,2026-11-24,Logistics hub,Reserved,420000,synthetic
+12,1,2026-11-25,Showroom,Reserved,420000,synthetic
+13,1,2026-02-20,Logistics hub,Available,420000,synthetic
+14,1,2026-10-20,Logistics hub,Available,420000,synthetic
+15,1,2026-11-21,Logistics hub,Available,420000,synthetic
+16,1,2026-11-05,Showroom,Available,420000,synthetic
+17,1,2026-11-15,Logistics hub,Available,420000,synthetic
+18,1,2026-10-19,Showroom,Available,420000,synthetic
+19,1,2026-07-03,Showroom,Available,420000,synthetic
+20,1,2026-11-17,Logistics hub,Available,420000,synthetic
+21,1,2026-11-08,Showroom,Available,420000,synthetic
+22,1,2026-07-14,Logistics hub,Available,420000,synthetic
+23,1,2026-11-11,Showroom,Available,420000,synthetic
+24,1,2026-11-29,Showroom,Reserved,420000,synthetic
+25,1,2026-11-15,Logistics hub,Available,420000,synthetic
+26,1,2026-11-15,Logistics hub,Available,420000,synthetic
+27,1,2026-11-12,Showroom,Available,420000,synthetic
+28,1,2026-11-08,Showroom,Reserved,420000,synthetic
+29,1,2026-10-19,Showroom,Available,420000,synthetic
+30,1,2026-11-30,Showroom,Available,420000,synthetic
+31,1,2026-10-21,Showroom,Available,420000,synthetic
+32,1,2026-11-30,Showroom,Available,420000,synthetic
+33,1,2026-11-18,Logistics hub,Available,420000,synthetic
+34,1,2026-09-03,Showroom,Available,420000,synthetic
+35,1,2026-11-17,Showroom,Available,420000,synthetic
+36,1,2026-11-02,Logistics hub,Available,420000,synthetic
+37,1,2026-11-06,Showroom,Available,420000,synthetic
+38,1,2026-10-08,Showroom,Available,420000,synthetic
+39,1,2026-11-25,Showroom,Available,420000,synthetic
+40,1,2026-11-22,Showroom,Available,420000,synthetic
+41,1,2026-11-28,Showroom,Reserved,420000,synthetic
+42,1,2026-10-17,Logistics hub,Available,420000,synthetic
+43,1,2026-11-29,In transit,In transit,420000,synthetic
+44,1,2026-11-24,Showroom,Available,420000,synthetic
+45,1,2026-11-08,Showroom,Available,420000,synthetic
+46,1,2026-02-15,Logistics hub,Available,420000,synthetic
+47,1,2026-10-05,Logistics hub,Available,420000,synthetic
+48,1,2026-10-02,Showroom,Available,420000,synthetic
+49,1,2026-10-15,Logistics hub,Available,420000,synthetic
+50,1,2026-11-03,Showroom,Available,420000,synthetic
+51,1,2026-10-03,Logistics hub,Reserved,420000,synthetic
+52,1,2026-11-17,Logistics hub,Available,420000,synthetic
+53,1,2026-10-12,Logistics hub,Reserved,420000,synthetic
+54,1,2026-11-16,Logistics hub,Available,420000,synthetic
+55,1,2026-10-15,Showroom,Available,420000,synthetic
+56,1,2026-11-18,Logistics hub,Available,420000,synthetic
+57,1,2026-11-25,In transit,In transit,420000,synthetic
+58,1,2026-11-11,Showroom,Available,420000,synthetic
+59,1,2026-10-17,Logistics hub,Available,420000,synthetic
+60,1,2026-11-26,In transit,In transit,420000,synthetic
+61,1,2026-10-17,Logistics hub,Available,420000,synthetic
+62,1,2026-11-23,Logistics hub,Available,420000,synthetic
+63,1,2026-11-26,Showroom,Available,420000,synthetic
+64,1,2026-11-30,Showroom,Available,420000,synthetic
+65,1,2026-11-30,Showroom,Available,420000,synthetic
+66,1,2026-11-07,Showroom,Available,420000,synthetic
+67,1,2026-11-01,Logistics hub,Available,420000,synthetic
+68,1,2026-11-05,Logistics hub,Reserved,420000,synthetic
+69,1,2026-11-21,Showroom,Available,420000,synthetic
+70,1,2026-11-22,Logistics hub,Available,420000,synthetic
+71,1,2026-10-29,Logistics hub,Available,420000,synthetic
+72,1,2026-11-13,Logistics hub,Available,420000,synthetic
+73,1,2026-11-27,In transit,In transit,420000,synthetic
+74,1,2026-11-09,Showroom,Available,420000,synthetic
+75,1,2026-10-27,Showroom,Available,420000,synthetic
+76,1,2026-10-20,Showroom,Available,420000,synthetic
+77,1,2026-11-27,Showroom,Available,420000,synthetic
+78,1,2026-11-05,Showroom,Available,420000,synthetic
+79,1,2026-11-24,Showroom,Reserved,420000,synthetic
+80,1,2026-11-25,In transit,In transit,420000,synthetic
+81,1,2026-11-15,Showroom,Available,420000,synthetic
+82,1,2026-10-30,Showroom,Available,420000,synthetic
+83,1,2026-11-07,Showroom,Available,420000,synthetic
+84,1,2026-10-18,Logistics hub,Available,420000,synthetic
+85,1,2026-10-12,Showroom,Available,420000,synthetic
+86,1,2026-11-26,Showroom,Available,420000,synthetic
+87,1,2026-11-18,Showroom,Reserved,420000,synthetic
+88,1,2026-11-29,Showroom,Available,420000,synthetic
+89,1,2026-11-11,Logistics hub,Available,420000,synthetic
+90,1,2026-04-26,Logistics hub,Available,420000,synthetic
+91,1,2026-11-30,In transit,In transit,420000,synthetic
+92,1,2026-11-19,Logistics hub,Available,420000,synthetic
+93,1,2026-11-04,Logistics hub,Available,420000,synthetic
+94,1,2026-11-01,Showroom,Available,420000,synthetic
+95,1,2026-11-10,Logistics hub,Available,420000,synthetic
+96,1,2026-11-13,Logistics hub,Available,420000,synthetic
+97,1,2026-09-10,Logistics hub,Available,420000,synthetic
+98,1,2026-11-28,In transit,In transit,420000,synthetic
+99,1,2026-10-13,Logistics hub,Available,420000,synthetic
+100,1,2026-03-14,Showroom,Available,420000,synthetic
+101,1,2026-10-17,Showroom,Available,420000,synthetic
+102,1,2026-11-03,Showroom,Available,420000,synthetic
+103,1,2026-11-13,Logistics hub,Available,420000,synthetic
+104,1,2026-11-28,Showroom,Available,420000,synthetic
+105,1,2026-11-03,Showroom,Available,420000,synthetic
+106,1,2026-11-12,Logistics hub,Available,420000,synthetic
+107,1,2026-11-18,Showroom,Available,420000,synthetic
+108,1,2026-11-25,Showroom,Available,420000,synthetic
+109,1,2026-06-07,Logistics hub,Available,420000,synthetic
+110,1,2026-11-12,Logistics hub,Available,420000,synthetic
+111,1,2026-10-02,Logistics hub,Available,420000,synthetic
+112,1,2026-11-22,Logistics hub,Available,420000,synthetic
+113,1,2026-11-05,Showroom,Available,420000,synthetic
+114,1,2026-09-28,Showroom,Available,420000,synthetic
+115,1,2026-11-27,In transit,In transit,420000,synthetic
+116,1,2026-11-30,In transit,In transit,420000,synthetic
+117,1,2026-10-13,Showroom,Available,420000,synthetic
+118,1,2026-09-22,Showroom,Available,420000,synthetic
+119,1,2026-11-14,Logistics hub,Available,420000,synthetic
+120,1,2026-11-30,In transit,In transit,420000,synthetic
+121,1,2026-11-08,Logistics hub,Reserved,420000,synthetic
+122,1,2026-10-23,Showroom,Reserved,420000,synthetic
+123,1,2026-11-25,Showroom,Available,420000,synthetic
+124,1,2026-09-23,Showroom,Available,420000,synthetic
+125,1,2026-11-17,Logistics hub,Reserved,420000,synthetic
+126,1,2026-10-31,Logistics hub,Available,420000,synthetic
+127,1,2026-11-15,Showroom,Available,420000,synthetic
+128,1,2026-11-29,Showroom,Available,420000,synthetic
+129,1,2026-09-26,Showroom,Available,420000,synthetic
+130,1,2026-11-11,Showroom,Available,420000,synthetic
+131,1,2026-11-22,Logistics hub,Available,420000,synthetic
+132,1,2026-11-02,Showroom,Available,420000,synthetic
+133,1,2026-10-25,Showroom,Available,420000,synthetic
+134,1,2026-11-15,Logistics hub,Available,420000,synthetic
+135,1,2026-11-27,Showroom,Available,420000,synthetic
+136,1,2026-11-23,Showroom,Available,420000,synthetic
+137,1,2026-09-28,Logistics hub,Available,420000,synthetic
+138,1,2026-11-25,In transit,In transit,420000,synthetic
+139,1,2026-11-29,In transit,In transit,420000,synthetic
+140,1,2026-11-26,In transit,In transit,420000,synthetic
+141,1,2026-11-20,Logistics hub,Reserved,420000,synthetic
+142,1,2026-10-16,Logistics hub,Available,420000,synthetic
+143,1,2026-11-18,Showroom,Available,420000,synthetic
+144,1,2026-11-04,Showroom,Available,420000,synthetic
+145,1,2026-11-22,Showroom,Available,420000,synthetic
+146,1,2026-11-02,Showroom,Reserved,420000,synthetic
+147,1,2026-11-14,Logistics hub,Available,420000,synthetic
+148,1,2026-11-12,Showroom,Available,420000,synthetic
+149,1,2026-09-19,Showroom,Available,420000,synthetic
+150,1,2026-11-30,In transit,In transit,420000,synthetic
+151,1,2026-11-20,Logistics hub,Available,420000,synthetic
+152,1,2026-11-16,Showroom,Available,420000,synthetic
+153,1,2026-11-23,Showroom,Reserved,420000,synthetic
+154,1,2026-11-15,Logistics hub,Available,420000,synthetic
+155,1,2026-11-29,In transit,In transit,420000,synthetic
+156,1,2026-11-01,Showroom,Available,420000,synthetic
+157,1,2026-10-20,Logistics hub,Available,420000,synthetic
+158,1,2026-08-21,Showroom,Available,420000,synthetic
+159,1,2026-11-26,In transit,In transit,420000,synthetic
+160,1,2026-11-15,Showroom,Available,420000,synthetic
+161,1,2026-11-13,Logistics hub,Available,420000,synthetic
+162,1,2026-11-19,Showroom,Available,420000,synthetic
+163,2,2026-11-19,Showroom,Reserved,285000,synthetic
+164,2,2026-11-18,Showroom,Available,285000,synthetic
+165,2,2026-11-01,Showroom,Available,285000,synthetic
+166,2,2026-11-12,Logistics hub,Available,285000,synthetic
+167,2,2026-11-08,Logistics hub,Available,285000,synthetic
+168,2,2026-11-26,Showroom,Available,285000,synthetic
+169,2,2026-10-19,Showroom,Available,285000,synthetic
+170,2,2026-11-28,In transit,In transit,285000,synthetic
+171,2,2026-09-28,Logistics hub,Available,285000,synthetic
+172,2,2026-10-22,Showroom,Available,285000,synthetic
+173,2,2026-07-27,Showroom,Available,285000,synthetic
+174,2,2026-11-26,In transit,In transit,285000,synthetic
+175,2,2026-11-09,Showroom,Available,285000,synthetic
+176,2,2026-10-24,Showroom,Available,285000,synthetic
+177,2,2026-08-18,Logistics hub,Available,285000,synthetic
+178,2,2026-10-29,Logistics hub,Available,285000,synthetic
+179,2,2026-11-29,Showroom,Available,285000,synthetic
+180,2,2026-11-22,Showroom,Available,285000,synthetic
+181,2,2026-11-25,In transit,In transit,285000,synthetic
+182,2,2026-11-09,Showroom,Available,285000,synthetic
+183,2,2026-09-10,Showroom,Available,285000,synthetic
+184,2,2026-11-12,Logistics hub,Available,285000,synthetic
+185,2,2026-11-12,Logistics hub,Reserved,285000,synthetic
+186,2,2026-11-07,Showroom,Available,285000,synthetic
+187,2,2026-11-24,Logistics hub,Available,285000,synthetic
+188,2,2026-11-20,Showroom,Available,285000,synthetic
+189,2,2026-11-19,Showroom,Available,285000,synthetic
+190,2,2026-11-20,Showroom,Available,285000,synthetic
+191,2,2026-11-23,Logistics hub,Available,285000,synthetic
+192,2,2026-10-08,Showroom,Available,285000,synthetic
+193,2,2026-11-23,Logistics hub,Available,285000,synthetic
+194,2,2026-11-05,Logistics hub,Available,285000,synthetic
+195,2,2026-08-28,Showroom,Available,285000,synthetic
+196,2,2026-11-18,Logistics hub,Available,285000,synthetic
+197,2,2026-11-22,Logistics hub,Reserved,285000,synthetic
+198,2,2026-11-20,Logistics hub,Available,285000,synthetic
+199,2,2026-11-28,In transit,In transit,285000,synthetic
+200,2,2026-11-29,In transit,In transit,285000,synthetic
+201,2,2026-11-26,Showroom,Reserved,285000,synthetic
+202,2,2026-11-27,Showroom,Available,285000,synthetic
+203,2,2026-11-13,Logistics hub,Available,285000,synthetic
+204,2,2026-10-12,Logistics hub,Reserved,285000,synthetic
+205,2,2026-11-28,In transit,In transit,285000,synthetic
+206,2,2026-11-25,Showroom,Available,285000,synthetic
+207,2,2026-10-15,Logistics hub,Reserved,285000,synthetic
+208,2,2026-11-29,Showroom,Available,285000,synthetic
+209,2,2026-11-29,In transit,In transit,285000,synthetic
+210,2,2026-11-22,Logistics hub,Available,285000,synthetic
+211,2,2026-11-09,Logistics hub,Available,285000,synthetic
+212,2,2026-11-10,Logistics hub,Available,285000,synthetic
+213,2,2026-11-30,In transit,In transit,285000,synthetic
+214,2,2026-03-14,Logistics hub,Available,285000,synthetic
+215,2,2026-07-03,Logistics hub,Available,285000,synthetic
+216,2,2026-10-12,Showroom,Reserved,285000,synthetic
+217,2,2026-10-17,Logistics hub,Available,285000,synthetic
+218,2,2026-11-29,In transit,In transit,285000,synthetic
+219,2,2026-11-03,Logistics hub,Available,285000,synthetic
+220,2,2026-10-23,Showroom,Available,285000,synthetic
+221,2,2026-11-20,Showroom,Available,285000,synthetic
+222,2,2026-05-15,Logistics hub,Available,285000,synthetic
+223,2,2026-10-02,Showroom,Reserved,285000,synthetic
+224,2,2026-10-19,Showroom,Available,285000,synthetic
+225,2,2026-07-20,Logistics hub,Available,285000,synthetic
+226,2,2026-03-25,Showroom,Available,285000,synthetic
+227,2,2026-11-13,Showroom,Available,285000,synthetic
+228,2,2026-09-02,Showroom,Available,285000,synthetic
+229,2,2026-11-22,Showroom,Available,285000,synthetic
+230,2,2026-11-24,Showroom,Reserved,285000,synthetic
+231,2,2026-10-24,Logistics hub,Available,285000,synthetic
+232,2,2026-10-30,Logistics hub,Available,285000,synthetic
+233,2,2026-04-06,Showroom,Available,285000,synthetic
+234,2,2026-11-26,Showroom,Available,285000,synthetic
+235,2,2026-11-11,Showroom,Reserved,285000,synthetic
+236,2,2026-11-25,Showroom,Available,285000,synthetic
+237,2,2026-11-21,Logistics hub,Available,285000,synthetic
+238,2,2026-03-28,Showroom,Available,285000,synthetic
+239,2,2026-04-03,Showroom,Available,285000,synthetic
+240,2,2026-10-28,Logistics hub,Reserved,285000,synthetic
+241,2,2026-11-01,Logistics hub,Available,285000,synthetic
+242,2,2026-09-22,Showroom,Available,285000,synthetic
+243,2,2026-06-12,Logistics hub,Reserved,285000,synthetic
+244,2,2026-11-27,Showroom,Reserved,285000,synthetic
+245,2,2026-11-14,Logistics hub,Available,285000,synthetic
+246,2,2026-11-24,Logistics hub,Available,285000,synthetic
+247,2,2026-09-14,Showroom,Available,285000,synthetic
+248,2,2026-11-28,In transit,In transit,285000,synthetic
+249,2,2026-03-28,Showroom,Available,285000,synthetic
+250,2,2026-11-02,Logistics hub,Available,285000,synthetic
+251,2,2026-07-16,Logistics hub,Available,285000,synthetic
+252,2,2026-10-31,Showroom,Available,285000,synthetic
+253,2,2026-11-07,Logistics hub,Available,285000,synthetic
+254,2,2026-08-28,Showroom,Reserved,285000,synthetic
+255,2,2026-11-28,In transit,In transit,285000,synthetic
+256,2,2026-11-21,Showroom,Available,285000,synthetic
+257,2,2026-11-25,Showroom,Available,285000,synthetic
+258,2,2026-08-28,Showroom,Available,285000,synthetic
+259,2,2026-10-16,Showroom,Available,285000,synthetic
+260,2,2026-11-14,Showroom,Available,285000,synthetic
+261,2,2026-10-24,Logistics hub,Available,285000,synthetic
+262,2,2026-10-13,Logistics hub,Available,285000,synthetic
+263,2,2026-11-08,Logistics hub,Reserved,285000,synthetic
+264,2,2026-11-07,Showroom,Reserved,285000,synthetic
+265,2,2026-10-22,Showroom,Available,285000,synthetic
+266,2,2026-11-12,Logistics hub,Reserved,285000,synthetic
+267,2,2026-11-29,Showroom,Available,285000,synthetic
+268,2,2026-11-17,Logistics hub,Reserved,285000,synthetic
+269,2,2026-11-13,Logistics hub,Available,285000,synthetic
+270,2,2026-11-11,Showroom,Available,285000,synthetic
+271,2,2026-11-16,Logistics hub,Available,285000,synthetic
+272,2,2026-11-03,Showroom,Available,285000,synthetic
+273,2,2026-09-24,Logistics hub,Available,285000,synthetic
+274,2,2026-11-23,Logistics hub,Available,285000,synthetic
+275,2,2026-11-09,Showroom,Available,285000,synthetic
+276,2,2026-11-24,Logistics hub,Available,285000,synthetic
+277,2,2026-11-04,Showroom,Available,285000,synthetic
+278,2,2026-11-07,Showroom,Available,285000,synthetic
+279,2,2026-02-24,Showroom,Reserved,285000,synthetic
+280,2,2026-11-22,Showroom,Reserved,285000,synthetic
+281,2,2026-11-14,Showroom,Reserved,285000,synthetic
+282,2,2026-10-28,Logistics hub,Reserved,285000,synthetic
+283,2,2026-11-27,In transit,In transit,285000,synthetic
+284,2,2026-11-25,In transit,In transit,285000,synthetic
+285,2,2026-03-11,Showroom,Reserved,285000,synthetic
+286,2,2026-11-17,Showroom,Available,285000,synthetic
+287,2,2026-11-06,Showroom,Available,285000,synthetic
+288,2,2026-11-03,Logistics hub,Reserved,285000,synthetic
+289,2,2026-11-09,Logistics hub,Available,285000,synthetic
+290,2,2026-11-26,In transit,In transit,285000,synthetic
+291,2,2026-08-30,Logistics hub,Available,285000,synthetic
+292,2,2026-05-04,Logistics hub,Available,285000,synthetic
+293,2,2026-11-23,Showroom,Reserved,285000,synthetic
+294,2,2026-11-25,Showroom,Available,285000,synthetic
+295,2,2026-11-16,Logistics hub,Available,285000,synthetic
+296,2,2026-11-05,Logistics hub,Reserved,285000,synthetic
+297,2,2026-10-20,Showroom,Available,285000,synthetic
+298,2,2026-07-19,Logistics hub,Reserved,285000,synthetic
+299,2,2026-04-07,Logistics hub,Available,285000,synthetic
+300,2,2026-05-06,Showroom,Available,285000,synthetic
+301,2,2026-10-12,Logistics hub,Available,285000,synthetic
+302,2,2026-10-14,Logistics hub,Available,285000,synthetic
+303,2,2026-10-24,Logistics hub,Available,285000,synthetic
+304,2,2026-11-08,Showroom,Available,285000,synthetic
+305,2,2026-10-15,Logistics hub,Available,285000,synthetic
+306,2,2026-11-29,Showroom,Available,285000,synthetic
+307,2,2026-11-19,Logistics hub,Available,285000,synthetic
+308,2,2026-11-02,Showroom,Available,285000,synthetic
+309,2,2026-07-09,Showroom,Reserved,285000,synthetic
+310,2,2026-10-22,Logistics hub,Available,285000,synthetic
+311,2,2026-11-30,In transit,In transit,285000,synthetic
+312,2,2026-10-22,Logistics hub,Available,285000,synthetic
+313,2,2026-11-21,Showroom,Available,285000,synthetic
+314,2,2026-11-27,Showroom,Available,285000,synthetic
+315,2,2026-11-05,Logistics hub,Available,285000,synthetic
+316,2,2026-02-18,Showroom,Available,285000,synthetic
+317,2,2026-11-10,Showroom,Available,285000,synthetic
+318,3,2026-11-09,Showroom,Available,310000,synthetic
+319,3,2026-10-19,Logistics hub,Reserved,310000,synthetic
+320,3,2026-03-02,Logistics hub,Available,310000,synthetic
+321,3,2026-03-03,Logistics hub,Available,310000,synthetic
+322,3,2026-11-07,Logistics hub,Available,310000,synthetic
+323,3,2026-11-28,In transit,In transit,310000,synthetic
+324,3,2026-11-08,Logistics hub,Available,310000,synthetic
+325,3,2026-11-28,Showroom,Available,310000,synthetic
+326,3,2026-11-24,Showroom,Available,310000,synthetic
+327,3,2026-10-11,Showroom,Available,310000,synthetic
+328,3,2026-10-28,Showroom,Available,310000,synthetic
+329,3,2026-11-06,Showroom,Available,310000,synthetic
+330,3,2026-11-23,Logistics hub,Available,310000,synthetic
+331,3,2026-11-19,Showroom,Available,310000,synthetic
+332,3,2026-10-05,Showroom,Available,310000,synthetic
+333,3,2026-11-06,Showroom,Available,310000,synthetic
+334,3,2026-02-18,Showroom,Available,310000,synthetic
+335,3,2026-11-15,Logistics hub,Reserved,310000,synthetic
+336,3,2026-11-26,In transit,In transit,310000,synthetic
+337,3,2026-08-29,Logistics hub,Available,310000,synthetic
+338,3,2026-11-26,In transit,In transit,310000,synthetic
+339,3,2026-11-27,In transit,In transit,310000,synthetic
+340,3,2026-09-18,Logistics hub,Available,310000,synthetic
+341,3,2026-04-17,Logistics hub,Available,310000,synthetic
+342,3,2026-10-29,Logistics hub,Available,310000,synthetic
+343,3,2026-11-06,Showroom,Reserved,310000,synthetic
+344,3,2026-11-21,Showroom,Available,310000,synthetic
+345,3,2026-07-02,Showroom,Available,310000,synthetic
+346,3,2026-10-26,Logistics hub,Reserved,310000,synthetic
+347,3,2026-11-11,Showroom,Available,310000,synthetic
+348,3,2026-08-01,Logistics hub,Available,310000,synthetic
+349,3,2026-11-22,Showroom,Available,310000,synthetic
+350,3,2026-10-27,Showroom,Available,310000,synthetic
+351,3,2026-10-17,Logistics hub,Available,310000,synthetic
+352,3,2026-11-30,In transit,In transit,310000,synthetic
+353,3,2026-10-03,Showroom,Available,310000,synthetic
+354,3,2026-11-30,In transit,In transit,310000,synthetic
+355,3,2026-11-16,Showroom,Available,310000,synthetic
+356,3,2026-11-22,Showroom,Available,310000,synthetic
+357,3,2026-07-10,Logistics hub,Available,310000,synthetic
+358,3,2026-11-12,Showroom,Available,310000,synthetic
+359,3,2026-11-07,Showroom,Reserved,310000,synthetic
+360,3,2026-11-06,Showroom,Available,310000,synthetic
+361,3,2026-11-09,Showroom,Available,310000,synthetic
+362,3,2026-11-02,Logistics hub,Available,310000,synthetic
+363,3,2026-11-27,Showroom,Available,310000,synthetic
+364,3,2026-10-22,Logistics hub,Available,310000,synthetic
+365,3,2026-11-29,In transit,In transit,310000,synthetic
+366,3,2026-02-23,Showroom,Available,310000,synthetic
+367,3,2026-10-26,Logistics hub,Available,310000,synthetic
+368,3,2026-11-03,Showroom,Available,310000,synthetic
+369,3,2026-11-23,Logistics hub,Available,310000,synthetic
+370,3,2026-11-25,In transit,In transit,310000,synthetic
+371,3,2026-11-26,In transit,In transit,310000,synthetic
+372,3,2026-11-23,Logistics hub,Available,310000,synthetic
+373,3,2026-06-07,Logistics hub,Available,310000,synthetic
+374,3,2026-11-27,In transit,In transit,310000,synthetic
+375,3,2026-11-02,Logistics hub,Available,310000,synthetic
+376,3,2026-08-25,Showroom,Available,310000,synthetic
+377,3,2026-11-24,Showroom,Available,310000,synthetic
+378,3,2026-11-20,Showroom,Available,310000,synthetic
+379,3,2026-11-26,In transit,In transit,310000,synthetic
+380,3,2026-11-16,Logistics hub,Available,310000,synthetic
+381,3,2026-11-17,Logistics hub,Reserved,310000,synthetic
+382,3,2026-06-12,Logistics hub,Reserved,310000,synthetic
+383,3,2026-11-26,In transit,In transit,310000,synthetic
+384,3,2026-11-15,Showroom,Available,310000,synthetic
+385,3,2026-11-24,Showroom,Available,310000,synthetic
+386,3,2026-11-14,Showroom,Available,310000,synthetic
+387,3,2026-11-23,Logistics hub,Available,310000,synthetic
+388,3,2026-07-02,Showroom,Available,310000,synthetic
+389,3,2026-09-11,Showroom,Available,310000,synthetic
+390,3,2026-03-07,Showroom,Available,310000,synthetic
+391,3,2026-10-17,Logistics hub,Available,310000,synthetic
+392,3,2026-09-19,Showroom,Available,310000,synthetic
+393,3,2026-11-22,Showroom,Available,310000,synthetic
+394,3,2026-11-19,Showroom,Available,310000,synthetic
+395,3,2026-10-24,Showroom,Reserved,310000,synthetic
+396,3,2026-11-29,In transit,In transit,310000,synthetic
+397,3,2026-11-18,Showroom,Available,310000,synthetic
+398,3,2026-11-14,Showroom,Available,310000,synthetic
+399,3,2026-11-09,Logistics hub,Available,310000,synthetic
+400,3,2026-11-23,Logistics hub,Available,310000,synthetic
+401,3,2026-10-02,Logistics hub,Available,310000,synthetic
+402,3,2026-11-09,Showroom,Available,310000,synthetic
+403,3,2026-10-17,Showroom,Available,310000,synthetic
+404,3,2026-11-27,In transit,In transit,310000,synthetic
+405,3,2026-11-29,Showroom,Reserved,310000,synthetic
+406,3,2026-11-05,Showroom,Available,310000,synthetic
+407,3,2026-11-29,Showroom,Available,310000,synthetic
+408,3,2026-10-26,Showroom,Available,310000,synthetic
+409,3,2026-10-16,Showroom,Available,310000,synthetic
+410,3,2026-10-29,Logistics hub,Available,310000,synthetic
+411,3,2026-09-06,Logistics hub,Available,310000,synthetic
+412,3,2026-08-26,Showroom,Available,310000,synthetic
+413,3,2026-10-13,Showroom,Available,310000,synthetic
+414,3,2026-11-27,Showroom,Available,310000,synthetic
+415,3,2026-10-23,Showroom,Available,310000,synthetic
+416,3,2026-11-15,Logistics hub,Available,310000,synthetic
+417,3,2026-10-22,Showroom,Available,310000,synthetic
+418,3,2026-11-16,Logistics hub,Available,310000,synthetic
+419,3,2026-11-08,Showroom,Available,310000,synthetic
+420,3,2026-10-05,Logistics hub,Available,310000,synthetic
+421,3,2026-10-03,Logistics hub,Available,310000,synthetic
+422,3,2026-11-07,Showroom,Available,310000,synthetic
+423,3,2026-11-13,Showroom,Available,310000,synthetic
+424,3,2026-11-16,Logistics hub,Available,310000,synthetic
+425,3,2026-10-31,Logistics hub,Reserved,310000,synthetic
+426,3,2026-11-23,Logistics hub,Available,310000,synthetic
+427,3,2026-11-22,Logistics hub,Available,310000,synthetic
+428,3,2026-02-18,Logistics hub,Reserved,310000,synthetic
+429,3,2026-05-10,Logistics hub,Available,310000,synthetic
+430,3,2026-11-09,Showroom,Available,310000,synthetic
+431,3,2026-09-04,Showroom,Available,310000,synthetic
+432,3,2026-10-24,Logistics hub,Available,310000,synthetic
+433,3,2026-11-15,Logistics hub,Available,310000,synthetic
+434,4,2026-11-22,Logistics hub,Available,335000,synthetic
+435,4,2026-10-29,Logistics hub,Available,335000,synthetic
+436,4,2026-11-24,Showroom,Available,335000,synthetic
+437,4,2026-05-06,Logistics hub,Available,335000,synthetic
+438,4,2026-05-17,Showroom,Available,335000,synthetic
+439,4,2026-11-29,In transit,In transit,335000,synthetic
+440,4,2026-11-28,Showroom,Available,335000,synthetic
+441,4,2026-11-02,Logistics hub,Available,335000,synthetic
+442,4,2026-03-21,Logistics hub,Available,335000,synthetic
+443,4,2026-02-15,Logistics hub,Reserved,335000,synthetic
+444,4,2026-11-23,Showroom,Reserved,335000,synthetic
+445,4,2026-11-19,Showroom,Available,335000,synthetic
+446,4,2026-10-21,Showroom,Available,335000,synthetic
+447,4,2026-02-16,Logistics hub,Available,335000,synthetic
+448,4,2026-11-29,Showroom,Available,335000,synthetic
+449,4,2026-11-27,Showroom,Available,335000,synthetic
+450,4,2026-07-27,Showroom,Reserved,335000,synthetic
+451,4,2026-06-10,Showroom,Available,335000,synthetic
+452,4,2026-03-23,Showroom,Reserved,335000,synthetic
+453,4,2026-11-19,Showroom,Reserved,335000,synthetic
+454,4,2026-11-24,Showroom,Reserved,335000,synthetic
+455,4,2026-11-18,Showroom,Available,335000,synthetic
+456,4,2026-02-18,Logistics hub,Available,335000,synthetic
+457,4,2026-11-05,Showroom,Available,335000,synthetic
+458,4,2026-11-23,Showroom,Available,335000,synthetic
+459,4,2026-11-11,Logistics hub,Reserved,335000,synthetic
+460,4,2026-10-13,Showroom,Available,335000,synthetic
+461,4,2026-08-03,Logistics hub,Available,335000,synthetic
+462,4,2026-06-03,Logistics hub,Available,335000,synthetic
+463,4,2026-04-17,Logistics hub,Available,335000,synthetic
+464,4,2026-11-17,Logistics hub,Available,335000,synthetic
+465,4,2026-11-29,Showroom,Available,335000,synthetic
+466,4,2026-10-06,Showroom,Available,335000,synthetic
+467,4,2026-11-15,Logistics hub,Available,335000,synthetic
+468,4,2026-10-07,Logistics hub,Available,335000,synthetic
+469,4,2026-11-14,Logistics hub,Available,335000,synthetic
+470,4,2026-11-09,Logistics hub,Available,335000,synthetic
+471,4,2026-09-04,Showroom,Available,335000,synthetic
+472,4,2026-11-24,Showroom,Available,335000,synthetic
+473,4,2026-11-13,Showroom,Reserved,335000,synthetic
+474,4,2026-11-30,In transit,In transit,335000,synthetic
+475,4,2026-11-16,Showroom,Reserved,335000,synthetic
+476,4,2026-11-18,Logistics hub,Available,335000,synthetic
+477,4,2026-11-29,Showroom,Available,335000,synthetic
+478,4,2026-10-11,Logistics hub,Reserved,335000,synthetic
+479,4,2026-11-27,In transit,In transit,335000,synthetic
+480,4,2026-11-01,Logistics hub,Available,335000,synthetic
+481,4,2026-11-22,Logistics hub,Available,335000,synthetic
+482,4,2026-10-27,Showroom,Available,335000,synthetic
+483,4,2026-11-22,Showroom,Available,335000,synthetic
+484,4,2026-05-25,Showroom,Available,335000,synthetic
+485,4,2026-03-21,Showroom,Available,335000,synthetic
+486,4,2026-11-27,In transit,In transit,335000,synthetic
+487,4,2026-11-24,Showroom,Available,335000,synthetic
+488,4,2026-06-05,Logistics hub,Available,335000,synthetic
+489,4,2026-11-02,Showroom,Available,335000,synthetic
+490,4,2026-11-08,Logistics hub,Available,335000,synthetic
+491,4,2026-11-01,Logistics hub,Available,335000,synthetic
+492,4,2026-11-04,Showroom,Available,335000,synthetic
+493,4,2026-11-24,Showroom,Available,335000,synthetic
+494,4,2026-11-09,Showroom,Available,335000,synthetic
+495,4,2026-07-01,Showroom,Available,335000,synthetic
+496,4,2026-11-18,Logistics hub,Available,335000,synthetic
+497,4,2026-08-07,Logistics hub,Available,335000,synthetic
+498,4,2026-03-27,Showroom,Reserved,335000,synthetic
+499,4,2026-10-25,Showroom,Available,335000,synthetic
+500,4,2026-11-22,Logistics hub,Available,335000,synthetic
+501,4,2026-11-12,Logistics hub,Available,335000,synthetic
+502,4,2026-10-18,Showroom,Available,335000,synthetic
+503,4,2026-02-18,Showroom,Available,335000,synthetic
+504,4,2026-11-26,Showroom,Available,335000,synthetic
+505,4,2026-06-19,Showroom,Available,335000,synthetic
+506,4,2026-07-17,Logistics hub,Available,335000,synthetic
+507,4,2026-11-14,Logistics hub,Available,335000,synthetic
+508,4,2026-09-17,Showroom,Reserved,335000,synthetic
+509,4,2026-11-23,Logistics hub,Available,335000,synthetic
+510,4,2026-11-05,Showroom,Available,335000,synthetic
+511,5,2026-11-21,Showroom,Reserved,165000,synthetic
+512,5,2026-10-09,Showroom,Available,165000,synthetic
+513,5,2026-09-01,Logistics hub,Reserved,165000,synthetic
+514,5,2026-10-25,Logistics hub,Reserved,165000,synthetic
+515,5,2026-10-25,Logistics hub,Reserved,165000,synthetic
+516,5,2026-11-05,Showroom,Available,165000,synthetic
+517,5,2026-08-27,Showroom,Available,165000,synthetic
+518,5,2026-11-01,Showroom,Available,165000,synthetic
+519,5,2026-11-26,In transit,In transit,165000,synthetic
+520,5,2026-11-30,In transit,In transit,165000,synthetic
+521,5,2026-11-15,Logistics hub,Available,165000,synthetic
+522,5,2026-08-03,Logistics hub,Available,165000,synthetic
+523,5,2026-11-02,Logistics hub,Available,165000,synthetic
+524,5,2026-11-25,In transit,In transit,165000,synthetic
+525,5,2026-11-21,Logistics hub,Reserved,165000,synthetic
+526,5,2026-11-23,Logistics hub,Reserved,165000,synthetic
+527,5,2026-10-31,Logistics hub,Available,165000,synthetic
+528,5,2026-11-25,In transit,In transit,165000,synthetic
+529,5,2026-04-01,Logistics hub,Available,165000,synthetic
+530,5,2026-11-30,In transit,In transit,165000,synthetic
+531,5,2026-11-24,Logistics hub,Available,165000,synthetic
+532,5,2026-10-19,Logistics hub,Available,165000,synthetic
+533,5,2026-11-04,Showroom,Available,165000,synthetic
+534,5,2026-11-28,In transit,In transit,165000,synthetic
+535,5,2026-11-19,Logistics hub,Available,165000,synthetic
+536,5,2026-11-14,Logistics hub,Available,165000,synthetic
+537,5,2026-11-30,In transit,In transit,165000,synthetic
+538,5,2026-05-25,Showroom,Available,165000,synthetic
+539,5,2026-11-19,Showroom,Available,165000,synthetic
+540,5,2026-02-24,Logistics hub,Available,165000,synthetic
+541,5,2026-09-13,Showroom,Available,165000,synthetic
+542,5,2026-11-17,Logistics hub,Available,165000,synthetic
+543,5,2026-11-14,Showroom,Available,165000,synthetic
+544,5,2026-11-27,In transit,In transit,165000,synthetic
+545,5,2026-11-19,Showroom,Reserved,165000,synthetic
+546,5,2026-03-22,Showroom,Available,165000,synthetic
+547,5,2026-11-17,Logistics hub,Available,165000,synthetic
+548,5,2026-10-31,Logistics hub,Available,165000,synthetic
+549,5,2026-11-17,Logistics hub,Available,165000,synthetic
+550,5,2026-08-21,Logistics hub,Available,165000,synthetic
+551,5,2026-10-19,Showroom,Available,165000,synthetic
+552,5,2026-11-15,Showroom,Available,165000,synthetic
+553,5,2026-11-11,Logistics hub,Reserved,165000,synthetic
+554,5,2026-05-22,Showroom,Available,165000,synthetic
+555,5,2026-08-16,Showroom,Available,165000,synthetic
+556,5,2026-10-03,Logistics hub,Available,165000,synthetic
+557,5,2026-11-15,Logistics hub,Available,165000,synthetic
+558,5,2026-11-09,Logistics hub,Reserved,165000,synthetic
+559,5,2026-11-18,Logistics hub,Available,165000,synthetic
+560,5,2026-11-15,Logistics hub,Available,165000,synthetic
+561,5,2026-11-23,Logistics hub,Available,165000,synthetic
+562,5,2026-10-24,Logistics hub,Reserved,165000,synthetic
+563,5,2026-10-26,Logistics hub,Available,165000,synthetic
+564,5,2026-11-01,Logistics hub,Available,165000,synthetic
+565,5,2026-11-24,Logistics hub,Available,165000,synthetic
+566,5,2026-11-11,Showroom,Available,165000,synthetic
+567,5,2026-07-12,Logistics hub,Available,165000,synthetic
+568,5,2026-11-15,Logistics hub,Reserved,165000,synthetic
+569,5,2026-11-01,Showroom,Available,165000,synthetic
+570,5,2026-11-24,Logistics hub,Available,165000,synthetic
+571,5,2026-04-30,Showroom,Available,165000,synthetic
+572,5,2026-10-25,Logistics hub,Available,165000,synthetic
+573,5,2026-11-18,Logistics hub,Available,165000,synthetic
+574,5,2026-11-20,Logistics hub,Available,165000,synthetic
+575,5,2026-11-26,In transit,In transit,165000,synthetic
+576,5,2026-11-12,Logistics hub,Available,165000,synthetic
+577,5,2026-04-08,Logistics hub,Reserved,165000,synthetic
+578,5,2026-11-03,Logistics hub,Available,165000,synthetic
+579,5,2026-11-05,Logistics hub,Available,165000,synthetic
+580,5,2026-10-22,Showroom,Available,165000,synthetic
+581,5,2026-05-13,Logistics hub,Available,165000,synthetic
+582,5,2026-11-22,Showroom,Available,165000,synthetic
+583,5,2026-11-05,Showroom,Available,165000,synthetic
+584,5,2026-11-09,Showroom,Available,165000,synthetic
+585,5,2026-11-09,Logistics hub,Available,165000,synthetic
+586,5,2026-11-15,Showroom,Available,165000,synthetic
+587,5,2026-10-30,Logistics hub,Available,165000,synthetic
+588,5,2026-11-09,Showroom,Available,165000,synthetic
+589,5,2026-10-11,Logistics hub,Available,165000,synthetic
+590,5,2026-11-02,Showroom,Available,165000,synthetic
+591,5,2026-10-18,Showroom,Available,165000,synthetic
+592,5,2026-11-15,Logistics hub,Available,165000,synthetic
+593,5,2026-11-01,Showroom,Available,165000,synthetic
+594,5,2026-11-29,In transit,In transit,165000,synthetic
+595,5,2026-11-06,Logistics hub,Available,165000,synthetic
+596,5,2026-11-23,Logistics hub,Available,165000,synthetic
+597,5,2026-09-30,Logistics hub,Reserved,165000,synthetic
+598,5,2026-10-25,Logistics hub,Available,165000,synthetic
+599,5,2026-11-04,Logistics hub,Available,165000,synthetic
+600,5,2026-11-30,In transit,In transit,165000,synthetic
+601,5,2026-10-06,Showroom,Available,165000,synthetic
+602,5,2026-04-02,Logistics hub,Available,165000,synthetic
+603,5,2026-07-04,Showroom,Available,165000,synthetic
+604,5,2026-10-12,Showroom,Available,165000,synthetic
+605,5,2026-09-08,Logistics hub,Available,165000,synthetic
+606,5,2026-11-28,In transit,In transit,165000,synthetic
+607,5,2026-10-15,Logistics hub,Reserved,165000,synthetic
+608,5,2026-11-28,Showroom,Available,165000,synthetic
+609,5,2026-03-03,Logistics hub,Available,165000,synthetic
+610,5,2026-11-17,Showroom,Available,165000,synthetic
+611,5,2026-11-04,Logistics hub,Available,165000,synthetic
+612,5,2026-08-10,Showroom,Reserved,165000,synthetic
+613,5,2026-10-18,Showroom,Available,165000,synthetic
+614,5,2026-11-18,Showroom,Reserved,165000,synthetic
+615,5,2026-11-14,Showroom,Available,165000,synthetic
+616,5,2026-10-27,Logistics hub,Available,165000,synthetic
+617,5,2026-11-22,Showroom,Reserved,165000,synthetic
+618,5,2026-11-28,In transit,In transit,165000,synthetic
+619,5,2026-11-07,Logistics hub,Reserved,165000,synthetic
+620,5,2026-11-21,Logistics hub,Available,165000,synthetic
+621,5,2026-11-11,Showroom,Available,165000,synthetic
+622,5,2026-11-06,Showroom,Available,165000,synthetic
+623,5,2026-04-02,Showroom,Available,165000,synthetic
+624,6,2026-05-22,Showroom,Available,178000,synthetic
+625,6,2026-10-25,Logistics hub,Available,178000,synthetic
+626,6,2026-11-16,Showroom,Available,178000,synthetic
+627,6,2026-06-10,Showroom,Reserved,178000,synthetic
+628,6,2026-11-19,Logistics hub,Available,178000,synthetic
+629,6,2026-10-30,Showroom,Available,178000,synthetic
+630,6,2026-11-30,In transit,In transit,178000,synthetic
+631,6,2026-02-18,Showroom,Available,178000,synthetic
+632,6,2026-11-19,Logistics hub,Available,178000,synthetic
+633,6,2026-09-23,Showroom,Reserved,178000,synthetic
+634,6,2026-11-20,Logistics hub,Available,178000,synthetic
+635,6,2026-09-18,Logistics hub,Available,178000,synthetic
+636,6,2026-11-01,Showroom,Available,178000,synthetic
+637,6,2026-07-19,Showroom,Available,178000,synthetic
+638,6,2026-11-29,In transit,In transit,178000,synthetic
+639,6,2026-11-03,Logistics hub,Available,178000,synthetic
+640,6,2026-10-24,Showroom,Available,178000,synthetic
+641,6,2026-11-14,Showroom,Available,178000,synthetic
+642,6,2026-11-05,Logistics hub,Reserved,178000,synthetic
+643,6,2026-10-19,Logistics hub,Available,178000,synthetic
+644,6,2026-11-13,Showroom,Available,178000,synthetic
+645,6,2026-11-05,Logistics hub,Available,178000,synthetic
+646,6,2026-07-21,Showroom,Reserved,178000,synthetic
+647,6,2026-10-30,Logistics hub,Available,178000,synthetic
+648,6,2026-07-05,Logistics hub,Available,178000,synthetic
+649,6,2026-09-29,Logistics hub,Available,178000,synthetic
+650,6,2026-09-21,Logistics hub,Available,178000,synthetic
+651,6,2026-11-11,Logistics hub,Available,178000,synthetic
+652,6,2026-03-10,Logistics hub,Reserved,178000,synthetic
+653,6,2026-10-31,Logistics hub,Available,178000,synthetic
+654,6,2026-11-28,In transit,In transit,178000,synthetic
+655,6,2026-10-24,Logistics hub,Available,178000,synthetic
+656,6,2026-11-07,Showroom,Available,178000,synthetic
+657,6,2026-11-28,In transit,In transit,178000,synthetic
+658,6,2026-11-27,In transit,In transit,178000,synthetic
+659,6,2026-11-15,Logistics hub,Available,178000,synthetic
+660,6,2026-11-15,Logistics hub,Available,178000,synthetic
+661,6,2026-11-07,Showroom,Available,178000,synthetic
+662,6,2026-10-31,Showroom,Available,178000,synthetic
+663,6,2026-06-10,Logistics hub,Available,178000,synthetic
+664,6,2026-11-21,Showroom,Available,178000,synthetic
+665,6,2026-11-04,Logistics hub,Available,178000,synthetic
+666,6,2026-05-26,Logistics hub,Available,178000,synthetic
+667,6,2026-10-09,Logistics hub,Reserved,178000,synthetic
+668,6,2026-10-10,Logistics hub,Available,178000,synthetic
+669,6,2026-10-20,Logistics hub,Available,178000,synthetic
+670,6,2026-03-07,Showroom,Available,178000,synthetic
+671,7,2026-05-26,Logistics hub,Available,510000,synthetic
+672,7,2026-10-18,Showroom,Available,510000,synthetic
+673,7,2026-10-24,Showroom,Available,510000,synthetic
+674,7,2026-09-15,Logistics hub,Available,510000,synthetic
+675,7,2026-11-26,Showroom,Available,510000,synthetic
+676,7,2026-09-17,Logistics hub,Available,510000,synthetic
+677,7,2026-10-28,Logistics hub,Available,510000,synthetic
+678,7,2026-10-28,Logistics hub,Available,510000,synthetic
+679,7,2026-11-09,Showroom,Available,510000,synthetic
+680,7,2026-10-27,Showroom,Available,510000,synthetic
+681,7,2026-11-04,Logistics hub,Available,510000,synthetic
+682,7,2026-09-06,Showroom,Available,510000,synthetic
+683,7,2026-11-25,Showroom,Reserved,510000,synthetic
+684,7,2026-11-18,Showroom,Available,510000,synthetic
+685,7,2026-05-31,Logistics hub,Available,510000,synthetic
+686,7,2026-11-26,In transit,In transit,510000,synthetic
+687,7,2026-11-25,In transit,In transit,510000,synthetic
+688,7,2026-11-07,Showroom,Reserved,510000,synthetic
+689,7,2026-11-04,Showroom,Reserved,510000,synthetic
+690,7,2026-04-21,Logistics hub,Available,510000,synthetic
+691,7,2026-08-08,Logistics hub,Available,510000,synthetic
+692,7,2026-09-14,Showroom,Available,510000,synthetic
+693,7,2026-10-27,Logistics hub,Available,510000,synthetic
+694,7,2026-11-24,Logistics hub,Available,510000,synthetic
+695,7,2026-11-19,Logistics hub,Reserved,510000,synthetic
+696,7,2026-10-26,Logistics hub,Available,510000,synthetic
+697,7,2026-10-26,Showroom,Available,510000,synthetic
+698,7,2026-04-09,Logistics hub,Available,510000,synthetic
+699,7,2026-11-28,In transit,In transit,510000,synthetic
+700,7,2026-09-05,Logistics hub,Available,510000,synthetic
+701,7,2026-10-12,Showroom,Reserved,510000,synthetic
+702,7,2026-11-01,Showroom,Reserved,510000,synthetic
+703,7,2026-11-16,Logistics hub,Available,510000,synthetic
+704,7,2026-08-29,Showroom,Available,510000,synthetic
+705,7,2026-04-01,Showroom,Available,510000,synthetic
+706,7,2026-06-28,Logistics hub,Reserved,510000,synthetic
+707,7,2026-11-16,Showroom,Available,510000,synthetic
+708,7,2026-11-09,Showroom,Available,510000,synthetic
+709,7,2026-10-18,Logistics hub,Available,510000,synthetic
+710,7,2026-11-22,Showroom,Available,510000,synthetic
+711,7,2026-11-22,Logistics hub,Reserved,510000,synthetic
+712,7,2026-11-18,Logistics hub,Reserved,510000,synthetic
+713,7,2026-10-28,Logistics hub,Available,510000,synthetic
+714,7,2026-11-08,Logistics hub,Available,510000,synthetic
+715,7,2026-09-24,Showroom,Reserved,510000,synthetic
+716,7,2026-08-27,Logistics hub,Available,510000,synthetic
+717,7,2026-10-02,Logistics hub,Available,510000,synthetic
+718,7,2026-11-01,Logistics hub,Reserved,510000,synthetic
+719,7,2026-11-09,Logistics hub,Available,510000,synthetic
+720,7,2026-04-12,Logistics hub,Available,510000,synthetic
+721,7,2026-11-09,Logistics hub,Available,510000,synthetic
+722,7,2026-10-16,Logistics hub,Reserved,510000,synthetic
+723,7,2026-08-14,Logistics hub,Available,510000,synthetic
+724,7,2026-11-30,Showroom,Reserved,510000,synthetic
+725,7,2026-11-04,Showroom,Available,510000,synthetic
+726,7,2026-11-07,Logistics hub,Available,510000,synthetic
+727,7,2026-10-18,Logistics hub,Available,510000,synthetic
+728,7,2026-11-12,Logistics hub,Available,510000,synthetic
+729,7,2026-11-23,Showroom,Available,510000,synthetic
+730,7,2026-11-02,Showroom,Available,510000,synthetic
+731,7,2026-10-30,Logistics hub,Available,510000,synthetic
+732,7,2026-09-17,Showroom,Available,510000,synthetic
+733,7,2026-11-28,In transit,In transit,510000,synthetic
+734,7,2026-11-23,Showroom,Available,510000,synthetic
+735,7,2026-11-19,Logistics hub,Available,510000,synthetic
+736,7,2026-07-20,Logistics hub,Available,510000,synthetic
+737,7,2026-11-12,Showroom,Available,510000,synthetic
+738,7,2026-11-17,Logistics hub,Available,510000,synthetic
+739,7,2026-10-24,Logistics hub,Available,510000,synthetic
+740,7,2026-11-30,Showroom,Available,510000,synthetic
+741,7,2026-11-24,Showroom,Available,510000,synthetic
+742,7,2026-11-28,Showroom,Available,510000,synthetic
+743,7,2026-10-21,Logistics hub,Available,510000,synthetic
+744,7,2026-11-03,Logistics hub,Available,510000,synthetic
+745,7,2026-11-30,In transit,In transit,510000,synthetic
+746,7,2026-10-13,Showroom,Available,510000,synthetic
+747,7,2026-11-20,Logistics hub,Available,510000,synthetic
+748,7,2026-11-16,Showroom,Available,510000,synthetic
+749,7,2026-11-25,In transit,In transit,510000,synthetic
+750,7,2026-09-15,Logistics hub,Available,510000,synthetic
+751,7,2026-11-09,Logistics hub,Available,510000,synthetic
+752,7,2026-11-11,Logistics hub,Available,510000,synthetic
+753,7,2026-09-17,Logistics hub,Available,510000,synthetic
+754,7,2026-10-17,Logistics hub,Available,510000,synthetic
+755,7,2026-05-06,Logistics hub,Available,510000,synthetic
+756,7,2026-11-17,Logistics hub,Available,510000,synthetic
+757,7,2026-10-12,Showroom,Available,510000,synthetic
+758,7,2026-10-22,Showroom,Available,510000,synthetic
+759,7,2026-08-31,Logistics hub,Available,510000,synthetic
+760,7,2026-10-26,Logistics hub,Available,510000,synthetic
+761,7,2026-11-23,Logistics hub,Available,510000,synthetic
+762,7,2026-08-07,Logistics hub,Available,510000,synthetic
+763,7,2026-11-24,Logistics hub,Available,510000,synthetic
+764,7,2026-11-17,Showroom,Available,510000,synthetic
+765,7,2026-10-16,Showroom,Available,510000,synthetic
+766,7,2026-11-25,Showroom,Available,510000,synthetic
+767,7,2026-11-23,Showroom,Reserved,510000,synthetic
+768,7,2026-11-23,Logistics hub,Available,510000,synthetic
+769,7,2026-11-25,In transit,In transit,510000,synthetic
+770,7,2026-04-03,Showroom,Reserved,510000,synthetic
+771,7,2026-09-19,Logistics hub,Available,510000,synthetic
+772,7,2026-07-30,Logistics hub,Available,510000,synthetic
+773,7,2026-11-07,Showroom,Available,510000,synthetic
+774,7,2026-10-18,Logistics hub,Available,510000,synthetic
+775,7,2026-11-22,Logistics hub,Available,510000,synthetic
+776,7,2026-11-29,Showroom,Available,510000,synthetic
+777,7,2026-10-28,Logistics hub,Reserved,510000,synthetic
+778,7,2026-10-06,Showroom,Available,510000,synthetic
+779,7,2026-11-19,Logistics hub,Available,510000,synthetic
+780,7,2026-07-12,Showroom,Available,510000,synthetic
+781,7,2026-11-28,Showroom,Available,510000,synthetic
+782,7,2026-11-22,Showroom,Available,510000,synthetic
+783,7,2026-09-27,Logistics hub,Available,510000,synthetic
+784,7,2026-09-27,Showroom,Available,510000,synthetic
+785,7,2026-10-27,Logistics hub,Reserved,510000,synthetic
+786,7,2026-10-03,Logistics hub,Reserved,510000,synthetic
+787,7,2026-10-01,Logistics hub,Available,510000,synthetic
+788,7,2026-11-29,In transit,In transit,510000,synthetic
+789,7,2026-11-17,Logistics hub,Available,510000,synthetic
+790,7,2026-11-17,Logistics hub,Reserved,510000,synthetic
+791,7,2026-07-16,Logistics hub,Available,510000,synthetic
+792,7,2026-11-14,Logistics hub,Available,510000,synthetic
+793,7,2026-07-07,Showroom,Available,510000,synthetic
+794,7,2026-11-17,Logistics hub,Available,510000,synthetic
+795,7,2026-11-12,Logistics hub,Available,510000,synthetic
+796,7,2026-10-30,Logistics hub,Reserved,510000,synthetic
+797,7,2026-11-28,In transit,In transit,510000,synthetic
+798,7,2026-11-12,Logistics hub,Reserved,510000,synthetic
+799,7,2026-11-18,Logistics hub,Available,510000,synthetic
+800,7,2026-11-22,Logistics hub,Available,510000,synthetic
+801,7,2026-11-01,Logistics hub,Available,510000,synthetic
+802,7,2026-11-15,Showroom,Available,510000,synthetic
+803,7,2026-11-07,Logistics hub,Reserved,510000,synthetic
+804,7,2026-11-28,In transit,In transit,510000,synthetic
+805,7,2026-08-05,Logistics hub,Available,510000,synthetic
+806,7,2026-09-26,Showroom,Available,510000,synthetic
+807,7,2026-10-25,Showroom,Available,510000,synthetic
+808,7,2026-11-29,In transit,In transit,510000,synthetic
+809,7,2026-11-30,Showroom,Available,510000,synthetic
+810,7,2026-11-07,Showroom,Available,510000,synthetic
+811,7,2026-11-28,In transit,In transit,510000,synthetic
+812,7,2026-11-29,In transit,In transit,510000,synthetic
+813,7,2026-10-01,Showroom,Available,510000,synthetic
+814,7,2026-06-30,Logistics hub,Reserved,510000,synthetic
+815,7,2026-11-14,Showroom,Reserved,510000,synthetic
+816,7,2026-08-24,Logistics hub,Available,510000,synthetic
+817,7,2026-10-23,Logistics hub,Available,510000,synthetic
+818,7,2026-11-29,Showroom,Available,510000,synthetic
+819,7,2026-10-24,Showroom,Available,510000,synthetic
+820,7,2026-10-27,Showroom,Available,510000,synthetic
+821,7,2026-10-29,Logistics hub,Available,510000,synthetic
+822,7,2026-11-14,Logistics hub,Available,510000,synthetic
+823,7,2026-09-18,Logistics hub,Available,510000,synthetic
+824,7,2026-09-08,Showroom,Available,510000,synthetic
+825,7,2026-11-23,Logistics hub,Available,510000,synthetic
+826,7,2026-11-27,In transit,In transit,510000,synthetic
+827,7,2026-10-29,Logistics hub,Available,510000,synthetic
+828,7,2026-11-13,Showroom,Available,510000,synthetic
+829,7,2026-10-14,Showroom,Available,510000,synthetic
+830,7,2026-11-20,Showroom,Available,510000,synthetic
+831,7,2026-09-10,Logistics hub,Available,510000,synthetic
+832,7,2026-11-30,Showroom,Available,510000,synthetic
+833,7,2026-10-07,Showroom,Available,510000,synthetic
+834,7,2026-11-27,In transit,In transit,510000,synthetic
+835,7,2026-09-27,Showroom,Reserved,510000,synthetic
+836,7,2026-08-21,Showroom,Available,510000,synthetic
+837,7,2026-08-14,Showroom,Available,510000,synthetic
+838,7,2026-10-13,Logistics hub,Available,510000,synthetic
+839,7,2026-11-25,Showroom,Available,510000,synthetic
+840,7,2026-08-22,Showroom,Available,510000,synthetic
+841,7,2026-11-20,Logistics hub,Available,510000,synthetic
+842,7,2026-11-03,Logistics hub,Available,510000,synthetic
+843,7,2026-08-01,Logistics hub,Available,510000,synthetic
+844,7,2026-06-26,Showroom,Available,510000,synthetic
+845,7,2026-04-06,Showroom,Available,510000,synthetic
+846,7,2026-11-06,Logistics hub,Available,510000,synthetic
+847,7,2026-10-25,Logistics hub,Available,510000,synthetic
+848,7,2026-07-25,Logistics hub,Available,510000,synthetic
+849,7,2026-06-04,Logistics hub,Reserved,510000,synthetic
+850,7,2026-11-03,Logistics hub,Available,510000,synthetic
+851,7,2026-11-26,In transit,In transit,510000,synthetic
+852,7,2026-03-18,Showroom,Available,510000,synthetic
+853,7,2026-04-04,Logistics hub,Available,510000,synthetic
+854,7,2026-10-15,Showroom,Available,510000,synthetic
+855,7,2026-11-08,Logistics hub,Reserved,510000,synthetic
+856,7,2026-04-07,Logistics hub,Available,510000,synthetic
+857,7,2026-11-15,Showroom,Available,510000,synthetic
+858,7,2026-10-02,Logistics hub,Available,510000,synthetic
+859,7,2026-11-23,Showroom,Available,510000,synthetic
+860,7,2026-11-01,Logistics hub,Available,510000,synthetic
+861,7,2026-11-25,Showroom,Available,510000,synthetic
+862,7,2026-09-27,Logistics hub,Available,510000,synthetic
+863,7,2026-09-25,Showroom,Reserved,510000,synthetic
+864,7,2026-11-30,In transit,In transit,510000,synthetic
+865,7,2026-11-08,Logistics hub,Available,510000,synthetic
+866,7,2026-11-06,Logistics hub,Available,510000,synthetic
+867,7,2026-11-04,Logistics hub,Available,510000,synthetic
+868,7,2026-11-21,Showroom,Available,510000,synthetic
+869,7,2026-08-09,Logistics hub,Available,510000,synthetic
+870,7,2026-11-07,Logistics hub,Available,510000,synthetic
+871,7,2026-11-08,Showroom,Reserved,510000,synthetic
+872,7,2026-11-21,Logistics hub,Available,510000,synthetic
+873,7,2026-09-30,Logistics hub,Available,510000,synthetic
+874,7,2026-11-26,In transit,In transit,510000,synthetic
+875,7,2026-09-30,Logistics hub,Available,510000,synthetic
+876,7,2026-11-14,Logistics hub,Available,510000,synthetic
+877,7,2026-11-13,Showroom,Available,510000,synthetic
+878,7,2026-11-01,Logistics hub,Available,510000,synthetic
+879,7,2026-11-25,In transit,In transit,510000,synthetic
+880,7,2026-11-08,Logistics hub,Available,510000,synthetic
+881,7,2026-10-22,Logistics hub,Available,510000,synthetic
+882,7,2026-11-11,Showroom,Available,510000,synthetic
+883,7,2026-11-24,Showroom,Available,510000,synthetic
+884,7,2026-09-14,Logistics hub,Available,510000,synthetic
+885,7,2026-11-19,Logistics hub,Reserved,510000,synthetic
+886,7,2026-10-29,Showroom,Available,510000,synthetic
+887,7,2026-10-13,Logistics hub,Available,510000,synthetic
+888,7,2026-09-13,Logistics hub,Available,510000,synthetic
+889,7,2026-10-25,Logistics hub,Available,510000,synthetic
+890,7,2026-11-21,Logistics hub,Available,510000,synthetic
+891,7,2026-11-29,In transit,In transit,510000,synthetic
+892,7,2026-02-22,Showroom,Reserved,510000,synthetic
+893,7,2026-09-25,Logistics hub,Available,510000,synthetic
+894,7,2026-02-16,Logistics hub,Available,510000,synthetic
+895,7,2026-11-27,Showroom,Reserved,510000,synthetic
+896,7,2026-10-10,Showroom,Available,510000,synthetic
+897,7,2026-11-27,In transit,In transit,510000,synthetic
+898,7,2026-11-21,Showroom,Available,510000,synthetic
+899,7,2026-09-01,Logistics hub,Available,510000,synthetic
+900,7,2026-10-12,Logistics hub,Available,510000,synthetic
+901,7,2026-11-20,Showroom,Available,510000,synthetic
+902,7,2026-04-24,Logistics hub,Reserved,510000,synthetic
+903,7,2026-10-16,Showroom,Reserved,510000,synthetic
+904,7,2026-08-12,Logistics hub,Available,510000,synthetic
+905,7,2026-11-05,Logistics hub,Available,510000,synthetic
+906,7,2026-08-29,Logistics hub,Available,510000,synthetic
+907,7,2026-10-11,Showroom,Available,510000,synthetic
+908,7,2026-11-01,Logistics hub,Available,510000,synthetic
+909,7,2026-11-08,Logistics hub,Reserved,510000,synthetic
+910,7,2026-11-13,Logistics hub,Available,510000,synthetic
+911,7,2026-09-09,Showroom,Available,510000,synthetic
+912,7,2026-11-23,Logistics hub,Available,510000,synthetic
+913,7,2026-11-28,In transit,In transit,510000,synthetic
+914,7,2026-09-13,Showroom,Available,510000,synthetic
+915,7,2026-11-04,Logistics hub,Available,510000,synthetic
+916,7,2026-08-14,Showroom,Reserved,510000,synthetic
+917,7,2026-02-18,Showroom,Available,510000,synthetic
+918,7,2026-11-26,Showroom,Available,510000,synthetic
+919,7,2026-10-28,Logistics hub,Available,510000,synthetic
+920,7,2026-11-27,Showroom,Available,510000,synthetic
+921,7,2026-11-22,Logistics hub,Available,510000,synthetic
+922,7,2026-11-12,Showroom,Available,510000,synthetic
+923,7,2026-11-19,Logistics hub,Available,510000,synthetic
+924,7,2026-10-08,Showroom,Available,510000,synthetic
+925,7,2026-10-02,Showroom,Available,510000,synthetic
+926,7,2026-03-17,Showroom,Available,510000,synthetic
+927,7,2026-11-07,Showroom,Available,510000,synthetic
+928,7,2026-10-17,Showroom,Available,510000,synthetic
+929,7,2026-11-20,Logistics hub,Available,510000,synthetic
+930,7,2026-11-24,Showroom,Available,510000,synthetic
+931,7,2026-11-02,Logistics hub,Available,510000,synthetic
+932,7,2026-03-31,Logistics hub,Available,510000,synthetic
+933,7,2026-10-04,Logistics hub,Available,510000,synthetic
+934,7,2026-10-22,Logistics hub,Reserved,510000,synthetic
+935,7,2026-08-25,Logistics hub,Available,510000,synthetic
+936,8,2026-10-15,Logistics hub,Available,340000,synthetic
+937,8,2026-11-30,In transit,In transit,340000,synthetic
+938,8,2026-09-18,Logistics hub,Available,340000,synthetic
+939,8,2026-10-08,Showroom,Available,340000,synthetic
+940,8,2026-11-21,Showroom,Available,340000,synthetic
+941,8,2026-10-10,Logistics hub,Available,340000,synthetic
+942,8,2026-08-11,Logistics hub,Available,340000,synthetic
+943,8,2026-10-23,Showroom,Available,340000,synthetic
+944,8,2026-11-22,Logistics hub,Available,340000,synthetic
+945,8,2026-10-23,Logistics hub,Available,340000,synthetic
+946,8,2026-10-23,Logistics hub,Available,340000,synthetic
+947,8,2026-10-29,Logistics hub,Reserved,340000,synthetic
+948,8,2026-11-16,Logistics hub,Available,340000,synthetic
+949,8,2026-10-26,Logistics hub,Available,340000,synthetic
+950,8,2026-07-28,Logistics hub,Available,340000,synthetic
+951,8,2026-11-24,Showroom,Available,340000,synthetic
+952,8,2026-08-08,Showroom,Available,340000,synthetic
+953,8,2026-10-06,Logistics hub,Available,340000,synthetic
+954,8,2026-11-01,Showroom,Available,340000,synthetic
+955,8,2026-10-21,Logistics hub,Available,340000,synthetic
+956,8,2026-09-14,Showroom,Available,340000,synthetic
+957,8,2026-10-01,Logistics hub,Available,340000,synthetic
+958,8,2026-10-31,Logistics hub,Available,340000,synthetic
+959,8,2026-09-15,Logistics hub,Available,340000,synthetic
+960,8,2026-11-01,Logistics hub,Available,340000,synthetic
+961,8,2026-09-24,Logistics hub,Available,340000,synthetic
+962,8,2026-11-09,Showroom,Available,340000,synthetic
+963,8,2026-11-18,Showroom,Available,340000,synthetic
+964,8,2026-07-23,Logistics hub,Available,340000,synthetic
+965,8,2026-11-04,Logistics hub,Available,340000,synthetic
+966,8,2026-11-19,Showroom,Available,340000,synthetic
+967,8,2026-09-30,Showroom,Available,340000,synthetic
+968,8,2026-11-20,Showroom,Available,340000,synthetic
+969,8,2026-10-10,Logistics hub,Available,340000,synthetic
+970,8,2026-11-24,Logistics hub,Available,340000,synthetic
+971,8,2026-11-27,In transit,In transit,340000,synthetic
+972,8,2026-11-25,Showroom,Available,340000,synthetic
+973,8,2026-03-26,Logistics hub,Available,340000,synthetic
+974,8,2026-11-12,Showroom,Available,340000,synthetic
+975,8,2026-11-04,Logistics hub,Available,340000,synthetic
+976,8,2026-10-07,Showroom,Available,340000,synthetic
+977,8,2026-10-31,Showroom,Available,340000,synthetic
+978,8,2026-11-20,Showroom,Available,340000,synthetic
+979,8,2026-10-02,Logistics hub,Available,340000,synthetic
+980,8,2026-11-07,Logistics hub,Available,340000,synthetic
+981,8,2026-03-09,Showroom,Available,340000,synthetic
+982,8,2026-07-19,Logistics hub,Available,340000,synthetic
+983,8,2026-10-28,Logistics hub,Available,340000,synthetic
+984,8,2026-11-28,In transit,In transit,340000,synthetic
+985,8,2026-10-09,Logistics hub,Available,340000,synthetic
+986,8,2026-11-12,Showroom,Available,340000,synthetic
+987,8,2026-11-20,Logistics hub,Available,340000,synthetic
+988,8,2026-11-07,Showroom,Available,340000,synthetic
+989,8,2026-10-10,Logistics hub,Available,340000,synthetic
+990,8,2026-11-28,Showroom,Available,340000,synthetic
+991,8,2026-11-21,Logistics hub,Available,340000,synthetic
+992,8,2026-11-29,In transit,In transit,340000,synthetic
+993,8,2026-10-18,Showroom,Available,340000,synthetic
+994,8,2026-03-14,Logistics hub,Available,340000,synthetic
+995,8,2026-11-20,Logistics hub,Available,340000,synthetic
+996,8,2026-10-20,Logistics hub,Available,340000,synthetic
+997,8,2026-11-23,Showroom,Reserved,340000,synthetic
+998,8,2026-11-29,In transit,In transit,340000,synthetic
+999,8,2026-10-20,Logistics hub,Available,340000,synthetic
+1000,8,2026-11-20,Showroom,Available,340000,synthetic
+1001,8,2026-11-10,Showroom,Available,340000,synthetic
+1002,8,2026-11-29,Showroom,Available,340000,synthetic
+1003,8,2026-07-28,Logistics hub,Available,340000,synthetic
+1004,8,2026-10-10,Logistics hub,Available,340000,synthetic
+1005,8,2026-11-24,Logistics hub,Available,340000,synthetic
+1006,8,2026-10-17,Logistics hub,Available,340000,synthetic
+1007,8,2026-09-16,Logistics hub,Available,340000,synthetic
+1008,8,2026-11-24,Logistics hub,Available,340000,synthetic
+1009,8,2026-10-22,Logistics hub,Available,340000,synthetic
+1010,8,2026-07-27,Showroom,Reserved,340000,synthetic
+1011,8,2026-10-01,Showroom,Available,340000,synthetic
+1012,8,2026-11-07,Logistics hub,Available,340000,synthetic
+1013,8,2026-08-18,Logistics hub,Available,340000,synthetic
+1014,8,2026-09-03,Showroom,Available,340000,synthetic
+1015,8,2026-11-27,In transit,In transit,340000,synthetic
+1016,8,2026-11-27,In transit,In transit,340000,synthetic
+1017,8,2026-10-26,Logistics hub,Available,340000,synthetic
+1018,8,2026-11-21,Showroom,Available,340000,synthetic
+1019,8,2026-11-06,Logistics hub,Available,340000,synthetic
+1020,8,2026-10-29,Logistics hub,Available,340000,synthetic
+1021,8,2026-11-14,Logistics hub,Reserved,340000,synthetic
+1022,8,2026-09-26,Showroom,Reserved,340000,synthetic
+1023,8,2026-11-05,Logistics hub,Available,340000,synthetic
+1024,8,2026-03-30,Showroom,Available,340000,synthetic
+1025,8,2026-11-03,Logistics hub,Available,340000,synthetic
+1026,8,2026-11-14,Showroom,Available,340000,synthetic
+1027,8,2026-10-28,Logistics hub,Reserved,340000,synthetic
+1028,8,2026-10-25,Logistics hub,Available,340000,synthetic
+1029,8,2026-11-17,Logistics hub,Available,340000,synthetic
+1030,8,2026-08-24,Logistics hub,Available,340000,synthetic
+1031,8,2026-10-09,Showroom,Available,340000,synthetic
+1032,8,2026-09-29,Logistics hub,Available,340000,synthetic
+1033,8,2026-11-29,Showroom,Available,340000,synthetic
+1034,8,2026-05-30,Showroom,Available,340000,synthetic
+1035,8,2026-11-18,Logistics hub,Reserved,340000,synthetic
+1036,8,2026-10-28,Showroom,Available,340000,synthetic
+1037,8,2026-10-06,Logistics hub,Available,340000,synthetic
+1038,8,2026-09-02,Logistics hub,Available,340000,synthetic
+1039,8,2026-11-28,Showroom,Reserved,340000,synthetic
+1040,8,2026-09-18,Logistics hub,Reserved,340000,synthetic
+1041,8,2026-11-27,In transit,In transit,340000,synthetic
+1042,8,2026-11-27,In transit,In transit,340000,synthetic
+1043,8,2026-11-27,In transit,In transit,340000,synthetic
+1044,8,2026-10-31,Showroom,Available,340000,synthetic
+1045,8,2026-10-19,Showroom,Available,340000,synthetic
+1046,8,2026-11-25,In transit,In transit,340000,synthetic
+1047,8,2026-11-07,Showroom,Reserved,340000,synthetic
+1048,8,2026-10-03,Logistics hub,Available,340000,synthetic
+1049,8,2026-08-22,Showroom,Reserved,340000,synthetic
+1050,8,2026-10-18,Logistics hub,Available,340000,synthetic
+1051,8,2026-11-24,Logistics hub,Available,340000,synthetic
+1052,8,2026-11-02,Showroom,Available,340000,synthetic
+1053,8,2026-08-28,Logistics hub,Available,340000,synthetic
+1054,8,2026-11-28,In transit,In transit,340000,synthetic
+1055,8,2026-11-29,Showroom,Available,340000,synthetic
+1056,8,2026-11-07,Showroom,Reserved,340000,synthetic
+1057,8,2026-11-17,Logistics hub,Available,340000,synthetic
+1058,8,2026-11-18,Logistics hub,Available,340000,synthetic
+1059,8,2026-11-28,Showroom,Available,340000,synthetic
+1060,8,2026-05-16,Showroom,Available,340000,synthetic
+1061,8,2026-11-24,Showroom,Available,340000,synthetic
+1062,8,2026-09-06,Logistics hub,Available,340000,synthetic
+1063,8,2026-11-17,Logistics hub,Available,340000,synthetic
+1064,8,2026-10-12,Showroom,Available,340000,synthetic
+1065,8,2026-08-23,Showroom,Available,340000,synthetic
+1066,8,2026-10-12,Showroom,Available,340000,synthetic
+1067,8,2026-11-06,Logistics hub,Available,340000,synthetic
+1068,8,2026-11-29,Showroom,Available,340000,synthetic
+1069,8,2026-11-14,Logistics hub,Available,340000,synthetic
+1070,8,2026-11-24,Showroom,Available,340000,synthetic
+1071,8,2026-10-25,Showroom,Available,340000,synthetic
+1072,8,2026-10-05,Logistics hub,Available,340000,synthetic
+1073,8,2026-09-04,Logistics hub,Available,340000,synthetic
+1074,8,2026-11-27,In transit,In transit,340000,synthetic
+1075,8,2026-11-03,Showroom,Available,340000,synthetic
+1076,8,2026-10-06,Logistics hub,Available,340000,synthetic
+1077,8,2026-10-14,Logistics hub,Available,340000,synthetic
+1078,8,2026-11-05,Showroom,Available,340000,synthetic
+1079,8,2026-06-23,Logistics hub,Available,340000,synthetic
+1080,8,2026-08-25,Logistics hub,Available,340000,synthetic
+1081,8,2026-11-25,Showroom,Available,340000,synthetic
+1082,8,2026-11-27,In transit,In transit,340000,synthetic
+1083,8,2026-11-13,Logistics hub,Available,340000,synthetic
+1084,8,2026-08-01,Showroom,Available,340000,synthetic
+1085,8,2026-11-03,Logistics hub,Available,340000,synthetic
+1086,8,2026-10-30,Showroom,Available,340000,synthetic
+1087,8,2026-10-03,Showroom,Available,340000,synthetic
+1088,8,2026-05-05,Showroom,Available,340000,synthetic
+1089,8,2026-11-17,Showroom,Available,340000,synthetic
+1090,8,2026-09-09,Logistics hub,Available,340000,synthetic
+1091,8,2026-11-01,Showroom,Available,340000,synthetic
+1092,8,2026-11-16,Logistics hub,Available,340000,synthetic
+1093,8,2026-11-22,Logistics hub,Reserved,340000,synthetic
+1094,8,2026-10-27,Logistics hub,Available,340000,synthetic
+1095,8,2026-11-03,Logistics hub,Available,340000,synthetic
+1096,8,2026-11-26,In transit,In transit,340000,synthetic
+1097,8,2026-11-27,Showroom,Available,340000,synthetic
+1098,8,2026-10-08,Logistics hub,Available,340000,synthetic
+1099,8,2026-11-05,Logistics hub,Available,340000,synthetic
+1100,8,2026-11-18,Showroom,Available,340000,synthetic
+1101,8,2026-11-13,Showroom,Reserved,340000,synthetic
+1102,8,2026-11-27,In transit,In transit,340000,synthetic
+1103,8,2026-06-15,Showroom,Available,340000,synthetic
+1104,8,2026-11-30,Showroom,Available,340000,synthetic
+1105,8,2026-11-12,Logistics hub,Available,340000,synthetic
+1106,8,2026-06-30,Logistics hub,Available,340000,synthetic
+1107,8,2026-11-05,Logistics hub,Available,340000,synthetic
+1108,8,2026-11-24,Logistics hub,Available,340000,synthetic
+1109,8,2026-11-12,Logistics hub,Available,340000,synthetic
+1110,8,2026-10-31,Showroom,Available,340000,synthetic
+1111,8,2026-11-26,In transit,In transit,340000,synthetic
+1112,8,2026-03-28,Logistics hub,Available,340000,synthetic
+1113,8,2026-10-12,Logistics hub,Available,340000,synthetic
+1114,8,2026-09-29,Logistics hub,Available,340000,synthetic
+1115,8,2026-11-30,Showroom,Available,340000,synthetic
+1116,8,2026-10-08,Showroom,Available,340000,synthetic
+1117,8,2026-08-26,Logistics hub,Reserved,340000,synthetic
+1118,8,2026-04-04,Showroom,Available,340000,synthetic
+1119,8,2026-11-05,Logistics hub,Available,340000,synthetic
+1120,8,2026-08-24,Logistics hub,Available,340000,synthetic
+1121,8,2026-10-26,Showroom,Reserved,340000,synthetic
+1122,8,2026-02-21,Showroom,Available,340000,synthetic
+1123,8,2026-11-30,In transit,In transit,340000,synthetic
+1124,8,2026-10-25,Logistics hub,Available,340000,synthetic
+1125,8,2026-11-17,Logistics hub,Available,340000,synthetic
+1126,8,2026-11-25,Showroom,Available,340000,synthetic
+1127,8,2026-11-13,Showroom,Reserved,340000,synthetic
+1128,8,2026-11-25,In transit,In transit,340000,synthetic
+1129,8,2026-11-17,Showroom,Available,340000,synthetic
+1130,8,2026-08-25,Logistics hub,Available,340000,synthetic
+1131,8,2026-11-12,Logistics hub,Reserved,340000,synthetic
+1132,9,2026-11-18,Logistics hub,Available,295000,synthetic
+1133,9,2026-04-24,Showroom,Reserved,295000,synthetic
+1134,9,2026-06-29,Showroom,Available,295000,synthetic
+1135,9,2026-10-06,Logistics hub,Available,295000,synthetic
+1136,9,2026-08-12,Logistics hub,Available,295000,synthetic
+1137,9,2026-11-12,Logistics hub,Available,295000,synthetic
+1138,9,2026-04-11,Showroom,Available,295000,synthetic
+1139,9,2026-08-04,Logistics hub,Available,295000,synthetic
+1140,9,2026-07-03,Showroom,Reserved,295000,synthetic
+1141,9,2026-11-16,Showroom,Available,295000,synthetic
+1142,9,2026-07-26,Showroom,Reserved,295000,synthetic
+1143,9,2026-11-24,Logistics hub,Available,295000,synthetic
+1144,9,2026-04-29,Showroom,Available,295000,synthetic
+1145,9,2026-11-21,Logistics hub,Available,295000,synthetic
+1146,9,2026-11-03,Showroom,Available,295000,synthetic
+1147,9,2026-06-29,Showroom,Available,295000,synthetic
+1148,9,2026-11-17,Logistics hub,Available,295000,synthetic
+1149,9,2026-11-27,In transit,In transit,295000,synthetic
+1150,9,2026-02-17,Logistics hub,Available,295000,synthetic
+1151,9,2026-04-22,Logistics hub,Available,295000,synthetic
+1152,9,2026-10-27,Showroom,Reserved,295000,synthetic
+1153,9,2026-09-05,Showroom,Available,295000,synthetic
+1154,9,2026-10-31,Logistics hub,Available,295000,synthetic
+1155,9,2026-08-14,Showroom,Available,295000,synthetic
+1156,9,2026-08-12,Logistics hub,Available,295000,synthetic
+1157,9,2026-07-21,Logistics hub,Available,295000,synthetic
+1158,9,2026-06-04,Logistics hub,Available,295000,synthetic
+1159,9,2026-09-11,Showroom,Available,295000,synthetic
+1160,9,2026-11-19,Logistics hub,Available,295000,synthetic
+1161,9,2026-09-13,Logistics hub,Available,295000,synthetic
+1162,9,2026-11-09,Showroom,Available,295000,synthetic
+1163,9,2026-10-26,Logistics hub,Reserved,295000,synthetic
+1164,9,2026-06-28,Showroom,Reserved,295000,synthetic
+1165,9,2026-11-11,Showroom,Available,295000,synthetic
+1166,9,2026-10-17,Showroom,Available,295000,synthetic
+1167,9,2026-11-14,Logistics hub,Available,295000,synthetic
+1168,9,2026-11-07,Showroom,Available,295000,synthetic
+1169,9,2026-08-13,Logistics hub,Available,295000,synthetic
+1170,9,2026-10-05,Logistics hub,Available,295000,synthetic
+1171,9,2026-11-18,Logistics hub,Available,295000,synthetic
+1172,9,2026-03-01,Logistics hub,Reserved,295000,synthetic
+1173,9,2026-10-21,Logistics hub,Available,295000,synthetic
+1174,9,2026-11-26,Showroom,Available,295000,synthetic
+1175,9,2026-11-19,Showroom,Available,295000,synthetic
+1176,9,2026-11-06,Logistics hub,Available,295000,synthetic
+1177,9,2026-03-27,Showroom,Available,295000,synthetic
+1178,9,2026-10-01,Showroom,Available,295000,synthetic
+1179,9,2026-10-04,Logistics hub,Available,295000,synthetic
+1180,9,2026-05-19,Logistics hub,Available,295000,synthetic
+1181,9,2026-10-16,Logistics hub,Available,295000,synthetic
+1182,9,2026-06-02,Logistics hub,Available,295000,synthetic
+1183,9,2026-09-14,Logistics hub,Reserved,295000,synthetic
+1184,9,2026-08-20,Logistics hub,Available,295000,synthetic
+1185,9,2026-10-26,Logistics hub,Available,295000,synthetic
+1186,9,2026-10-25,Logistics hub,Available,295000,synthetic
+1187,9,2026-03-01,Showroom,Reserved,295000,synthetic
+1188,9,2026-03-17,Showroom,Available,295000,synthetic
+1189,9,2026-04-23,Showroom,Available,295000,synthetic
+1190,9,2026-03-29,Logistics hub,Available,295000,synthetic
+1191,9,2026-05-23,Logistics hub,Available,295000,synthetic
+1192,9,2026-10-13,Logistics hub,Available,295000,synthetic
+1193,9,2026-03-17,Showroom,Reserved,295000,synthetic
+1194,9,2026-07-05,Logistics hub,Available,295000,synthetic
+1195,9,2026-06-28,Showroom,Available,295000,synthetic
+1196,9,2026-10-29,Showroom,Available,295000,synthetic
+1197,9,2026-09-02,Logistics hub,Available,295000,synthetic
+1198,9,2026-05-06,Showroom,Available,295000,synthetic
+1199,9,2026-10-19,Logistics hub,Available,295000,synthetic
+1200,9,2026-09-01,Showroom,Available,295000,synthetic
+1201,9,2026-07-27,Logistics hub,Available,295000,synthetic
+1202,9,2026-08-19,Logistics hub,Available,295000,synthetic
+1203,9,2026-11-26,Showroom,Available,295000,synthetic
+1204,9,2026-07-04,Logistics hub,Available,295000,synthetic
+1205,9,2026-07-22,Logistics hub,Available,295000,synthetic
+1206,9,2026-11-03,Logistics hub,Available,295000,synthetic
+1207,9,2026-11-19,Showroom,Available,295000,synthetic
+1208,9,2026-11-20,Logistics hub,Reserved,295000,synthetic
+1209,9,2026-09-23,Logistics hub,Reserved,295000,synthetic
+1210,9,2026-07-03,Logistics hub,Available,295000,synthetic
+1211,9,2026-03-04,Showroom,Available,295000,synthetic
+1212,9,2026-05-10,Showroom,Available,295000,synthetic
+1213,9,2026-09-05,Logistics hub,Reserved,295000,synthetic
+1214,9,2026-06-15,Logistics hub,Available,295000,synthetic
+1215,9,2026-10-24,Logistics hub,Available,295000,synthetic
+1216,9,2026-11-08,Logistics hub,Available,295000,synthetic
+1217,9,2026-06-06,Showroom,Available,295000,synthetic
+1218,9,2026-02-22,Logistics hub,Available,295000,synthetic
+1219,9,2026-04-16,Logistics hub,Available,295000,synthetic
+1220,9,2026-10-13,Logistics hub,Available,295000,synthetic
+1221,9,2026-04-08,Showroom,Available,295000,synthetic
+1222,9,2026-06-26,Showroom,Available,295000,synthetic
+1223,9,2026-03-02,Showroom,Available,295000,synthetic
+1224,9,2026-04-19,Logistics hub,Reserved,295000,synthetic
+1225,9,2026-11-23,Logistics hub,Available,295000,synthetic
+1226,9,2026-10-13,Logistics hub,Reserved,295000,synthetic
+1227,9,2026-06-24,Logistics hub,Available,295000,synthetic
+1228,9,2026-10-15,Showroom,Available,295000,synthetic
+1229,9,2026-09-19,Logistics hub,Reserved,295000,synthetic
+1230,9,2026-07-18,Logistics hub,Available,295000,synthetic
+1231,9,2026-11-08,Showroom,Available,295000,synthetic
+1232,9,2026-02-22,Logistics hub,Available,295000,synthetic
+1233,9,2026-03-03,Logistics hub,Available,295000,synthetic
+1234,9,2026-05-10,Showroom,Reserved,295000,synthetic
+1235,9,2026-06-03,Logistics hub,Available,295000,synthetic
+1236,9,2026-10-12,Logistics hub,Available,295000,synthetic
+1237,9,2026-04-14,Logistics hub,Available,295000,synthetic
+1238,9,2026-07-18,Logistics hub,Available,295000,synthetic
+1239,9,2026-06-28,Showroom,Reserved,295000,synthetic
+1240,9,2026-11-08,Showroom,Available,295000,synthetic
+1241,9,2026-11-29,In transit,In transit,295000,synthetic
+1242,9,2026-06-15,Showroom,Reserved,295000,synthetic
+1243,9,2026-11-04,Logistics hub,Reserved,295000,synthetic
+1244,10,2026-08-13,Showroom,Available,430000,synthetic
+1245,10,2026-10-26,Logistics hub,Available,430000,synthetic
+1246,10,2026-10-13,Logistics hub,Available,430000,synthetic
+1247,10,2026-11-15,Showroom,Available,430000,synthetic
+1248,10,2026-08-09,Logistics hub,Available,430000,synthetic
+1249,10,2026-10-14,Showroom,Available,430000,synthetic
+1250,10,2026-07-09,Showroom,Available,430000,synthetic
+1251,10,2026-11-19,Showroom,Available,430000,synthetic
+1252,10,2026-08-23,Logistics hub,Available,430000,synthetic
+1253,10,2026-11-24,Logistics hub,Available,430000,synthetic
+1254,10,2026-07-06,Logistics hub,Available,430000,synthetic
+1255,10,2026-09-09,Logistics hub,Available,430000,synthetic
+1256,10,2026-11-18,Showroom,Reserved,430000,synthetic
+1257,10,2026-03-01,Showroom,Available,430000,synthetic
+1258,10,2026-11-29,In transit,In transit,430000,synthetic
+1259,10,2026-06-26,Logistics hub,Available,430000,synthetic
+1260,10,2026-04-16,Logistics hub,Available,430000,synthetic
+1261,10,2026-09-13,Showroom,Available,430000,synthetic
+1262,10,2026-11-08,Logistics hub,Reserved,430000,synthetic
+1263,10,2026-06-27,Logistics hub,Available,430000,synthetic
+1264,10,2026-10-12,Logistics hub,Reserved,430000,synthetic
+1265,10,2026-05-05,Showroom,Reserved,430000,synthetic
+1266,10,2026-11-18,Showroom,Available,430000,synthetic
+1267,10,2026-11-16,Showroom,Available,430000,synthetic
+1268,10,2026-11-03,Showroom,Available,430000,synthetic
+1269,10,2026-10-29,Showroom,Available,430000,synthetic
+1270,10,2026-11-22,Showroom,Available,430000,synthetic
+1271,10,2026-10-29,Logistics hub,Available,430000,synthetic
+1272,10,2026-11-01,Showroom,Available,430000,synthetic
+1273,10,2026-10-12,Logistics hub,Available,430000,synthetic
+1274,10,2026-09-19,Logistics hub,Available,430000,synthetic
+1275,10,2026-07-03,Logistics hub,Available,430000,synthetic
+1276,10,2026-08-17,Logistics hub,Available,430000,synthetic
+1277,10,2026-06-10,Logistics hub,Available,430000,synthetic
+1278,10,2026-11-24,Showroom,Available,430000,synthetic
+1279,10,2026-10-13,Showroom,Available,430000,synthetic
+1280,10,2026-09-04,Logistics hub,Reserved,430000,synthetic
+1281,10,2026-10-02,Logistics hub,Available,430000,synthetic
+1282,10,2026-09-01,Logistics hub,Available,430000,synthetic
+1283,10,2026-11-27,Showroom,Available,430000,synthetic
+1284,10,2026-05-08,Showroom,Available,430000,synthetic
+1285,11,2026-11-20,Showroom,Available,520000,synthetic
+1286,11,2026-07-29,Logistics hub,Available,520000,synthetic
+1287,11,2026-03-18,Logistics hub,Reserved,520000,synthetic
+1288,11,2026-10-18,Logistics hub,Available,520000,synthetic
+1289,11,2026-08-24,Showroom,Reserved,520000,synthetic
+1290,11,2026-10-31,Showroom,Available,520000,synthetic
+1291,11,2026-07-12,Showroom,Available,520000,synthetic
+1292,11,2026-11-08,Logistics hub,Available,520000,synthetic
+1293,11,2026-11-29,In transit,In transit,520000,synthetic
+1294,11,2026-05-14,Showroom,Available,520000,synthetic
+1295,11,2026-11-15,Logistics hub,Available,520000,synthetic
+1296,11,2026-03-17,Showroom,Available,520000,synthetic
+1297,11,2026-09-12,Logistics hub,Reserved,520000,synthetic
+1298,11,2026-11-03,Logistics hub,Available,520000,synthetic
+1299,11,2026-07-24,Showroom,Available,520000,synthetic
+1300,11,2026-11-11,Showroom,Reserved,520000,synthetic
+1301,11,2026-10-12,Showroom,Available,520000,synthetic
+1302,11,2026-11-19,Showroom,Available,520000,synthetic
+1303,11,2026-03-05,Showroom,Available,520000,synthetic
+1304,11,2026-11-04,Logistics hub,Available,520000,synthetic
+1305,11,2026-10-28,Logistics hub,Available,520000,synthetic
+1306,11,2026-05-08,Showroom,Available,520000,synthetic
+1307,11,2026-11-20,Logistics hub,Available,520000,synthetic
+1308,11,2026-06-02,Logistics hub,Available,520000,synthetic
+1309,11,2026-05-13,Showroom,Reserved,520000,synthetic
+1310,12,2026-11-26,In transit,In transit,1450000,synthetic
+1311,12,2026-11-14,Logistics hub,Available,1450000,synthetic
+1312,12,2026-11-19,Showroom,Available,1450000,synthetic
+1313,12,2026-11-22,Logistics hub,Available,1450000,synthetic
+1314,12,2026-11-22,Logistics hub,Available,1450000,synthetic
+1315,12,2026-11-30,In transit,In transit,1450000,synthetic
+1316,12,2026-11-29,In transit,In transit,1450000,synthetic
+1317,12,2026-02-18,Logistics hub,Reserved,1450000,synthetic
+1318,12,2026-11-23,Logistics hub,Available,1450000,synthetic
+1319,12,2026-10-31,Logistics hub,Available,1450000,synthetic
+1320,12,2026-11-27,In transit,In transit,1450000,synthetic
+1321,12,2026-06-13,Showroom,Reserved,1450000,synthetic
+1322,12,2026-11-20,Logistics hub,Available,1450000,synthetic
+1323,13,2026-11-21,Showroom,Reserved,1120000,synthetic
+1324,13,2026-10-24,Logistics hub,Available,1120000,synthetic
+1325,13,2026-11-20,Logistics hub,Available,1120000,synthetic
+1326,13,2026-10-13,Logistics hub,Available,1120000,synthetic
+1327,13,2026-09-22,Logistics hub,Available,1120000,synthetic
+1328,13,2026-11-29,In transit,In transit,1120000,synthetic
+1329,13,2026-10-06,Logistics hub,Available,1120000,synthetic
+1330,13,2026-11-26,In transit,In transit,1120000,synthetic
+1331,13,2026-08-18,Showroom,Available,1120000,synthetic
+1332,13,2026-03-29,Showroom,Available,1120000,synthetic
+1333,13,2026-06-26,Logistics hub,Available,1120000,synthetic
+1334,14,2026-11-06,Showroom,Available,980000,synthetic
+1335,14,2026-10-07,Showroom,Available,980000,synthetic
+1336,14,2026-11-07,Logistics hub,Available,980000,synthetic
+1337,14,2026-09-19,Logistics hub,Available,980000,synthetic
+1338,14,2026-11-16,Logistics hub,Available,980000,synthetic
+1339,14,2026-06-26,Logistics hub,Available,980000,synthetic
+1340,14,2026-04-06,Logistics hub,Available,980000,synthetic
+1341,14,2026-10-18,Showroom,Reserved,980000,synthetic
+1342,14,2026-11-13,Logistics hub,Available,980000,synthetic
+1343,14,2026-11-12,Showroom,Available,980000,synthetic

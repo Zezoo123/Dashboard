@@ -1,0 +1,100 @@
+vehicle_model_key,effective_date,list_price_amount,change_reason,data_origin
+1,2020-12-01,335000,Opening price,synthetic
+1,2021-01-01,346000,Model year 2021,synthetic
+1,2022-01-01,355000,Model year 2022,synthetic
+1,2022-07-01,371000,Supply-chain surcharge,synthetic
+1,2023-01-01,385000,Model year 2023,synthetic
+1,2024-01-01,396000,Model year 2024,synthetic
+1,2025-01-01,409000,Model year 2025,synthetic
+1,2026-01-01,420000,Model year 2026,synthetic
+2,2020-12-01,223000,Opening price,synthetic
+2,2021-01-01,230000,Model year 2021,synthetic
+2,2022-01-01,236000,Model year 2022,synthetic
+2,2022-07-01,250000,Supply-chain surcharge,synthetic
+2,2023-01-01,258000,Model year 2023,synthetic
+2,2024-01-01,267000,Model year 2024,synthetic
+2,2025-01-01,276000,Model year 2025,synthetic
+2,2026-01-01,285000,Model year 2026,synthetic
+3,2020-12-01,249000,Opening price,synthetic
+3,2021-01-01,256000,Model year 2021,synthetic
+3,2022-01-01,265000,Model year 2022,synthetic
+3,2022-07-01,276000,Supply-chain surcharge,synthetic
+3,2023-01-01,286000,Model year 2023,synthetic
+3,2024-01-01,293000,Model year 2024,synthetic
+3,2025-01-01,303000,Model year 2025,synthetic
+3,2026-01-01,310000,Model year 2026,synthetic
+4,2024-05-01,342000,Launch price,synthetic
+4,2025-01-01,350000,Model year 2025,synthetic
+4,2025-04-01,327000,Electric range repriced,synthetic
+4,2026-01-01,335000,Model year 2026,synthetic
+5,2020-12-01,136000,Opening price,synthetic
+5,2021-01-01,138000,Model year 2021,synthetic
+5,2022-01-01,141000,Model year 2022,synthetic
+5,2022-07-01,150000,Supply-chain surcharge,synthetic
+5,2023-01-01,153000,Model year 2023,synthetic
+5,2024-01-01,157000,Model year 2024,synthetic
+5,2025-01-01,161000,Model year 2025,synthetic
+5,2026-01-01,165000,Model year 2026,synthetic
+6,2024-05-01,178000,Launch price,synthetic
+6,2025-01-01,183000,Model year 2025,synthetic
+6,2025-04-01,175000,Electric range repriced,synthetic
+6,2026-01-01,178000,Model year 2026,synthetic
+7,2020-12-01,372000,Opening price,synthetic
+7,2021-01-01,383000,Model year 2021,synthetic
+7,2022-01-01,400000,Model year 2022,synthetic
+7,2022-07-01,428000,Supply-chain surcharge,synthetic
+7,2023-01-01,447000,Model year 2023,synthetic
+7,2024-01-01,463000,Model year 2024,synthetic
+7,2025-01-01,485000,Model year 2025,synthetic
+7,2025-10-01,496000,New trim content,synthetic
+7,2026-01-01,510000,Model year 2026,synthetic
+8,2020-12-01,247000,Opening price,synthetic
+8,2021-01-01,257000,Model year 2021,synthetic
+8,2022-01-01,268000,Model year 2022,synthetic
+8,2022-07-01,287000,Supply-chain surcharge,synthetic
+8,2023-01-01,300000,Model year 2023,synthetic
+8,2024-01-01,312000,Model year 2024,synthetic
+8,2025-01-01,326000,Model year 2025,synthetic
+8,2026-01-01,340000,Model year 2026,synthetic
+9,2020-12-01,292000,Opening price,synthetic
+9,2021-01-01,297000,Model year 2021,synthetic
+9,2022-01-01,304000,Model year 2022,synthetic
+9,2023-01-01,312000,Model year 2023,synthetic
+9,2024-01-01,317000,Model year 2024,synthetic
+9,2025-01-01,322000,Model year 2025,synthetic
+9,2026-06-01,295000,Run-out pricing before model ends,synthetic
+10,2020-12-01,347000,Opening price,synthetic
+10,2021-01-01,357000,Model year 2021,synthetic
+10,2022-01-01,372000,Model year 2022,synthetic
+10,2023-01-01,387000,Model year 2023,synthetic
+10,2024-01-01,401000,Model year 2024,synthetic
+10,2025-01-01,413000,Model year 2025,synthetic
+10,2026-01-01,430000,Model year 2026,synthetic
+11,2020-12-01,414000,Opening price,synthetic
+11,2021-01-01,432000,Model year 2021,synthetic
+11,2022-01-01,449000,Model year 2022,synthetic
+11,2023-01-01,467000,Model year 2023,synthetic
+11,2024-01-01,479000,Model year 2024,synthetic
+11,2025-01-01,499000,Model year 2025,synthetic
+11,2026-01-01,520000,Model year 2026,synthetic
+12,2020-12-01,1047000,Opening price,synthetic
+12,2021-01-01,1096000,Model year 2021,synthetic
+12,2022-01-01,1163000,Model year 2022,synthetic
+12,2023-01-01,1238000,Model year 2023,synthetic
+12,2024-01-01,1288000,Model year 2024,synthetic
+12,2025-01-01,1364000,Model year 2025,synthetic
+12,2026-01-01,1450000,Model year 2026,synthetic
+13,2020-12-01,854000,Opening price,synthetic
+13,2021-01-01,896000,Model year 2021,synthetic
+13,2022-01-01,943000,Model year 2022,synthetic
+13,2023-01-01,988000,Model year 2023,synthetic
+13,2024-01-01,1030000,Model year 2024,synthetic
+13,2025-01-01,1085000,Model year 2025,synthetic
+13,2026-01-01,1120000,Model year 2026,synthetic
+14,2020-12-01,752000,Opening price,synthetic
+14,2021-01-01,783000,Model year 2021,synthetic
+14,2022-01-01,822000,Model year 2022,synthetic
+14,2023-01-01,864000,Model year 2023,synthetic
+14,2024-01-01,896000,Model year 2024,synthetic
+14,2025-01-01,934000,Model year 2025,synthetic
+14,2026-01-01,980000,Model year 2026,synthetic
