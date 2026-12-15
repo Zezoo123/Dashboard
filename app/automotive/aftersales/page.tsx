@@ -47,8 +47,8 @@ export default function RetentionPage({ searchParams }: { searchParams: Search }
       <Filters path="/automotive/aftersales" brands={db.brands} brand={brand} />
       <div className="kpis four">
         <Kpi label="Service retention" value={pct(r.rate)} change={`${r.retained.toLocaleString("en-US")} of ${r.due.toLocaleString("en-US")} due cars`} tone="flat" />
-        <Kpi label="In warranty" value={pct(r.rateW)} change={`${r.dueW.toLocaleString("en-US")} cars`} tone="flat" />
-        <Kpi label="Out of warranty" value={pct(r.rateO)} change={`${r.dueO.toLocaleString("en-US")} cars`} tone="flat" />
+        <Kpi label="In warranty" value={pct(r.rateW)} change={`${r.retainedW.toLocaleString("en-US")} of ${r.dueW.toLocaleString("en-US")} due cars`} tone="flat" />
+        <Kpi label="Out of warranty" value={pct(r.rateO)} change={`${r.retainedO.toLocaleString("en-US")} of ${r.dueO.toLocaleString("en-US")} due cars`} tone="flat" />
         <Kpi label="Overdue customers" value={late.length.toLocaleString("en-US")} change="No visit for over 12 months" tone="flat" />
       </div>
       <div className="grid2">

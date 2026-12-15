@@ -71,7 +71,7 @@ export function Treemap({ items, summary, height = 300 }: { items: Tile[]; summa
 export type Flow = { from: string; to: string; value: number; text: string };
 /** Bands whose width is the quantity flowing between named stages, left to right. `columns` lists the stages in each column, top to bottom. */
 export function Sankey({ columns, links, summary, height = 320 }: { columns: string[][]; links: Flow[]; summary: string; height?: number }) {
-  const tip = useTip(), W = tip.w, pad = 12, nodeW = 12, left = W < 560 ? 110 : 150, right = W < 560 ? 110 : 150, usable = W - left - right;
+  const tip = useTip(), W = tip.w, pad = 12, nodeW = 12, left = Math.min(labelRoom(columns[0], W), W * 0.3), right = Math.min(labelRoom(columns[columns.length - 1], W), W * 0.3), usable = W - left - right;
   const size = (n: string) => Math.max(links.filter((l) => l.from === n).reduce((t, l) => t + l.value, 0), links.filter((l) => l.to === n).reduce((t, l) => t + l.value, 0));
   const scale = Math.min(...columns.map((c) => (height - pad * (c.length - 1) - 16) / Math.max(1, c.reduce((t, n) => t + size(n), 0))));
   const pos = new Map<string, { x: number; y: number; h: number; col: number; out: number; in: number }>();
@@ -87,7 +87,7 @@ export function Sankey({ columns, links, summary, height = 320 }: { columns: str
       {[...pos.entries()].map(([n, p]) => { const first = p.col === 0, last = p.col === columns.length - 1; return (
         <g key={n} {...tip.on(n, [short("int", size(n))])}>
           <rect x={p.x} y={p.y} width={nodeW} height={Math.max(2, p.h)} rx={3} fill={first ? colour(n) : INK2} />
-          <text x={first ? p.x - 8 : last ? p.x + nodeW + 8 : p.x + nodeW / 2} y={first || last ? p.y + p.h / 2 + 4 : p.y - 6} textAnchor={first ? "end" : last ? "start" : "middle"} fill={INK} fontSize={12} stroke={SURFACE} strokeWidth={3.5} strokeLinejoin="round" paintOrder="stroke">{clip(n, first || last ? left - 12 : 160)}</text>
+          <text x={first ? p.x - 8 : last ? p.x + nodeW + 8 : p.x + nodeW / 2} y={first || last ? p.y + p.h / 2 + 4 : p.y - 6} textAnchor={first ? "end" : last ? "start" : "middle"} fill={INK} fontSize={12} stroke={SURFACE} strokeWidth={3.5} strokeLinejoin="round" paintOrder="stroke">{clip(n, first ? left - 10 : last ? right - 10 : 160)}</text>
         </g>
       ); })}
     </Frame>
