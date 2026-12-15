@@ -47,21 +47,25 @@ export type Slice = { name: string; value: number; color: string };
 /** Parts of a whole as a ring, with the total in the middle and every share written beside it. */
 export function Donut({ data, centreLabel, centreValue, summary }: { data: Slice[]; centreLabel: string; centreValue: string; summary: string }) {
   const total = data.reduce((t, d) => t + d.value, 0) || 1;
+  const [hover, setHover] = useState<number | null>(null);
+  const on = hover === null ? null : data[hover];
+  const share = (d: Slice) => `${((d.value / total) * 100).toFixed(0)}%`;
   return (
     <figure className="chart donut" role="img" aria-label={summary}>
       <div className="donut-ring">
         <ResponsiveContainer width="100%" height={200}>
           <PieChart>
-            <Tooltip contentStyle={tooltipStyle} formatter={(v: number, name: string) => [`${m1(v)} (${((v / total) * 100).toFixed(0)}%)`, name]} />
-            <Pie data={data} dataKey="value" nameKey="name" innerRadius={64} outerRadius={92} paddingAngle={2} cornerRadius={5} startAngle={90} endAngle={-270} stroke="none" animationDuration={900}>
-              {data.map((d) => <Cell key={d.name} fill={d.color} />)}
+            <Pie data={data} dataKey="value" nameKey="name" innerRadius={64} outerRadius={92} paddingAngle={2} cornerRadius={5} startAngle={90} endAngle={-270} stroke="none" animationDuration={900} onMouseEnter={(_: unknown, i: number) => setHover(i)} onMouseLeave={() => setHover(null)}>
+              {data.map((d, i) => <Cell key={d.name} fill={d.color} opacity={hover === null || hover === i ? 1 : 0.35} />)}
             </Pie>
           </PieChart>
         </ResponsiveContainer>
-        <div className="donut-centre"><span>{centreLabel}</span><b>{centreValue}</b></div>
+        <div className="donut-centre" aria-live="polite">
+          <span>{on ? on.name : centreLabel}</span><b>{on ? m1(on.value) : centreValue}</b>{on && <em>{share(on)} of the total</em>}
+        </div>
       </div>
       <ul className="donut-legend">
-        {data.map((d) => <li key={d.name}><i style={{ background: d.color }} /><span>{d.name}</span><b>{((d.value / total) * 100).toFixed(0)}%</b></li>)}
+        {data.map((d, i) => <li key={d.name} className={hover === i ? "on" : undefined} onMouseEnter={() => setHover(i)} onMouseLeave={() => setHover(null)}><i style={{ background: d.color }} /><span>{d.name}</span><b>{share(d)}</b></li>)}
       </ul>
     </figure>
   );

@@ -148,7 +148,8 @@ main { width: 100%; min-width: 0; }
 .spark-area { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 44px; display: block; }
 .hero { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 14px; margin-bottom: 14px; } .hero .card { margin-bottom: 0; }
 .donut-ring { position: relative; } .donut-centre { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; pointer-events: none; }
-.donut-centre span { font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink2); } .donut-centre b { font-size: 16px; font-variant-numeric: tabular-nums; }
+.donut-centre span { font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink2); } .donut-centre b { font-size: 16px; font-variant-numeric: tabular-nums; } .donut-centre em { font-style: normal; font-size: 12px; color: var(--ink2); margin-top: 2px; } .donut-centre { text-align: center; } .donut-centre > * { max-width: 116px; }
+.donut-legend li.on { background: rgba(255,255,255,0.06); }
 .donut-legend { list-style: none; margin: 10px 0 0; padding: 0; } .donut-legend li { display: flex; align-items: center; gap: 8px; padding: 5px 0; border-top: 1px solid var(--line-soft); font-size: 13px; }
 .donut-legend i { width: 10px; height: 10px; border-radius: 3px; flex: none; } .donut-legend span { flex: 1; } .donut-legend b { font-variant-numeric: tabular-nums; }
 .gauges { display: grid; gap: 6px; } .gauge { text-align: center; } .gauge svg { width: 100%; max-width: 190px; height: auto; display: block; margin: 0 auto; }
